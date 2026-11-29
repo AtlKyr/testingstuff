@@ -1,0 +1,27 @@
+EVENTS = [
+    (0.02, 540, 470, [REDC, C["white"]], 1.6),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["worst"], 540, 560, [REDC, C["white"]], 1.0),
+    (T["spring"], 540, 560, [GRNC, C["white"]], 1.0),
+    (T["bad"], 220, 760, [REDC, C["white"]], 1.0),
+    (T["sell"], 540, 760, [CASHC, C["white"]], 1.0),
+    (T["buy"], 860, 760, [GRNC, C["white"]], 1.0),
+    (T["October"], 540, 1090, [REDC, C["white"]], 1.1),
+    (T["decade"], 540, 470, [GOLD, C["white"]], 1.1),
+    (T["sixteen"], 540, 1000, [GRNC, REDC, C["white"]], 1.2),
+    (T["flip"], 540, 700, [GOLD, C["white"]], 1.4),
+    (T["Now"], 540, 520, [GOLD, C["white"]], 1.2),
+    (T["March"], 540, 470, [GRNC, C["white"]], 1.0),
+    (T["crash2"], 540, 760, [REDC, C["white"]], 1.0),
+    (T["April"], 760, 470, [CASHC, C["white"]], 1.0),
+    (T["best"], 540, 1090, [GRNC, GOLD, C["white"]], 1.4),
+    (T["Never"], 540, 470, [REDC, C["white"]], 1.2),
+    (T["rev1"], 540, 515, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 720, [HCOL, GOLD, C["white"]], 1.6),
+    (T["Verd"], 540, 470, [GOLD, C["white"]], 1.3),
+    (T["big"], 550, 700, [GOLD, C["white"], REDC], 1.6),
+]
+PUNCH = [0.02, T["A"], T["B"], T["worst"], T["spring"], T["sell"], T["buy"], T["October"], T["decade"], T["sixteen"], T["flip"],
+         T["Now"], T["crash2"], T["April"], T["best"], T["Never"], T["rev1"], T["rev2"], T["Verd"], T["big"]]
+FLASH = [0.02, T["October"], T["Now"], T["best"], T["rev2"], T["Verd"]]

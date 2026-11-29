@@ -1,0 +1,27 @@
+EVENTS = [
+    (0.02, 540, 470, [GRNC, C["white"]], 1.6),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["Aug0"], 540, 560, [GOLD, C["white"]], 1.0),
+    (T["red"], 380, 760, [REDC, C["white"]], 0.9),
+    (T["swallows"], 640, 760, [GRNC, C["white"]], 1.3),
+    (T["bullish"], 540, 470, [GOLD, C["white"]], 1.0),
+    (T["buy"], 300, 800, [GRNC, C["white"]], 1.0),
+    (T["sell"], 780, 800, [REDC, C["white"]], 1.0),
+    (T["nine"], 540, 1090, [REDC, C["white"]], 1.1),
+    (T["t138"], 540, 470, [GOLD, C["white"]], 1.0),
+    (T["fewer"], 540, 1090, [REDC, GRNC, C["white"]], 1.2),
+    (T["Now"], 540, 520, [GOLD, C["white"]], 1.2),
+    (T["Friday"], 540, 560, [GOLD, C["white"]], 0.9),
+    (T["Monday"], 540, 560, [GRNC, C["white"]], 0.9),
+    (T["sells"], 540, 760, [REDC, C["white"]], 1.2),
+    (T["Ten"], 540, 1090, [REDC, C["white"]], 1.4),
+    (T["peaked"], 300, 700, [GOLD, C["white"]], 1.2),
+    (T["rev1"], 540, 515, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 720, [HCOL, GOLD, C["white"]], 1.6),
+    (T["Verd"], 540, 470, [GOLD, C["white"]], 1.3),
+    (T["big"], 550, 700, [GOLD, C["white"], REDC], 1.6),
+]
+PUNCH = [0.02, T["A"], T["B"], T["Aug0"], T["swallows"], T["bullish"], T["buy"], T["sell"], T["nine"], T["t138"], T["fewer"],
+         T["Now"], T["Monday"], T["sells"], T["Ten"], T["peaked"], T["rev1"], T["rev2"], T["Verd"], T["big"]]
+FLASH = [0.02, T["swallows"], T["Now"], T["Ten"], T["rev2"], T["Verd"]]

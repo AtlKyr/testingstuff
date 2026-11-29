@@ -1,0 +1,41 @@
+import sys; sys.path.insert(0, ".."); sys.path.insert(0, ".")
+import math, os
+from coverlib import *
+from PIL import ImageDraw
+cv = Cover()
+cv.paste(vgrad(S(W), S(H), (10, 40, 20), (2, 8, 4)).convert("RGBA"))
+cv.paste(radial(S(W), S(H), S(560), S(900), S(760), (60, 230, 140), 0.18))
+G = Image.new("RGBA", cv.im.size, (0, 0, 0, 0)); g = ImageDraw.Draw(G)
+INK = (20, 24, 28, 255); RED = (240, 62, 90, 255); GOLD = (255, 210, 74, 255)
+AN = os.path.expanduser("~/.fonts/anton-latin-400-normal.ttf")
+# a generic football + two conference tiles (NFC blue / AFC red) and a gold "?"
+BLU = (46, 125, 240, 255); BRN = (138, 75, 34, 255); WHT = (245, 245, 245, 255)
+def tile(cx, cy, lab, col, rot):
+    P = Image.new("RGBA", (S(280), S(200)), (0, 0, 0, 0)); p = ImageDraw.Draw(P)
+    p.rounded_rectangle([S(20), S(20), S(260), S(180)], radius=S(18), fill=col, outline=INK, width=S(9))
+    p.text((S(140), S(100)), lab, font=ImageFont.truetype(AN, S(96)), fill=WHT, anchor="mm", stroke_width=S(6), stroke_fill=INK)
+    P = P.rotate(rot, resample=Image.BICUBIC, expand=True)
+    G.alpha_composite(P, (S(cx) - P.size[0] // 2, S(cy) - P.size[1] // 2))
+tile(250, 860, "NFC", BLU, 7); tile(830, 860, "AFC", RED, -7)
+F = Image.new("RGBA", (S(420), S(280)), (0, 0, 0, 0)); fd = ImageDraw.Draw(F)
+fd.ellipse([S(20), S(30), S(400), S(250)], fill=BRN, outline=INK, width=S(10))
+fd.rectangle([S(140), S(132), S(280), S(148)], fill=WHT)
+for k in range(5):
+    fd.rectangle([S(160 + k * 25), S(112), S(168 + k * 25), S(168)], fill=WHT)
+for x in (75, 345):
+    fd.rectangle([S(x - 7), S(95), S(x + 7), S(185)], fill=WHT)
+F = F.rotate(-20, resample=Image.BICUBIC, expand=True)
+G.alpha_composite(F, (S(540) - F.size[0] // 2, S(900) - F.size[1] // 2))
+g.text((S(540), S(1060)), "?", font=ImageFont.truetype(AN, S(130)), fill=GOLD, anchor="mm", stroke_width=S(9), stroke_fill=INK)
+cv.glow(G, (80, 240, 150), 26, 0.5)
+cv.paste(G)
+cv.bottom_fade(1250, alpha=0.95)
+cv.stamp("CASE #60", 300, 150, 70, sub="STRATEGY AUTOPSY", rot=-4)
+cv.title("ONE GAME", 540, 340, 190, (255, 255, 255), (220, 235, 255), rot=-4, stroke=12, glow_col=(255, 90, 110), glow=22)
+cv.title("DECIDED IT.", 540, 560, 180, (255, 236, 160), (255, 150, 60), rot=-4, stroke=13, glow_col=(255, 150, 60), glow=26)
+cv.redacted("WINNER:", 470, 1195, 760, 116, rot=-3)
+roc = rocco_sprite(19, "shock", "race", None)
+cv.sprite(roc, 270, 1240, spot=(255, 230, 190))
+cv.title("BUY ON IT?", 540, 1790, 115, (255, 255, 255), (255, 214, 64), stroke=12, extrude=12, glow_col=(0, 0, 0), glow=22)
+cv.save("StrategyAutopsy_60_kapak.png")
+print("ok")

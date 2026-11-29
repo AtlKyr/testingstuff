@@ -76,3 +76,6 @@ JavaScript cannot run on claude.ai pages.
 - 2026-11-28: third day of the same failure (one browser 2e2f69c6 "Browser 1"; select_browser OK; tabs_context_mcp/navigate -> "No group with
   id: N" at 14:41, 14:53, 15:04, 15:10). Fallback = files + texts; push at the start. The user probably has to restart Chrome or re-install /
   reconnect the Claude extension (the extension's tab-group state looks stale).
+- 2026-11-29: fourth day of the same failure (one browser 2e2f69c6 "Browser 1"; select_browser OK; tabs_context_mcp -> "No group with id:
+  1686657564", tabs_create_mcp -> "no tab group of its own", navigate -> "tabs_context_mcp returned an error"; retried after slot A ->
+  "No group with id: 922016100"). Fallback = files + texts; push at the start.

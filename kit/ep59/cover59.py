@@ -1,0 +1,31 @@
+import sys; sys.path.insert(0, ".."); sys.path.insert(0, ".")
+import math, os
+from coverlib import *
+from PIL import ImageDraw
+cv = Cover()
+cv.paste(vgrad(S(W), S(H), (8, 40, 28), (2, 8, 6)).convert("RGBA"))
+cv.paste(radial(S(W), S(H), S(560), S(900), S(760), (60, 230, 140), 0.18))
+G = Image.new("RGBA", cv.im.size, (0, 0, 0, 0)); g = ImageDraw.Draw(G)
+INK = (20, 24, 28, 255); RED = (240, 62, 90, 255); GOLD = (255, 210, 74, 255)
+AN = os.path.expanduser("~/.fonts/anton-latin-400-normal.ttf")
+# the engulfing pair on a chart card (schematic) + a gold question mark
+GRN = (34, 229, 139, 255); WHT = (240, 240, 240, 255)
+cx, cy = 540, 905
+g.rounded_rectangle([S(cx - 300), S(cy - 205), S(cx + 300), S(cy + 205)], radius=S(28), fill=(16, 22, 34, 255), outline=INK, width=S(10))
+g.line([S(cx - 120), S(cy - 160), S(cx - 120), S(cy + 120)], fill=WHT, width=S(10))
+g.rounded_rectangle([S(cx - 170), S(cy - 100), S(cx - 70), S(cy + 70)], radius=S(10), fill=RED, outline=INK, width=S(8))
+g.line([S(cx + 90), S(cy - 190), S(cx + 90), S(cy + 190)], fill=WHT, width=S(12))
+g.rounded_rectangle([S(cx + 15), S(cy - 150), S(cx + 165), S(cy + 150)], radius=S(12), fill=GRN, outline=INK, width=S(9))
+g.text((S(cx + 235), S(cy - 100)), "?", font=ImageFont.truetype(AN, S(150)), fill=GOLD, anchor="mm", stroke_width=S(9), stroke_fill=INK)
+cv.glow(G, (80, 240, 150), 26, 0.5)
+cv.paste(G)
+cv.bottom_fade(1250, alpha=0.95)
+cv.stamp("CASE #59", 300, 150, 70, sub="STRATEGY AUTOPSY", rot=-4)
+cv.title("IT FIRED", 540, 340, 190, (255, 255, 255), (220, 235, 255), rot=-4, stroke=12, glow_col=(255, 90, 110), glow=22)
+cv.title("FRIDAY.", 540, 560, 200, (255, 236, 160), (255, 150, 60), rot=-4, stroke=13, glow_col=(255, 150, 60), glow=26)
+cv.redacted("WINNER:", 470, 1195, 760, 116, rot=-3)
+roc = rocco_sprite(19, "shock", "party", None)
+cv.sprite(roc, 270, 1240, spot=(255, 230, 190))
+cv.title("TRUST IT?", 540, 1790, 115, (255, 255, 255), (255, 214, 64), stroke=12, extrude=12, glow_col=(0, 0, 0), glow=22)
+cv.save("StrategyAutopsy_59_kapak.png")
+print("ok")

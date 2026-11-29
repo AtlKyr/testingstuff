@@ -1,0 +1,674 @@
+{
+"words": [
+{
+"text": "Twenty",
+"start": 0.02,
+"end": 0.396
+},
+{
+"text": "Super",
+"start": 0.546,
+"end": 0.77
+},
+{
+"text": "Bowls.",
+"start": 0.845,
+"end": 1.293
+},
+{
+"text": "Can",
+"start": 1.382,
+"end": 1.513
+},
+{
+"text": "they",
+"start": 1.587,
+"end": 1.662
+},
+{
+"text": "call",
+"start": 1.737,
+"end": 1.887
+},
+{
+"text": "the",
+"start": 1.924,
+"end": 1.961
+},
+{
+"text": "market?",
+"start": 2.036,
+"end": 2.709
+},
+{
+"text": "Follow",
+"start": 2.784,
+"end": 3.008
+},
+{
+"text": "the",
+"start": 3.045,
+"end": 3.083
+},
+{
+"text": "game,",
+"start": 3.158,
+"end": 3.457
+},
+{
+"text": "A?",
+"start": 3.531,
+"end": 3.841
+},
+{
+"text": "Or",
+"start": 3.913,
+"end": 3.988
+},
+{
+"text": "just",
+"start": 4.212,
+"end": 4.361
+},
+{
+"text": "hold,",
+"start": 4.436,
+"end": 4.844
+},
+{
+"text": "B?",
+"start": 4.892,
+"end": 5.369
+},
+{
+"text": "One",
+"start": 5.444,
+"end": 5.594
+},
+{
+"text": "upset",
+"start": 5.706,
+"end": 6.042
+},
+{
+"text": "settles",
+"start": 6.117,
+"end": 6.416
+},
+{
+"text": "this.",
+"start": 6.491,
+"end": 6.894
+},
+{
+"text": "The",
+"start": 6.976,
+"end": 7.051
+},
+{
+"text": "legend:",
+"start": 7.126,
+"end": 7.806
+},
+{
+"text": "an",
+"start": 7.881,
+"end": 8.03
+},
+{
+"text": "NFC",
+"start": 8.067,
+"end": 8.479
+},
+{
+"text": "win",
+"start": 8.628,
+"end": 8.853
+},
+{
+"text": "means",
+"start": 8.927,
+"end": 9.152
+},
+{
+"text": "stocks",
+"start": 9.226,
+"end": 9.525
+},
+{
+"text": "rise",
+"start": 9.6,
+"end": 9.899
+},
+{
+"text": "all",
+"start": 10.049,
+"end": 10.198
+},
+{
+"text": "year.",
+"start": 10.348,
+"end": 10.762
+},
+{
+"text": "An",
+"start": 10.799,
+"end": 10.837
+},
+{
+"text": "AFC",
+"start": 10.986,
+"end": 11.36
+},
+{
+"text": "win",
+"start": 11.435,
+"end": 11.659
+},
+{
+"text": "means",
+"start": 11.734,
+"end": 11.958
+},
+{
+"text": "they",
+"start": 12.033,
+"end": 12.108
+},
+{
+"text": "fall.",
+"start": 12.182,
+"end": 12.709
+},
+{
+"text": "So",
+"start": 12.784,
+"end": 12.858
+},
+{
+"text": "he",
+"start": 12.933,
+"end": 13.008
+},
+{
+"text": "only",
+"start": 13.083,
+"end": 13.307
+},
+{
+"text": "owns",
+"start": 13.382,
+"end": 13.606
+},
+{
+"text": "stocks",
+"start": 13.83,
+"end": 14.055
+},
+{
+"text": "after",
+"start": 14.129,
+"end": 14.428
+},
+{
+"text": "NFC",
+"start": 14.578,
+"end": 14.952
+},
+{
+"text": "wins.",
+"start": 15.027,
+"end": 15.579
+},
+{
+"text": "Two",
+"start": 15.649,
+"end": 15.724
+},
+{
+"text": "thousand",
+"start": 15.799,
+"end": 16.098
+},
+{
+"text": "five",
+"start": 16.247,
+"end": 16.397
+},
+{
+"text": "to",
+"start": 16.471,
+"end": 16.621
+},
+{
+"text": "two",
+"start": 16.658,
+"end": 16.696
+},
+{
+"text": "thousand",
+"start": 16.77,
+"end": 17.144
+},
+{
+"text": "seven:",
+"start": 17.256,
+"end": 17.559
+},
+{
+"text": "AFC,",
+"start": 17.633,
+"end": 18.381
+},
+{
+"text": "AFC,",
+"start": 18.456,
+"end": 19.278
+},
+{
+"text": "AFC.",
+"start": 19.353,
+"end": 20.017
+},
+{
+"text": "He",
+"start": 20.076,
+"end": 20.225
+},
+{
+"text": "sits",
+"start": 20.275,
+"end": 20.375
+},
+{
+"text": "in",
+"start": 20.449,
+"end": 20.599
+},
+{
+"text": "cash.",
+"start": 20.823,
+"end": 21.158
+},
+{
+"text": "The",
+"start": 21.195,
+"end": 21.233
+},
+{
+"text": "market",
+"start": 21.42,
+"end": 21.607
+},
+{
+"text": "climbs",
+"start": 21.644,
+"end": 21.98
+},
+{
+"text": "anyway.",
+"start": 22.093,
+"end": 22.494
+},
+{
+"text": "In",
+"start": 22.569,
+"end": 22.644
+},
+{
+"text": "twenty",
+"start": 22.719,
+"end": 22.943
+},
+{
+"text": "years,",
+"start": 23.092,
+"end": 23.429
+},
+{
+"text": "the",
+"start": 23.466,
+"end": 23.541
+},
+{
+"text": "AFC",
+"start": 23.616,
+"end": 24.064
+},
+{
+"text": "won",
+"start": 24.139,
+"end": 24.438
+},
+{
+"text": "twelve",
+"start": 24.55,
+"end": 24.887
+},
+{
+"text": "times.",
+"start": 24.962,
+"end": 25.709
+},
+{
+"text": "Stocks",
+"start": 25.784,
+"end": 26.233
+},
+{
+"text": "still",
+"start": 26.307,
+"end": 26.606
+},
+{
+"text": "rose",
+"start": 26.756,
+"end": 26.905
+},
+{
+"text": "in",
+"start": 26.98,
+"end": 27.13
+},
+{
+"text": "ten",
+"start": 27.204,
+"end": 27.279
+},
+{
+"text": "of",
+"start": 27.354,
+"end": 27.429
+},
+{
+"text": "those",
+"start": 27.541,
+"end": 27.653
+},
+{
+"text": "years.",
+"start": 27.84,
+"end": 28.401
+},
+{
+"text": "The",
+"start": 28.476,
+"end": 28.55
+},
+{
+"text": "legend",
+"start": 28.7,
+"end": 28.849
+},
+{
+"text": "is",
+"start": 28.924,
+"end": 28.999
+},
+{
+"text": "right",
+"start": 29.074,
+"end": 29.298
+},
+{
+"text": "just",
+"start": 29.373,
+"end": 29.672
+},
+{
+"text": "eight",
+"start": 29.784,
+"end": 29.896
+},
+{
+"text": "times",
+"start": 30.083,
+"end": 30.27
+},
+{
+"text": "out",
+"start": 30.307,
+"end": 30.345
+},
+{
+"text": "of",
+"start": 30.419,
+"end": 30.494
+},
+{
+"text": "twenty.",
+"start": 30.569,
+"end": 30.921
+},
+{
+"text": "Now,",
+"start": 30.993,
+"end": 31.516
+},
+{
+"text": "that",
+"start": 31.666,
+"end": 31.815
+},
+{
+"text": "upset.",
+"start": 31.89,
+"end": 32.522
+},
+{
+"text": "February",
+"start": 32.597,
+"end": 33.045
+},
+{
+"text": "two",
+"start": 33.195,
+"end": 33.27
+},
+{
+"text": "thousand",
+"start": 33.344,
+"end": 33.643
+},
+{
+"text": "eight.",
+"start": 33.718,
+"end": 34.316
+},
+{
+"text": "The",
+"start": 34.354,
+"end": 34.391
+},
+{
+"text": "Giants",
+"start": 34.541,
+"end": 34.989
+},
+{
+"text": "stun",
+"start": 35.139,
+"end": 35.513
+},
+{
+"text": "the",
+"start": 35.55,
+"end": 35.587
+},
+{
+"text": "unbeaten",
+"start": 35.737,
+"end": 36.111
+},
+{
+"text": "Patriots.",
+"start": 36.186,
+"end": 37.008
+},
+{
+"text": "NFC!",
+"start": 37.083,
+"end": 37.868
+},
+{
+"text": "He",
+"start": 37.943,
+"end": 38.092
+},
+{
+"text": "buys",
+"start": 38.129,
+"end": 38.391
+},
+{
+"text": "Monday",
+"start": 38.466,
+"end": 38.69
+},
+{
+"text": "morning.",
+"start": 38.765,
+"end": 39.174
+},
+{
+"text": "Then",
+"start": 39.249,
+"end": 39.623
+},
+{
+"text": "the",
+"start": 39.698,
+"end": 39.773
+},
+{
+"text": "crash.",
+"start": 39.847,
+"end": 40.744
+},
+{
+"text": "Forty",
+"start": 40.819,
+"end": 41.044
+},
+{
+"text": "percent,",
+"start": 41.118,
+"end": 41.866
+},
+{
+"text": "gone",
+"start": 41.941,
+"end": 42.24
+},
+{
+"text": "before",
+"start": 42.352,
+"end": 42.464
+},
+{
+"text": "the",
+"start": 42.539,
+"end": 42.614
+},
+{
+"text": "next",
+"start": 42.726,
+"end": 42.838
+},
+{
+"text": "kickoff.",
+"start": 42.95,
+"end": 43.751
+},
+{
+"text": "Twenty",
+"start": 43.826,
+"end": 44.05
+},
+{
+"text": "years",
+"start": 44.2,
+"end": 44.424
+},
+{
+"text": "later.",
+"start": 44.499,
+"end": 44.922
+},
+{
+"text": "Super",
+"start": 44.997,
+"end": 45.221
+},
+{
+"text": "Bowl",
+"start": 45.296,
+"end": 45.445
+},
+{
+"text": "rule:",
+"start": 45.52,
+"end": 45.921
+},
+{
+"text": "eleven",
+"start": 46.033,
+"end": 46.295
+},
+{
+"text": "thousand",
+"start": 46.37,
+"end": 46.818
+},
+{
+"text": "two",
+"start": 46.893,
+"end": 46.968
+},
+{
+"text": "hundred.",
+"start": 47.043,
+"end": 47.482
+},
+{
+"text": "Just",
+"start": 47.557,
+"end": 47.706
+},
+{
+"text": "holding:",
+"start": 47.893,
+"end": 48.305
+},
+{
+"text": "seventy-one",
+"start": 48.38,
+"end": 48.903
+},
+{
+"text": "thousand.",
+"start": 49.052,
+"end": 49.594
+},
+{
+"text": "Great",
+"start": 49.781,
+"end": 49.819
+},
+{
+"text": "game.",
+"start": 49.893,
+"end": 50.355
+},
+{
+"text": "Terrible",
+"start": 50.426,
+"end": 50.875
+},
+{
+"text": "signal.",
+"start": 50.95,
+"end": 51.407
+}
+]
+}

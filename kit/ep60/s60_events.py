@@ -1,0 +1,26 @@
+EVENTS = [
+    (0.02, 540, 470, [GOLD, C["white"]], 1.6),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["upset"], 540, 560, [GOLD, C["white"]], 1.0),
+    (T["rise"], 300, 800, [GRNC, C["white"]], 1.1),
+    (T["fall"], 780, 800, [REDC, C["white"]], 1.1),
+    (T["NFC2"], 540, 760, [GRNC, C["white"]], 1.0),
+    (T["afc_a"], 220, 1090, [REDC, C["white"]], 0.8), (T["afc_b"], 540, 1090, [REDC, C["white"]], 0.8), (T["afc_c"], 860, 1090, [REDC, C["white"]], 0.8),
+    (T["climbs"], 540, 470, [GRNC, C["white"]], 1.1),
+    (T["twelve"], 540, 470, [GOLD, C["white"]], 1.0),
+    (T["ten"], 540, 900, [GRNC, C["white"]], 1.2),
+    (T["eight"], 540, 1090, [GOLD, REDC, C["white"]], 1.3),
+    (T["Now"], 540, 520, [GOLD, C["white"]], 1.2),
+    (T["NFCx"], 540, 760, [GRNC, GOLD, C["white"]], 1.5),
+    (T["buys"], 540, 1090, [GRNC, C["white"]], 1.0),
+    (T["crash"], 540, 760, [REDC, C["white"]], 1.2),
+    (T["Forty"], 540, 1090, [REDC, C["white"]], 1.4),
+    (T["rev1"], 540, 515, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 720, [HCOL, GOLD, C["white"]], 1.6),
+    (T["Verd"], 540, 470, [GOLD, C["white"]], 1.3),
+    (T["big"], 550, 700, [GOLD, C["white"], REDC], 1.6),
+]
+PUNCH = [0.02, T["A"], T["B"], T["upset"], T["rise"], T["fall"], T["NFC2"], T["afc_c"], T["climbs"], T["twelve"], T["eight"],
+         T["Now"], T["NFCx"], T["crash"], T["Forty"], T["rev1"], T["rev2"], T["Verd"], T["big"]]
+FLASH = [0.02, T["NFCx"], T["Now"], T["Forty"], T["rev2"], T["Verd"]]

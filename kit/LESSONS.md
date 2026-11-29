@@ -1010,3 +1010,30 @@ SYNTHESIS: put the surprising, TRUE tension (a number) at second 0, keep the ver
 - CHROME: one browser (2e2f69c6, "Browser 1"); select_browser OK; tabs_context_mcp(createIfEmpty) / navigate -> "No group with id: N" at 14:41,
   14:53, 15:04, 15:10. Push sent at the start; files + texts delivered for manual upload. Computer-use on the desktop would need a live approval
   (request_access) -> not usable in an unattended run.
+
+---------------------------------------------------------------------------------------------------------------------
+## 41. Added after #58 + #59 + #60 (2026-11-29, Sunday) — produced, UPLOAD FAILED (Chrome, 4th day in a row)
+- Worked examples: `kit/ep58/` (A 17:30, V1 trend: S&P November 2026 MTD -3.73% (7,580.07 -> 7,297.49), on pace for the worst November since
+  2008 (24/7 Wall St 11-28 + Puzzle Cap Research). Rule: SPY month total return <= -3.7% -> sell at the next month's first open, sit out one
+  month, back at the following month's first open. $53,888 vs $70,214; 31 such months, the next month rose 16 times; in front Feb 2008 - Jan
+  2019; hidden thing = April 2020 (+12.7%, best SPY month 2005-2024) watched from cash, never led again after 2020-04-07. month_page()
+  calendar sheet with % + stamp, 31-card "coin" grid, rule cards SELL/SKIP/BUY), `kit/ep59/` (B 23:30, V0 belief: bullish engulfing on RAW
+  candles -> buy next open, sell 5 trading days later; $7,424 vs $70,214, 153 signals / 138 trades / 48.6% winners, account peak Sep 2005;
+  hidden thing = the Aug 14 2015 signal sold at the Aug 24 2015 flash-crash open (-10.2%). engulf_pair() schematic, 138-dot grid, cz_chart on
+  Aug 2015 real candles, race_chart(show_bh=False) "his account only" scene with a gold peak dot) and `kit/ep60/` (C 04:30, V0: Super Bowl
+  Indicator, simple conference version: NFC win -> own SPY from the Monday open to the next Super Bowl Monday, AFC -> cash; 20 game dates +
+  winners hard-coded and asserted in bt60.py; $11,159 vs $70,979 (same dates from 2005-02-07); AFC years up 10 of 12; legend right 8 of 20;
+  hidden thing = Super Bowl XLII Feb 3 2008 (Giants 17, Patriots 14, 18-0 before) -> in for 2008 (-40% adj / -41% raw). football() generic
+  ball (no logos), conf_tile(), scoreboard card). Scene files = ep57 scenes + #58 overrides (+ #59, + #60 overrides). Same run recipe.
+- SAME-DAY FINAL CHECK AGAIN: the first B candidate (VIX < 12 "calm before the storm" -> $54,406) had almost A's final ($53,888) -> moved to
+  the backlog; picked bullish engulfing instead. Compute all three finals before writing scripts.
+- COMMENT STICKER TOO SHORT: ending the "guess" sticker at the next sentence (news word at 6.0 s) left it on screen 0.15 s in the first snap.
+  Always run it T["B"]+0.1 .. T["B"]+2.2 and draw it on top of the race chart.
+- CANDLE PATTERNS: detect on RAW Open/Close (what chart users see), trade on adjusted fills. Yahoo's SPY open on 2015-08-24 is 187.49 (the
+  chaotic auction) — say "at the open, into free fall", not a specific intraday low.
+- "Coin flip" wording used in #58 -> don't reuse on the next days (anti-template); #59 said "wins fewer than half" instead.
+- Cover headline pattern check: "WRONG MONTH SKIPPED." / "IT FIRED FRIDAY." / "ONE GAME DECIDED IT." — all literally backed by the payoff scene.
+- Timing: clone 14:41 -> A delivered ~14:57, B ~15:06, C ~15:15 (container clock). TTS credits 837/822/809. 136/135/135 words -> 58.2/61.9/62.1 s
+  raw -> tight + TEMPO 1.04/1.06/1.07 -> 49.6/50.3/51.4 s voice. Loudness -14.3/-14.5/-14.2 LUFS, -2.0/-1.4/-2.8 dBTP (alimiter 0.70).
+- CHROME: one browser (2e2f69c6, "Browser 1"); select_browser OK; tabs_context_mcp(createIfEmpty) / navigate -> "No group with id: N" at the
+  start and again after A. Push sent at the start; files + texts delivered for manual upload. Subscribr searches still used up (11-29).
