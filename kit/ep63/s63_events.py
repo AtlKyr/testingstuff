@@ -1,0 +1,26 @@
+EVENTS = [
+    (0.02, 540, 470, [GOLD, C["white"]], 1.6),
+    (T["twelve"], 540, 760, [GRNC, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["last"], 540, 560, [GOLD, C["white"]], 1.0),
+    (T["Keltner"], 540, 470, [VIOC, C["white"]], 1.1),
+    (T["Buy"], 540, 800, [GRNC, C["white"]], 1.0),
+    (T["Sell"], 540, 800, [REDC, C["white"]], 1.0),
+    (T["trade"], 540, 1090, [GOLD, C["white"]], 1.2),
+    (T["barely"], 540, 900, [GRNC, C["white"]], 1.0),
+    (T["middle2"], 540, 800, [REDC, C["white"]], 1.0),
+    (T["three"], 540, 1090, [GOLD, C["white"]], 1.0),
+    (T["Now"], 540, 520, [GOLD, C["white"]], 1.2),
+    (T["t24"], 540, 700, [GOLD, C["white"]], 1.3),
+    (T["half"], 540, 1090, [VIOC, C["white"]], 1.0),
+    (T["t25"], 300, 700, [GRNC, C["white"]], 1.3),
+    (T["one"], 780, 980, [REDC, C["white"]], 1.2),
+    (T["rev1"], 540, 515, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 720, [HCOL, GOLD, C["white"]], 1.6),
+    (T["Verd"], 540, 470, [GOLD, C["white"]], 1.3),
+    (T["bigv"], 550, 700, [GOLD, C["white"], REDC], 1.6),
+]
+PUNCH = [0.02, T["twelve"], T["A"], T["B"], T["last"], T["Keltner"], T["Buy"], T["Sell"], T["trade"], T["barely"], T["middle2"], T["three"],
+         T["Now"], T["t24"], T["half"], T["t25"], T["one"], T["rev1"], T["rev2"], T["Verd"], T["bigv"]]
+FLASH = [0.02, T["Keltner"], T["Now"], T["one"], T["rev2"], T["Verd"]]

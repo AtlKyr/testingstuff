@@ -1,0 +1,31 @@
+import sys; sys.path.insert(0, ".."); sys.path.insert(0, ".")
+import math, os
+from coverlib import *
+from PIL import ImageDraw
+cv = Cover()
+cv.paste(vgrad(S(W), S(H), (40, 30, 8), (6, 4, 1)).convert("RGBA"))
+cv.paste(radial(S(W), S(H), S(540), S(880), S(760), (255, 200, 80), 0.18))
+G = Image.new("RGBA", cv.im.size, (0, 0, 0, 0)); g = ImageDraw.Draw(G)
+INK = (20, 24, 28, 255); GOLD = (255, 210, 74, 255); GREY = (52, 58, 74, 255); WHT = (245, 245, 245, 255)
+AN = os.path.expanduser("~/.fonts/anton-latin-400-normal.ttf")
+def cell(cx, cy, lab, hot, rot):
+    P = Image.new("RGBA", (S(190), S(190)), (0, 0, 0, 0)); p = ImageDraw.Draw(P)
+    p.rounded_rectangle([S(15), S(15), S(175), S(175)], radius=S(20), fill=GOLD if hot else GREY, outline=INK, width=S(9))
+    p.text((S(95), S(98)), lab, font=ImageFont.truetype(AN, S(92)), fill=INK if hot else (150, 156, 170, 255), anchor="mm")
+    P = P.rotate(rot, resample=Image.BICUBIC, expand=True)
+    G.alpha_composite(P, (S(cx) - P.size[0] // 2, S(cy) - P.size[1] // 2))
+for k, (lab, hot) in enumerate((("29", False), ("30", True), ("1", True), ("2", True), ("3", True))):
+    cell(150 + k * 195, 860 + (k % 2) * 30, lab, hot, (-6, 4, -3, 5, -4)[k])
+g.text((S(900), S(1050)), "?", font=ImageFont.truetype(AN, S(150)), fill=GOLD, anchor="mm", stroke_width=S(9), stroke_fill=INK)
+cv.glow(G, (255, 200, 80), 26, 0.5)
+cv.paste(G)
+cv.bottom_fade(1250, alpha=0.95)
+cv.stamp("CASE #61", 300, 150, 70, sub="STRATEGY AUTOPSY", rot=-4)
+cv.title("ONE YEAR", 540, 340, 200, (255, 255, 255), (220, 235, 255), rot=-4, stroke=12, glow_col=(255, 90, 110), glow=22)
+cv.title("BROKE IT.", 540, 570, 200, (255, 236, 160), (255, 150, 60), rot=-4, stroke=13, glow_col=(255, 150, 60), glow=26)
+cv.redacted("WINNER:", 470, 1195, 760, 116, rot=-3)
+roc = rocco_sprite(19, "shock", "party", None)
+cv.sprite(roc, 270, 1240, spot=(255, 230, 190))
+cv.title("4 MAGIC DAYS?", 540, 1790, 115, (255, 255, 255), (255, 214, 64), stroke=12, extrude=12, glow_col=(0, 0, 0), glow=22)
+cv.save("StrategyAutopsy_61_kapak.png")
+print("ok")

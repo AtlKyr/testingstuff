@@ -1037,3 +1037,31 @@ SYNTHESIS: put the surprising, TRUE tension (a number) at second 0, keep the ver
   raw -> tight + TEMPO 1.04/1.06/1.07 -> 49.6/50.3/51.4 s voice. Loudness -14.3/-14.5/-14.2 LUFS, -2.0/-1.4/-2.8 dBTP (alimiter 0.70).
 - CHROME: one browser (2e2f69c6, "Browser 1"); select_browser OK; tabs_context_mcp(createIfEmpty) / navigate -> "No group with id: N" at the
   start and again after A. Push sent at the start; files + texts delivered for manual upload. Subscribr searches still used up (11-29).
+
+---------------------------------------------------------------------------------------------------------------------
+## 42. Added after #61 + #62 + #63 (2026-11-30, Monday = last trading day of November) — produced, UPLOAD FAILED (Chrome, 5th day)
+- Worked examples: `kit/ep61/` (A 17:30, V0 trend: S&P +5.6% week = best week of 2026 + month-end. TWIN RACE with complementary exposure: Twin A
+  owns SPY only on the turn of the month (last trading day + first 3, close-to-close), Twin B every other day; both + = buy & hold. $11,921 vs
+  $36,824 (B&H $70,949); A led 2008-2012 (1.44x Feb 2009), hidden thing = 2013 (SPY +32%, A +3%, last lead 2013-09-06). day_cell()/month_turn()
+  calendar strip with glowing magic days, cal_month() page prop, bar13() year bars), `kit/ep62/` (B 23:30, V1: VIX close < 12 -> sell next open,
+  >= 20 -> buy back (ep62 reads ../ep24/vix.csv — copy it in); $53,914 vs $70,214, 553 days under 12, 5 of 12 rebuys cheaper; hidden thing = 2017
+  in cash all year (+22%). calm_sea(), storm_cloud(), sale_grid() 12 cards green/red on the spoken word, vix17() VIX line with a green "under 12"
+  zone, raw_zoom with IN CASH band) and `kit/ep63/` (C 04:30, V1: Keltner Channel EMA20 +/- 2 ATR10 breakout; $15,911 vs $71,666, max DD -12%,
+  ZERO trades in 2008, longest trade 54 days; hidden thing = 2024 (59% invested, +1% vs +25%). kel_chart() = real price + filled band + dashed
+  middle line + real BUY/SELL dots, crash_card() "HE WAS IN: x%", prop_tag63 price tag holding the frame-0 number). Scene files = ep60 scenes +
+  #61 overrides (+ #62, + #63 overrides appended). Same run recipe (PYTHONPATH=/home/claude/short, inside epNN/).
+- DATA FILE vs TIMING FILE: in #61 SCENES was put into sNN_data.py; copying that data file for #62 carried #61's SCENES (KeyError on old T keys).
+  Keep SCENES in sNN_timing.py only (or strip it when copying the data file).
+- SAME-DAY ARC CHECK, TREND INDICATORS: every daily trend follower tested (Keltner, EMA 9/21, DMI, Aroon, TRIX, SMA 5/20) has the same arc
+  "sat out 2008, led until ~2011, then lagged" (kit/ep63/x_cands/arc.py prints lead %, last lead day, 2008/2020/2022). When slot A already has a
+  2008-lead arc, tell the indicator's story through another fact (max DD, longest trade, a recent year) and keep 2008 to one line.
+- HIDDEN-THING VARIETY: all three hidden things today were a YEAR (2013 / 2017 / 2024). Next day: a day, a trade, a rule, a person — not a year.
+- TRANSCRIPT PATCH WORKS AGAIN: reading the session jsonl and extracting the project_read string (LESSONS 30 recipe) was allowed on 2026-11-30
+  -> backlog patched with str.replace + asserts instead of retyping.
+- PROPS vs CAPTIONS: prop_umbrella on the px-24 hook Rocco (and on px 19 in caption scenes) reaches the caption line (y~1240). Use a small hand
+  prop at (x+170, y-170) scale ~0.6 (gauge / price tag) instead.
+- Timing: clone 14:41 -> A delivered ~14:57, B ~15:05, C ~15:13 (container clock). TTS credits 803/834/824. 138/138/136 words -> 57.9/60.5/57.8 s raw
+  -> tight + TEMPO 1.04/1.06/1.04 -> 50.7/49.5/48.6 s voice. Loudness -14.4/-14.3/-14.4 LUFS, -2.4/-1.6/-2.0 dBTP (alimiter 0.70).
+- CHROME: one browser (2e2f69c6, "Browser 1"); tabs_context_mcp(createIfEmpty) -> "No group with id: N" at the start and before each of A/B/C
+  (4 tries); tabs_create_mcp -> "no tab group of its own"; navigate -> "tabs_context_mcp returned an error". Push sent at the start; files + texts
+  delivered for manual upload. Supermetrics YT2 TRIAL_EXPIRED; Subscribr searches still used up (11-30).

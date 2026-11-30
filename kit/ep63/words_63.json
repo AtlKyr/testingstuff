@@ -1,0 +1,684 @@
+{
+"words": [
+{
+"text": "Its",
+"start": 0.008,
+"end": 0.162
+},
+{
+"text": "worst",
+"start": 0.316,
+"end": 0.547
+},
+{
+"text": "drop",
+"start": 0.624,
+"end": 0.855
+},
+{
+"text": "ever:",
+"start": 1.008,
+"end": 1.624
+},
+{
+"text": "just",
+"start": 1.739,
+"end": 1.855
+},
+{
+"text": "twelve",
+"start": 1.931,
+"end": 2.162
+},
+{
+"text": "percent.",
+"start": 2.316,
+"end": 2.855
+},
+{
+"text": "Ride",
+"start": 3.316,
+"end": 3.47
+},
+{
+"text": "the",
+"start": 3.508,
+"end": 3.547
+},
+{
+"text": "channel,",
+"start": 3.624,
+"end": 3.931
+},
+{
+"text": "A?",
+"start": 4.047,
+"end": 4.254
+},
+{
+"text": "Or",
+"start": 4.265,
+"end": 4.342
+},
+{
+"text": "just",
+"start": 4.419,
+"end": 4.573
+},
+{
+"text": "hold,",
+"start": 4.65,
+"end": 5.111
+},
+{
+"text": "B?",
+"start": 5.188,
+"end": 5.496
+},
+{
+"text": "The",
+"start": 5.957,
+"end": 6.034
+},
+{
+"text": "last",
+"start": 6.111,
+"end": 6.342
+},
+{
+"text": "year",
+"start": 6.419,
+"end": 6.65
+},
+{
+"text": "settles",
+"start": 6.804,
+"end": 7.111
+},
+{
+"text": "this.",
+"start": 7.188,
+"end": 7.496
+},
+{
+"text": "It's",
+"start": 7.593,
+"end": 7.747
+},
+{
+"text": "the",
+"start": 7.824,
+"end": 7.901
+},
+{
+"text": "Keltner",
+"start": 7.978,
+"end": 8.285
+},
+{
+"text": "Channel,",
+"start": 8.362,
+"end": 8.78
+},
+{
+"text": "a",
+"start": 8.857,
+"end": 8.934
+},
+{
+"text": "chart",
+"start": 9.011,
+"end": 9.165
+},
+{
+"text": "traders'",
+"start": 9.242,
+"end": 9.704
+},
+{
+"text": "favorite:",
+"start": 9.78,
+"end": 10.38
+},
+{
+"text": "a",
+"start": 10.457,
+"end": 10.534
+},
+{
+"text": "band",
+"start": 10.611,
+"end": 10.918
+},
+{
+"text": "around",
+"start": 10.995,
+"end": 11.303
+},
+{
+"text": "the",
+"start": 11.341,
+"end": 11.38
+},
+{
+"text": "price.",
+"start": 11.457,
+"end": 12.149
+},
+{
+"text": "Close",
+"start": 12.38,
+"end": 12.611
+},
+{
+"text": "above",
+"start": 12.726,
+"end": 12.841
+},
+{
+"text": "the",
+"start": 12.88,
+"end": 12.918
+},
+{
+"text": "top",
+"start": 12.995,
+"end": 13.149
+},
+{
+"text": "band?",
+"start": 13.226,
+"end": 13.58
+},
+{
+"text": "Buy.",
+"start": 13.695,
+"end": 14.052
+},
+{
+"text": "Fall",
+"start": 14.151,
+"end": 14.305
+},
+{
+"text": "back",
+"start": 14.382,
+"end": 14.536
+},
+{
+"text": "under",
+"start": 14.613,
+"end": 14.767
+},
+{
+"text": "the",
+"start": 14.805,
+"end": 14.843
+},
+{
+"text": "middle",
+"start": 14.92,
+"end": 15.074
+},
+{
+"text": "line?",
+"start": 15.228,
+"end": 15.436
+},
+{
+"text": "Sell.",
+"start": 15.612,
+"end": 15.934
+},
+{
+"text": "Two",
+"start": 15.992,
+"end": 16.069
+},
+{
+"text": "thousand",
+"start": 16.146,
+"end": 16.453
+},
+{
+"text": "eight:",
+"start": 16.53,
+"end": 16.917
+},
+{
+"text": "no",
+"start": 16.994,
+"end": 17.071
+},
+{
+"text": "breakout,",
+"start": 17.148,
+"end": 17.84
+},
+{
+"text": "so",
+"start": 17.955,
+"end": 18.071
+},
+{
+"text": "no",
+"start": 18.301,
+"end": 18.378
+},
+{
+"text": "trade.",
+"start": 18.532,
+"end": 18.913
+},
+{
+"text": "He",
+"start": 18.974,
+"end": 19.051
+},
+{
+"text": "sits",
+"start": 19.128,
+"end": 19.359
+},
+{
+"text": "the",
+"start": 19.436,
+"end": 19.513
+},
+{
+"text": "whole",
+"start": 19.59,
+"end": 19.744
+},
+{
+"text": "crash",
+"start": 19.82,
+"end": 20.128
+},
+{
+"text": "out",
+"start": 20.205,
+"end": 20.359
+},
+{
+"text": "in",
+"start": 20.436,
+"end": 20.513
+},
+{
+"text": "cash.",
+"start": 20.667,
+"end": 21.2
+},
+{
+"text": "In",
+"start": 21.436,
+"end": 21.513
+},
+{
+"text": "every",
+"start": 21.667,
+"end": 21.898
+},
+{
+"text": "big",
+"start": 21.975,
+"end": 22.129
+},
+{
+"text": "crash,",
+"start": 22.206,
+"end": 22.667
+},
+{
+"text": "he's",
+"start": 22.744,
+"end": 22.975
+},
+{
+"text": "barely",
+"start": 23.09,
+"end": 23.36
+},
+{
+"text": "in.",
+"start": 23.436,
+"end": 23.688
+},
+{
+"text": "But",
+"start": 23.924,
+"end": 24.078
+},
+{
+"text": "every",
+"start": 24.155,
+"end": 24.462
+},
+{
+"text": "rally",
+"start": 24.539,
+"end": 24.924
+},
+{
+"text": "ends",
+"start": 25.001,
+"end": 25.308
+},
+{
+"text": "at",
+"start": 25.385,
+"end": 25.462
+},
+{
+"text": "that",
+"start": 25.539,
+"end": 25.616
+},
+{
+"text": "middle",
+"start": 25.693,
+"end": 25.924
+},
+{
+"text": "line.",
+"start": 26.001,
+"end": 26.356
+},
+{
+"text": "He",
+"start": 26.528,
+"end": 26.682
+},
+{
+"text": "never",
+"start": 26.759,
+"end": 26.99
+},
+{
+"text": "holds",
+"start": 27.067,
+"end": 27.221
+},
+{
+"text": "a",
+"start": 27.259,
+"end": 27.298
+},
+{
+"text": "trade",
+"start": 27.374,
+"end": 27.605
+},
+{
+"text": "longer",
+"start": 27.682,
+"end": 27.99
+},
+{
+"text": "than",
+"start": 28.067,
+"end": 28.144
+},
+{
+"text": "three",
+"start": 28.298,
+"end": 28.451
+},
+{
+"text": "months.",
+"start": 28.528,
+"end": 28.99
+},
+{
+"text": "Now,",
+"start": 29.112,
+"end": 29.496
+},
+{
+"text": "that",
+"start": 29.727,
+"end": 29.881
+},
+{
+"text": "last",
+"start": 30.035,
+"end": 30.342
+},
+{
+"text": "year.",
+"start": 30.419,
+"end": 30.881
+},
+{
+"text": "Two",
+"start": 31.002,
+"end": 31.078
+},
+{
+"text": "thousand",
+"start": 31.232,
+"end": 31.463
+},
+{
+"text": "twenty-four.",
+"start": 31.54,
+"end": 32.27
+},
+{
+"text": "He's",
+"start": 32.437,
+"end": 32.591
+},
+{
+"text": "in",
+"start": 32.629,
+"end": 32.668
+},
+{
+"text": "the",
+"start": 32.745,
+"end": 32.783
+},
+{
+"text": "market",
+"start": 32.822,
+"end": 33.206
+},
+{
+"text": "more",
+"start": 33.283,
+"end": 33.36
+},
+{
+"text": "than",
+"start": 33.437,
+"end": 33.514
+},
+{
+"text": "half",
+"start": 33.668,
+"end": 33.898
+},
+{
+"text": "the",
+"start": 33.975,
+"end": 34.052
+},
+{
+"text": "time.",
+"start": 34.245,
+"end": 34.451
+},
+{
+"text": "The",
+"start": 34.602,
+"end": 34.678
+},
+{
+"text": "S",
+"start": 34.755,
+"end": 34.909
+},
+{
+"text": "and",
+"start": 34.986,
+"end": 35.063
+},
+{
+"text": "P",
+"start": 35.14,
+"end": 35.217
+},
+{
+"text": "jumps",
+"start": 35.371,
+"end": 35.602
+},
+{
+"text": "twenty-five",
+"start": 35.678,
+"end": 36.294
+},
+{
+"text": "percent.",
+"start": 36.448,
+"end": 36.986
+},
+{
+"text": "He",
+"start": 37.057,
+"end": 37.134
+},
+{
+"text": "makes",
+"start": 37.211,
+"end": 37.518
+},
+{
+"text": "one",
+"start": 37.749,
+"end": 37.826
+},
+{
+"text": "percent.",
+"start": 37.98,
+"end": 38.442
+},
+{
+"text": "Twenty",
+"start": 39.092,
+"end": 39.13
+},
+{
+"text": "years",
+"start": 39.284,
+"end": 39.515
+},
+{
+"text": "later.",
+"start": 39.592,
+"end": 40.003
+},
+{
+"text": "Keltner",
+"start": 40.06,
+"end": 40.368
+},
+{
+"text": "Channel:",
+"start": 40.445,
+"end": 40.813
+},
+{
+"text": "fifteen",
+"start": 40.887,
+"end": 41.195
+},
+{
+"text": "thousand",
+"start": 41.349,
+"end": 41.733
+},
+{
+"text": "nine",
+"start": 41.81,
+"end": 42.041
+},
+{
+"text": "hundred.",
+"start": 42.118,
+"end": 42.58
+},
+{
+"text": "Just",
+"start": 42.657,
+"end": 42.734
+},
+{
+"text": "holding:",
+"start": 42.81,
+"end": 43.394
+},
+{
+"text": "seventy-one",
+"start": 43.433,
+"end": 43.856
+},
+{
+"text": "thousand",
+"start": 44.01,
+"end": 44.394
+},
+{
+"text": "seven",
+"start": 44.548,
+"end": 44.779
+},
+{
+"text": "hundred.",
+"start": 44.856,
+"end": 45.318
+},
+{
+"text": "Safe",
+"start": 45.641,
+"end": 45.703
+},
+{
+"text": "from",
+"start": 45.78,
+"end": 45.933
+},
+{
+"text": "every",
+"start": 46.087,
+"end": 46.318
+},
+{
+"text": "crash.",
+"start": 46.472,
+"end": 46.992
+},
+{
+"text": "And",
+"start": 47.065,
+"end": 47.373
+},
+{
+"text": "from",
+"start": 47.527,
+"end": 47.681
+},
+{
+"text": "every",
+"start": 47.834,
+"end": 48.065
+},
+{
+"text": "rally.",
+"start": 48.142,
+"end": 48.606
+}
+]
+}

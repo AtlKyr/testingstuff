@@ -1,0 +1,694 @@
+{
+"words": [
+{
+"text": "Up",
+"start": 0.0,
+"end": 0.224
+},
+{
+"text": "five",
+"start": 0.301,
+"end": 0.455
+},
+{
+"text": "point",
+"start": 0.609,
+"end": 0.763
+},
+{
+"text": "six",
+"start": 0.993,
+"end": 1.147
+},
+{
+"text": "percent.",
+"start": 1.224,
+"end": 1.796
+},
+{
+"text": "Buy",
+"start": 1.898,
+"end": 1.975
+},
+{
+"text": "the",
+"start": 2.052,
+"end": 2.09
+},
+{
+"text": "month-end?",
+"start": 2.129,
+"end": 2.782
+},
+{
+"text": "Four",
+"start": 2.975,
+"end": 3.129
+},
+{
+"text": "magic",
+"start": 3.206,
+"end": 3.436
+},
+{
+"text": "days,",
+"start": 3.513,
+"end": 3.898
+},
+{
+"text": "A?",
+"start": 3.975,
+"end": 4.282
+},
+{
+"text": "Or",
+"start": 4.59,
+"end": 4.667
+},
+{
+"text": "the",
+"start": 4.744,
+"end": 4.821
+},
+{
+"text": "other",
+"start": 4.898,
+"end": 5.052
+},
+{
+"text": "seventeen,",
+"start": 5.129,
+"end": 5.898
+},
+{
+"text": "B?",
+"start": 5.975,
+"end": 6.282
+},
+{
+"text": "One",
+"start": 6.438,
+"end": 6.592
+},
+{
+"text": "year",
+"start": 6.669,
+"end": 6.9
+},
+{
+"text": "flips",
+"start": 7.054,
+"end": 7.361
+},
+{
+"text": "this",
+"start": 7.438,
+"end": 7.515
+},
+{
+"text": "whole",
+"start": 7.669,
+"end": 7.9
+},
+{
+"text": "case.",
+"start": 7.977,
+"end": 8.438
+},
+{
+"text": "It's",
+"start": 8.746,
+"end": 8.9
+},
+{
+"text": "Wall",
+"start": 8.977,
+"end": 9.13
+},
+{
+"text": "Street's",
+"start": 9.207,
+"end": 9.592
+},
+{
+"text": "oldest",
+"start": 9.669,
+"end": 9.977
+},
+{
+"text": "calendar",
+"start": 10.054,
+"end": 10.438
+},
+{
+"text": "trick:",
+"start": 10.515,
+"end": 10.878
+},
+{
+"text": "the",
+"start": 10.924,
+"end": 11.001
+},
+{
+"text": "turn",
+"start": 11.077,
+"end": 11.308
+},
+{
+"text": "of",
+"start": 11.347,
+"end": 11.385
+},
+{
+"text": "the",
+"start": 11.462,
+"end": 11.539
+},
+{
+"text": "month.",
+"start": 11.616,
+"end": 12.001
+},
+{
+"text": "Twin",
+"start": 12.337,
+"end": 12.568
+},
+{
+"text": "A",
+"start": 12.722,
+"end": 12.953
+},
+{
+"text": "owns",
+"start": 13.03,
+"end": 13.26
+},
+{
+"text": "stocks",
+"start": 13.453,
+"end": 13.645
+},
+{
+"text": "only",
+"start": 13.722,
+"end": 14.03
+},
+{
+"text": "on",
+"start": 14.068,
+"end": 14.107
+},
+{
+"text": "the",
+"start": 14.183,
+"end": 14.26
+},
+{
+"text": "last",
+"start": 14.337,
+"end": 14.645
+},
+{
+"text": "day",
+"start": 14.722,
+"end": 14.953
+},
+{
+"text": "and",
+"start": 15.03,
+"end": 15.107
+},
+{
+"text": "the",
+"start": 15.183,
+"end": 15.26
+},
+{
+"text": "first",
+"start": 15.337,
+"end": 15.568
+},
+{
+"text": "three",
+"start": 15.722,
+"end": 15.876
+},
+{
+"text": "days",
+"start": 15.953,
+"end": 16.26
+},
+{
+"text": "of",
+"start": 16.299,
+"end": 16.337
+},
+{
+"text": "each",
+"start": 16.414,
+"end": 16.568
+},
+{
+"text": "month.",
+"start": 16.645,
+"end": 17.008
+},
+{
+"text": "Twin",
+"start": 17.239,
+"end": 17.469
+},
+{
+"text": "B",
+"start": 17.546,
+"end": 17.854
+},
+{
+"text": "owns",
+"start": 18.008,
+"end": 18.239
+},
+{
+"text": "every",
+"start": 18.393,
+"end": 18.623
+},
+{
+"text": "other",
+"start": 18.777,
+"end": 18.931
+},
+{
+"text": "day.",
+"start": 19.008,
+"end": 19.289
+},
+{
+"text": "Same",
+"start": 19.398,
+"end": 19.629
+},
+{
+"text": "fees.",
+"start": 19.706,
+"end": 20.168
+},
+{
+"text": "Two",
+"start": 20.475,
+"end": 20.552
+},
+{
+"text": "thousand",
+"start": 20.629,
+"end": 20.937
+},
+{
+"text": "eight",
+"start": 21.014,
+"end": 21.244
+},
+{
+"text": "hits",
+"start": 21.398,
+"end": 21.552
+},
+{
+"text": "them",
+"start": 21.629,
+"end": 21.706
+},
+{
+"text": "both.",
+"start": 21.86,
+"end": 22.299
+},
+{
+"text": "Twin",
+"start": 22.56,
+"end": 22.791
+},
+{
+"text": "A",
+"start": 22.945,
+"end": 23.099
+},
+{
+"text": "drops",
+"start": 23.176,
+"end": 23.484
+},
+{
+"text": "far",
+"start": 23.637,
+"end": 23.868
+},
+{
+"text": "less,",
+"start": 23.945,
+"end": 24.407
+},
+{
+"text": "and",
+"start": 24.484,
+"end": 24.714
+},
+{
+"text": "leads.",
+"start": 24.868,
+"end": 25.522
+},
+{
+"text": "At",
+"start": 25.714,
+"end": 25.791
+},
+{
+"text": "the",
+"start": 25.868,
+"end": 25.907
+},
+{
+"text": "end",
+"start": 25.945,
+"end": 26.099
+},
+{
+"text": "of",
+"start": 26.176,
+"end": 26.214
+},
+{
+"text": "two",
+"start": 26.253,
+"end": 26.33
+},
+{
+"text": "thousand",
+"start": 26.407,
+"end": 26.637
+},
+{
+"text": "twelve,",
+"start": 26.791,
+"end": 27.33
+},
+{
+"text": "he's",
+"start": 27.368,
+"end": 27.56
+},
+{
+"text": "still",
+"start": 27.714,
+"end": 27.868
+},
+{
+"text": "in",
+"start": 27.907,
+"end": 27.945
+},
+{
+"text": "front.",
+"start": 28.099,
+"end": 28.456
+},
+{
+"text": "The",
+"start": 28.496,
+"end": 28.573
+},
+{
+"text": "trick",
+"start": 28.65,
+"end": 28.958
+},
+{
+"text": "looks",
+"start": 29.035,
+"end": 29.265
+},
+{
+"text": "real.",
+"start": 29.342,
+"end": 29.716
+},
+{
+"text": "Now,",
+"start": 29.827,
+"end": 30.211
+},
+{
+"text": "about",
+"start": 30.442,
+"end": 30.75
+},
+{
+"text": "that",
+"start": 30.827,
+"end": 30.903
+},
+{
+"text": "one",
+"start": 31.134,
+"end": 31.288
+},
+{
+"text": "year.",
+"start": 31.442,
+"end": 31.903
+},
+{
+"text": "Two",
+"start": 32.058,
+"end": 32.135
+},
+{
+"text": "thousand",
+"start": 32.212,
+"end": 32.52
+},
+{
+"text": "thirteen.",
+"start": 32.674,
+"end": 33.439
+},
+{
+"text": "The",
+"start": 33.477,
+"end": 33.515
+},
+{
+"text": "market",
+"start": 33.592,
+"end": 33.9
+},
+{
+"text": "soars",
+"start": 34.131,
+"end": 34.515
+},
+{
+"text": "over",
+"start": 34.592,
+"end": 34.746
+},
+{
+"text": "thirty",
+"start": 34.977,
+"end": 35.131
+},
+{
+"text": "percent.",
+"start": 35.285,
+"end": 36.131
+},
+{
+"text": "Twin",
+"start": 36.208,
+"end": 36.439
+},
+{
+"text": "B",
+"start": 36.515,
+"end": 36.823
+},
+{
+"text": "catches",
+"start": 36.939,
+"end": 37.208
+},
+{
+"text": "most",
+"start": 37.285,
+"end": 37.515
+},
+{
+"text": "of",
+"start": 37.554,
+"end": 37.592
+},
+{
+"text": "it.",
+"start": 37.669,
+"end": 37.839
+},
+{
+"text": "Twin",
+"start": 37.877,
+"end": 38.069
+},
+{
+"text": "A",
+"start": 38.223,
+"end": 38.454
+},
+{
+"text": "catches",
+"start": 38.608,
+"end": 38.916
+},
+{
+"text": "three",
+"start": 39.069,
+"end": 39.146
+},
+{
+"text": "percent.",
+"start": 39.3,
+"end": 39.746
+},
+{
+"text": "He",
+"start": 39.86,
+"end": 39.975
+},
+{
+"text": "never",
+"start": 40.052,
+"end": 40.283
+},
+{
+"text": "leads",
+"start": 40.36,
+"end": 40.591
+},
+{
+"text": "again.",
+"start": 40.668,
+"end": 41.129
+},
+{
+"text": "Twenty",
+"start": 41.551,
+"end": 41.782
+},
+{
+"text": "years",
+"start": 41.936,
+"end": 42.167
+},
+{
+"text": "later.",
+"start": 42.244,
+"end": 42.728
+},
+{
+"text": "Twin",
+"start": 42.805,
+"end": 43.035
+},
+{
+"text": "A:",
+"start": 43.112,
+"end": 43.583
+},
+{
+"text": "eleven",
+"start": 43.66,
+"end": 43.968
+},
+{
+"text": "thousand",
+"start": 44.122,
+"end": 44.429
+},
+{
+"text": "nine",
+"start": 44.583,
+"end": 44.737
+},
+{
+"text": "hundred.",
+"start": 44.814,
+"end": 45.277
+},
+{
+"text": "Twin",
+"start": 45.316,
+"end": 45.508
+},
+{
+"text": "B:",
+"start": 45.585,
+"end": 46.277
+},
+{
+"text": "thirty-six",
+"start": 46.354,
+"end": 46.892
+},
+{
+"text": "thousand",
+"start": 47.046,
+"end": 47.354
+},
+{
+"text": "eight",
+"start": 47.585,
+"end": 47.739
+},
+{
+"text": "hundred.",
+"start": 47.816,
+"end": 48.219
+},
+{
+"text": "Four",
+"start": 48.296,
+"end": 48.373
+},
+{
+"text": "magic",
+"start": 48.45,
+"end": 48.681
+},
+{
+"text": "days?",
+"start": 48.758,
+"end": 49.252
+},
+{
+"text": "The",
+"start": 49.281,
+"end": 49.319
+},
+{
+"text": "magic",
+"start": 49.473,
+"end": 49.858
+},
+{
+"text": "ran",
+"start": 50.011,
+"end": 50.165
+},
+{
+"text": "out.",
+"start": 50.242,
+"end": 50.704
+}
+]
+}

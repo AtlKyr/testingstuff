@@ -1,0 +1,25 @@
+EVENTS = [
+    (0.02, 540, 470, [GOLD, C["white"]], 1.6),
+    (T["eerily"], 540, 760, [BLUEC, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["sleepy"], 540, 560, [GOLD, C["white"]], 1.0),
+    (T["storm27"], 540, 700, [REDC, C["white"]], 1.1),
+    (T["twelve"], 540, 700, [GRNC, C["white"]], 1.0),
+    (T["twenty"], 540, 940, [REDC, C["white"]], 1.0),
+    (T["cheaper"], 540, 800, [GRNC, C["white"]], 1.2),
+    (T["smart"], 540, 1090, [GOLD, C["white"]], 1.0),
+    (T["pays"], 540, 470, [REDC, C["white"]], 1.1),
+    (T["Now"], 540, 520, [GOLD, C["white"]], 1.2),
+    (T["seventeen"], 540, 700, [GOLD, C["white"]], 1.3),
+    (T["twelve2"], 540, 800, [GRNC, C["white"]], 1.0),
+    (T["never"], 540, 900, [BLUEC, C["white"]], 1.0),
+    (T["t22"], 540, 1090, [GRNC, GOLD, C["white"]], 1.3),
+    (T["rev1"], 540, 515, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 720, [HCOL, GOLD, C["white"]], 1.6),
+    (T["Verd"], 540, 470, [GOLD, C["white"]], 1.3),
+    (T["big"], 550, 700, [GOLD, C["white"], REDC], 1.6),
+]
+PUNCH = [0.02, T["eerily"], T["A"], T["B"], T["sleepy"], T["storm27"], T["twelve"], T["twenty"], T["cheaper"], T["smart"], T["pays"], T["Now"],
+         T["seventeen"], T["twelve2"], T["t22"], T["rev1"], T["rev2"], T["Verd"], T["big"]]
+FLASH = [0.02, T["storm27"], T["Now"], T["t22"], T["rev2"], T["Verd"]]

@@ -1,0 +1,28 @@
+EVENTS = [
+    (0.02, 540, 470, [GOLD, C["white"]], 1.6),
+    (T["Buy"], 540, 760, [GRNC, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["flips"], 540, 560, [GOLD, C["white"]], 1.0),
+    (T["turn"], 540, 700, [GOLD, C["white"]], 1.1),
+    (T["last"], 300, 700, [GOLD, C["white"]], 0.9),
+    (T["three"], 780, 700, [GOLD, C["white"]], 0.9),
+    (T["every"], 540, 950, [HCOL, C["white"]], 1.0),
+    (T["hits"], 540, 760, [REDC, C["white"]], 1.1),
+    (T["leads"], 540, 1090, [LCOL, GOLD, C["white"]], 1.2),
+    (T["still"], 540, 470, [LCOL, C["white"]], 1.0),
+    (T["real"], 540, 1090, [GOLD, C["white"]], 1.1),
+    (T["Now"], 540, 520, [GOLD, C["white"]], 1.2),
+    (T["thirteen"], 540, 700, [GOLD, C["white"]], 1.3),
+    (T["thirty"], 540, 640, [GRNC, C["white"]], 1.2),
+    (T["most"], 540, 820, [HCOL, C["white"]], 1.0),
+    (T["three110"], 540, 1000, [REDC, C["white"]], 1.1),
+    (T["never"], 540, 900, [REDC, C["white"]], 1.3),
+    (T["rev1"], 540, 515, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 720, [HCOL, GOLD, C["white"]], 1.6),
+    (T["Verd"], 540, 470, [GOLD, C["white"]], 1.3),
+    (T["big"], 550, 700, [GOLD, C["white"], REDC], 1.6),
+]
+PUNCH = [0.02, T["Buy"], T["A"], T["B"], T["flips"], T["turn"], T["three"], T["hits"], T["leads"], T["real"], T["Now"], T["thirteen"],
+         T["thirty"], T["three110"], T["never"], T["rev1"], T["rev2"], T["Verd"], T["big"]]
+FLASH = [0.02, T["Now"], T["thirty"], T["never"], T["rev2"], T["Verd"]]
