@@ -1,0 +1,674 @@
+{
+"words": [
+{
+"text": "Two",
+"start": 0.02,
+"end": 0.239
+},
+{
+"text": "hundred",
+"start": 0.314,
+"end": 0.541
+},
+{
+"text": "forty-seven",
+"start": 0.767,
+"end": 1.447
+},
+{
+"text": "full",
+"start": 1.673,
+"end": 1.824
+},
+{
+"text": "moons.",
+"start": 1.975,
+"end": 2.598
+},
+{
+"text": "Sell",
+"start": 2.694,
+"end": 2.845
+},
+{
+"text": "at",
+"start": 2.92,
+"end": 2.996
+},
+{
+"text": "every",
+"start": 3.071,
+"end": 3.298
+},
+{
+"text": "one?",
+"start": 3.373,
+"end": 3.675
+},
+{
+"text": "Follow",
+"start": 3.774,
+"end": 4.0
+},
+{
+"text": "the",
+"start": 4.038,
+"end": 4.076
+},
+{
+"text": "moon,",
+"start": 4.151,
+"end": 4.491
+},
+{
+"text": "A?",
+"start": 4.528,
+"end": 4.808
+},
+{
+"text": "Or",
+"start": 4.913,
+"end": 5.026
+},
+{
+"text": "just",
+"start": 5.252,
+"end": 5.403
+},
+{
+"text": "hold,",
+"start": 5.479,
+"end": 6.007
+},
+{
+"text": "B?",
+"start": 6.082,
+"end": 6.587
+},
+{
+"text": "The",
+"start": 6.663,
+"end": 6.814
+},
+{
+"text": "other",
+"start": 6.889,
+"end": 6.965
+},
+{
+"text": "half",
+"start": 7.116,
+"end": 7.267
+},
+{
+"text": "of",
+"start": 7.304,
+"end": 7.342
+},
+{
+"text": "the",
+"start": 7.417,
+"end": 7.493
+},
+{
+"text": "month",
+"start": 7.568,
+"end": 7.87
+},
+{
+"text": "holds",
+"start": 7.946,
+"end": 8.172
+},
+{
+"text": "the",
+"start": 8.248,
+"end": 8.285
+},
+{
+"text": "answer.",
+"start": 8.323,
+"end": 8.827
+},
+{
+"text": "The",
+"start": 8.911,
+"end": 8.949
+},
+{
+"text": "legend:",
+"start": 8.986,
+"end": 9.892
+},
+{
+"text": "buy",
+"start": 10.005,
+"end": 10.118
+},
+{
+"text": "at",
+"start": 10.156,
+"end": 10.194
+},
+{
+"text": "the",
+"start": 10.269,
+"end": 10.345
+},
+{
+"text": "new",
+"start": 10.42,
+"end": 10.571
+},
+{
+"text": "moon,",
+"start": 10.722,
+"end": 11.1
+},
+{
+"text": "sell",
+"start": 11.175,
+"end": 11.477
+},
+{
+"text": "at",
+"start": 11.552,
+"end": 11.628
+},
+{
+"text": "the",
+"start": 11.666,
+"end": 11.703
+},
+{
+"text": "full",
+"start": 11.854,
+"end": 11.93
+},
+{
+"text": "moon.",
+"start": 12.081,
+"end": 12.468
+},
+{
+"text": "Two",
+"start": 12.543,
+"end": 12.619
+},
+{
+"text": "weeks",
+"start": 12.694,
+"end": 12.921
+},
+{
+"text": "in,",
+"start": 12.996,
+"end": 13.373
+},
+{
+"text": "two",
+"start": 13.449,
+"end": 13.524
+},
+{
+"text": "weeks",
+"start": 13.6,
+"end": 13.826
+},
+{
+"text": "out,",
+"start": 13.902,
+"end": 14.279
+},
+{
+"text": "for",
+"start": 14.392,
+"end": 14.505
+},
+{
+"text": "twenty",
+"start": 14.694,
+"end": 14.883
+},
+{
+"text": "years.",
+"start": 15.034,
+"end": 15.566
+},
+{
+"text": "Most",
+"start": 15.622,
+"end": 15.773
+},
+{
+"text": "cycles",
+"start": 15.849,
+"end": 16.151
+},
+{
+"text": "even",
+"start": 16.264,
+"end": 16.377
+},
+{
+"text": "win.",
+"start": 16.452,
+"end": 16.866
+},
+{
+"text": "Sounds",
+"start": 16.942,
+"end": 17.243
+},
+{
+"text": "magical.",
+"start": 17.394,
+"end": 17.952
+},
+{
+"text": "Then",
+"start": 18.032,
+"end": 18.334
+},
+{
+"text": "October",
+"start": 18.56,
+"end": 19.013
+},
+{
+"text": "two",
+"start": 19.164,
+"end": 19.24
+},
+{
+"text": "thousand",
+"start": 19.315,
+"end": 19.617
+},
+{
+"text": "eight:",
+"start": 19.768,
+"end": 20.138
+},
+{
+"text": "one",
+"start": 20.214,
+"end": 20.365
+},
+{
+"text": "moon",
+"start": 20.44,
+"end": 20.591
+},
+{
+"text": "cycle,",
+"start": 20.667,
+"end": 21.27
+},
+{
+"text": "minus",
+"start": 21.421,
+"end": 21.572
+},
+{
+"text": "fourteen",
+"start": 21.723,
+"end": 22.101
+},
+{
+"text": "percent.",
+"start": 22.252,
+"end": 22.812
+},
+{
+"text": "Christmas",
+"start": 23.001,
+"end": 23.189
+},
+{
+"text": "twenty",
+"start": 23.265,
+"end": 23.416
+},
+{
+"text": "eighteen:",
+"start": 23.491,
+"end": 24.057
+},
+{
+"text": "minus",
+"start": 24.208,
+"end": 24.359
+},
+{
+"text": "ten",
+"start": 24.51,
+"end": 24.812
+},
+{
+"text": "in",
+"start": 24.887,
+"end": 25.114
+},
+{
+"text": "two",
+"start": 25.189,
+"end": 25.265
+},
+{
+"text": "weeks.",
+"start": 25.416,
+"end": 25.948
+},
+{
+"text": "Twenty",
+"start": 26.023,
+"end": 26.099
+},
+{
+"text": "twenty-two:",
+"start": 26.25,
+"end": 26.858
+},
+{
+"text": "the",
+"start": 26.896,
+"end": 26.933
+},
+{
+"text": "moon",
+"start": 27.084,
+"end": 27.311
+},
+{
+"text": "bites",
+"start": 27.537,
+"end": 27.764
+},
+{
+"text": "again.",
+"start": 27.839,
+"end": 28.292
+},
+{
+"text": "Now,",
+"start": 28.93,
+"end": 29.194
+},
+{
+"text": "that",
+"start": 29.35,
+"end": 29.425
+},
+{
+"text": "other",
+"start": 29.576,
+"end": 29.802
+},
+{
+"text": "half.",
+"start": 29.878,
+"end": 30.331
+},
+{
+"text": "The",
+"start": 30.42,
+"end": 30.495
+},
+{
+"text": "two",
+"start": 30.571,
+"end": 30.722
+},
+{
+"text": "weeks",
+"start": 30.797,
+"end": 31.099
+},
+{
+"text": "he",
+"start": 31.174,
+"end": 31.25
+},
+{
+"text": "sits",
+"start": 31.325,
+"end": 31.552
+},
+{
+"text": "out.",
+"start": 31.627,
+"end": 31.929
+},
+{
+"text": "His",
+"start": 32.12,
+"end": 32.271
+},
+{
+"text": "twin",
+"start": 32.346,
+"end": 32.723
+},
+{
+"text": "does",
+"start": 32.799,
+"end": 32.95
+},
+{
+"text": "the",
+"start": 32.988,
+"end": 33.025
+},
+{
+"text": "opposite:",
+"start": 33.101,
+"end": 33.723
+},
+{
+"text": "buys",
+"start": 33.799,
+"end": 34.1
+},
+{
+"text": "at",
+"start": 34.138,
+"end": 34.176
+},
+{
+"text": "the",
+"start": 34.214,
+"end": 34.251
+},
+{
+"text": "full",
+"start": 34.402,
+"end": 34.553
+},
+{
+"text": "moon,",
+"start": 34.629,
+"end": 35.082
+},
+{
+"text": "sells",
+"start": 35.157,
+"end": 35.534
+},
+{
+"text": "at",
+"start": 35.61,
+"end": 35.685
+},
+{
+"text": "the",
+"start": 35.723,
+"end": 35.761
+},
+{
+"text": "new",
+"start": 35.836,
+"end": 35.987
+},
+{
+"text": "one.",
+"start": 36.063,
+"end": 36.311
+},
+{
+"text": "Same",
+"start": 36.4,
+"end": 36.627
+},
+{
+"text": "sky.",
+"start": 36.702,
+"end": 37.381
+},
+{
+"text": "Same",
+"start": 37.495,
+"end": 37.608
+},
+{
+"text": "market.",
+"start": 37.683,
+"end": 38.128
+},
+{
+"text": "Twenty",
+"start": 38.214,
+"end": 38.515
+},
+{
+"text": "years",
+"start": 38.666,
+"end": 38.893
+},
+{
+"text": "later.",
+"start": 38.968,
+"end": 39.32
+},
+{
+"text": "The",
+"start": 39.384,
+"end": 39.46
+},
+{
+"text": "moon",
+"start": 39.535,
+"end": 39.686
+},
+{
+"text": "trader:",
+"start": 39.762,
+"end": 40.297
+},
+{
+"text": "seven",
+"start": 40.372,
+"end": 40.523
+},
+{
+"text": "thousand",
+"start": 40.674,
+"end": 40.976
+},
+{
+"text": "eight",
+"start": 41.127,
+"end": 41.278
+},
+{
+"text": "hundred.",
+"start": 41.353,
+"end": 41.758
+},
+{
+"text": "His",
+"start": 41.827,
+"end": 41.903
+},
+{
+"text": "twin:",
+"start": 41.978,
+"end": 42.37
+},
+{
+"text": "fifty-four",
+"start": 42.408,
+"end": 43.049
+},
+{
+"text": "thousand.",
+"start": 43.125,
+"end": 43.694
+},
+{
+"text": "Just",
+"start": 43.807,
+"end": 43.92
+},
+{
+"text": "holding:",
+"start": 44.147,
+"end": 44.751
+},
+{
+"text": "seventy",
+"start": 44.788,
+"end": 45.09
+},
+{
+"text": "thousand.",
+"start": 45.128,
+"end": 45.735
+},
+{
+"text": "Same",
+"start": 45.81,
+"end": 46.037
+},
+{
+"text": "moon,",
+"start": 46.112,
+"end": 46.641
+},
+{
+"text": "opposite",
+"start": 46.716,
+"end": 47.018
+},
+{
+"text": "halves.",
+"start": 47.093,
+"end": 47.657
+},
+{
+"text": "That's",
+"start": 47.733,
+"end": 47.846
+},
+{
+"text": "not",
+"start": 47.884,
+"end": 48.035
+},
+{
+"text": "magic.",
+"start": 48.11,
+"end": 48.654
+},
+{
+"text": "That's",
+"start": 48.729,
+"end": 48.88
+},
+{
+"text": "luck.",
+"start": 49.031,
+"end": 49.484
+}
+]
+}

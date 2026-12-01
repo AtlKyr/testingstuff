@@ -1,0 +1,639 @@
+{
+"words": [
+{
+"text": "A",
+"start": 0.02,
+"end": 0.085
+},
+{
+"text": "one",
+"start": 0.245,
+"end": 0.405
+},
+{
+"text": "percent",
+"start": 0.485,
+"end": 0.805
+},
+{
+"text": "gap",
+"start": 0.965,
+"end": 1.125
+},
+{
+"text": "down.",
+"start": 1.285,
+"end": 1.845
+},
+{
+"text": "Does",
+"start": 2.005,
+"end": 2.085
+},
+{
+"text": "it",
+"start": 2.165,
+"end": 2.205
+},
+{
+"text": "always",
+"start": 2.245,
+"end": 2.565
+},
+{
+"text": "fill?",
+"start": 2.645,
+"end": 2.965
+},
+{
+"text": "Trade",
+"start": 3.285,
+"end": 3.525
+},
+{
+"text": "the",
+"start": 3.565,
+"end": 3.605
+},
+{
+"text": "fill,",
+"start": 3.765,
+"end": 4.085
+},
+{
+"text": "A?",
+"start": 4.165,
+"end": 4.405
+},
+{
+"text": "Or",
+"start": 4.725,
+"end": 4.805
+},
+{
+"text": "just",
+"start": 4.885,
+"end": 5.045
+},
+{
+"text": "hold,",
+"start": 5.125,
+"end": 5.605
+},
+{
+"text": "B?",
+"start": 5.685,
+"end": 6.005
+},
+{
+"text": "One",
+"start": 6.565,
+"end": 6.725
+},
+{
+"text": "number",
+"start": 6.805,
+"end": 7.045
+},
+{
+"text": "busts",
+"start": 7.285,
+"end": 7.685
+},
+{
+"text": "this",
+"start": 7.765,
+"end": 7.925
+},
+{
+"text": "whole",
+"start": 8.005,
+"end": 8.245
+},
+{
+"text": "rule.",
+"start": 8.325,
+"end": 8.725
+},
+{
+"text": "The",
+"start": 8.847,
+"end": 8.927
+},
+{
+"text": "rule:",
+"start": 9.007,
+"end": 9.409
+},
+{
+"text": "SPY",
+"start": 9.489,
+"end": 10.129
+},
+{
+"text": "opens",
+"start": 10.209,
+"end": 10.529
+},
+{
+"text": "one",
+"start": 10.609,
+"end": 10.689
+},
+{
+"text": "percent",
+"start": 10.769,
+"end": 11.089
+},
+{
+"text": "lower?",
+"start": 11.169,
+"end": 11.559
+},
+{
+"text": "Buy",
+"start": 11.669,
+"end": 11.829
+},
+{
+"text": "the",
+"start": 11.909,
+"end": 11.989
+},
+{
+"text": "open.",
+"start": 12.069,
+"end": 12.438
+},
+{
+"text": "Sell",
+"start": 12.614,
+"end": 12.854
+},
+{
+"text": "when",
+"start": 12.894,
+"end": 12.934
+},
+{
+"text": "it",
+"start": 13.014,
+"end": 13.094
+},
+{
+"text": "climbs",
+"start": 13.134,
+"end": 13.414
+},
+{
+"text": "back",
+"start": 13.494,
+"end": 13.654
+},
+{
+"text": "to",
+"start": 13.734,
+"end": 13.814
+},
+{
+"text": "yesterday's",
+"start": 13.854,
+"end": 14.294
+},
+{
+"text": "close.",
+"start": 14.374,
+"end": 14.92
+},
+{
+"text": "No",
+"start": 15.004,
+"end": 15.164
+},
+{
+"text": "fill",
+"start": 15.244,
+"end": 15.404
+},
+{
+"text": "by",
+"start": 15.484,
+"end": 15.564
+},
+{
+"text": "the",
+"start": 15.604,
+"end": 15.644
+},
+{
+"text": "bell?",
+"start": 15.724,
+"end": 16.044
+},
+{
+"text": "Sell",
+"start": 16.444,
+"end": 16.684
+},
+{
+"text": "at",
+"start": 16.724,
+"end": 16.764
+},
+{
+"text": "the",
+"start": 16.844,
+"end": 16.884
+},
+{
+"text": "close.",
+"start": 16.924,
+"end": 17.644
+},
+{
+"text": "Two",
+"start": 17.884,
+"end": 17.964
+},
+{
+"text": "thousand",
+"start": 18.044,
+"end": 18.364
+},
+{
+"text": "eight",
+"start": 18.444,
+"end": 18.604
+},
+{
+"text": "brings",
+"start": 18.684,
+"end": 19.004
+},
+{
+"text": "forty-three",
+"start": 19.084,
+"end": 19.564
+},
+{
+"text": "gaps",
+"start": 19.724,
+"end": 20.044
+},
+{
+"text": "in",
+"start": 20.124,
+"end": 20.164
+},
+{
+"text": "a",
+"start": 20.204,
+"end": 20.284
+},
+{
+"text": "single",
+"start": 20.444,
+"end": 20.764
+},
+{
+"text": "year.",
+"start": 20.924,
+"end": 21.295
+},
+{
+"text": "October",
+"start": 21.341,
+"end": 21.741
+},
+{
+"text": "fifteenth:",
+"start": 21.821,
+"end": 22.55
+},
+{
+"text": "no",
+"start": 22.63,
+"end": 22.79
+},
+{
+"text": "fill,",
+"start": 22.95,
+"end": 23.51
+},
+{
+"text": "and",
+"start": 23.55,
+"end": 23.59
+},
+{
+"text": "almost",
+"start": 23.67,
+"end": 23.99
+},
+{
+"text": "eight",
+"start": 24.07,
+"end": 24.23
+},
+{
+"text": "percent",
+"start": 24.31,
+"end": 24.63
+},
+{
+"text": "lower",
+"start": 24.79,
+"end": 25.03
+},
+{
+"text": "by",
+"start": 25.07,
+"end": 25.11
+},
+{
+"text": "the",
+"start": 25.19,
+"end": 25.27
+},
+{
+"text": "close.",
+"start": 25.35,
+"end": 25.886
+},
+{
+"text": "Twenty",
+"start": 25.945,
+"end": 26.185
+},
+{
+"text": "twenty:",
+"start": 26.265,
+"end": 26.747
+},
+{
+"text": "the",
+"start": 26.787,
+"end": 26.827
+},
+{
+"text": "gaps",
+"start": 26.907,
+"end": 27.147
+},
+{
+"text": "return,",
+"start": 27.427,
+"end": 27.797
+},
+{
+"text": "and",
+"start": 27.861,
+"end": 27.941
+},
+{
+"text": "so",
+"start": 28.101,
+"end": 28.181
+},
+{
+"text": "do",
+"start": 28.261,
+"end": 28.341
+},
+{
+"text": "the",
+"start": 28.381,
+"end": 28.421
+},
+{
+"text": "bruises.",
+"start": 28.501,
+"end": 29.131
+},
+{
+"text": "Now,",
+"start": 29.199,
+"end": 29.519
+},
+{
+"text": "about",
+"start": 29.759,
+"end": 29.999
+},
+{
+"text": "that",
+"start": 30.119,
+"end": 30.239
+},
+{
+"text": "one",
+"start": 30.399,
+"end": 30.559
+},
+{
+"text": "number.",
+"start": 30.639,
+"end": 31.086
+},
+{
+"text": "How",
+"start": 31.276,
+"end": 31.436
+},
+{
+"text": "often",
+"start": 31.516,
+"end": 31.756
+},
+{
+"text": "does",
+"start": 31.836,
+"end": 31.916
+},
+{
+"text": "the",
+"start": 31.996,
+"end": 32.076
+},
+{
+"text": "gap",
+"start": 32.156,
+"end": 32.396
+},
+{
+"text": "fill",
+"start": 32.476,
+"end": 32.716
+},
+{
+"text": "the",
+"start": 32.796,
+"end": 32.876
+},
+{
+"text": "same",
+"start": 33.036,
+"end": 33.276
+},
+{
+"text": "day?",
+"start": 33.356,
+"end": 33.688
+},
+{
+"text": "Four",
+"start": 33.813,
+"end": 33.973
+},
+{
+"text": "times",
+"start": 34.053,
+"end": 34.373
+},
+{
+"text": "in",
+"start": 34.453,
+"end": 34.533
+},
+{
+"text": "ten.",
+"start": 34.613,
+"end": 34.953
+},
+{
+"text": "Six",
+"start": 35.125,
+"end": 35.285
+},
+{
+"text": "times",
+"start": 35.365,
+"end": 35.605
+},
+{
+"text": "in",
+"start": 35.685,
+"end": 35.765
+},
+{
+"text": "ten,",
+"start": 35.845,
+"end": 36.245
+},
+{
+"text": "it",
+"start": 36.325,
+"end": 36.405
+},
+{
+"text": "doesn't.",
+"start": 36.485,
+"end": 36.965
+},
+{
+"text": "Twenty",
+"start": 37.6,
+"end": 37.64
+},
+{
+"text": "years",
+"start": 37.8,
+"end": 38.04
+},
+{
+"text": "later.",
+"start": 38.12,
+"end": 38.544
+},
+{
+"text": "The",
+"start": 38.605,
+"end": 38.685
+},
+{
+"text": "gap",
+"start": 38.765,
+"end": 38.925
+},
+{
+"text": "trader:",
+"start": 39.005,
+"end": 39.49
+},
+{
+"text": "sixteen",
+"start": 39.57,
+"end": 39.89
+},
+{
+"text": "thousand",
+"start": 40.05,
+"end": 40.37
+},
+{
+"text": "six",
+"start": 40.53,
+"end": 40.69
+},
+{
+"text": "hundred.",
+"start": 40.77,
+"end": 41.228
+},
+{
+"text": "Just",
+"start": 41.308,
+"end": 41.468
+},
+{
+"text": "holding:",
+"start": 41.668,
+"end": 42.031
+},
+{
+"text": "seventy",
+"start": 42.111,
+"end": 42.431
+},
+{
+"text": "thousand.",
+"start": 42.511,
+"end": 43.006
+},
+{
+"text": "He",
+"start": 43.21,
+"end": 43.242
+},
+{
+"text": "made",
+"start": 43.322,
+"end": 43.562
+},
+{
+"text": "money.",
+"start": 43.722,
+"end": 44.09
+},
+{
+"text": "Holding",
+"start": 44.18,
+"end": 44.66
+},
+{
+"text": "made",
+"start": 44.82,
+"end": 44.98
+},
+{
+"text": "far",
+"start": 45.22,
+"end": 45.38
+},
+{
+"text": "more.",
+"start": 45.54,
+"end": 46.02
+}
+]
+}

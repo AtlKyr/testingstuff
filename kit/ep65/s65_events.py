@@ -1,0 +1,25 @@
+EVENTS = [
+    (0.02, 540, 330, [MOONY, C["white"]], 1.6),
+    (T["Sell"], 540, 720, [GOLD, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["half"], 540, 560, [GOLD, C["white"]], 1.0),
+    (T["new"], 540, 450, [GRNC, C["white"]], 1.0),
+    (T["full36"], 540, 545, [REDC, C["white"]], 1.0),
+    (T["win"], 540, 800, [GRNC, C["white"]], 1.0),
+    (T["magical"], 540, 700, [MOONY, GOLD, C["white"]], 1.3),
+    (T["fourteen"], 560, 1095, [REDC, C["white"]], 1.2),
+    (T["ten"], 560, 1095, [REDC, C["white"]], 1.1),
+    (T["bites"], 560, 1095, [REDC, C["white"]], 1.0),
+    (T["Now"], 540, 560, [GOLD, C["white"]], 1.2),
+    (T["half81"], 540, 760, [MOONY, C["white"]], 1.2),
+    (T["opposite"], 540, 600, [HCOL, C["white"]], 1.2),
+    (T["rev1"], 540, 495, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 665, [GRNC, C["white"]], 1.3),
+    (T["rev3"], 540, 835, [HCOL, GOLD, C["white"]], 1.6),
+    (T["Verd"], 540, 470, [GOLD, C["white"]], 1.3),
+    (T["bigv"], 550, 700, [GOLD, C["white"], REDC], 1.6),
+]
+PUNCH = [0.02, T["Sell"], T["A"], T["B"], T["half"], T["new"], T["full36"], T["win"], T["magical"], T["fourteen"], T["ten"], T["bites"],
+         T["Now"], T["half81"], T["opposite"], T["rev1"], T["rev2"], T["rev3"], T["Verd"], T["bigv"]]
+FLASH = [0.02, T["magical"], T["Now"], T["opposite"], T["rev3"], T["Verd"]]
