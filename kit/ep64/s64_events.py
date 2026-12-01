@@ -1,0 +1,28 @@
+EVENTS = [
+    (0.02, 540, 330, [REDC, C["white"]], 1.6),
+    (T["Thirteen"], 540, 700, [GOLD, C["white"]], 1.2),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["summer"], 540, 560, [GOLD, C["white"]], 1.0),
+    (T["drops"], 540, 450, [REDC, C["white"]], 1.0),
+    (T["three"], 540, 545, [GRNC, C["white"]], 1.0),
+    (T["higher44"], 560, 1095, [REDC, C["white"]], 1.0),
+    (T["higher47"], 560, 1095, [REDC, C["white"]], 1.0),
+    (T["higher51"], 560, 1095, [REDC, C["white"]], 1.0),
+    (T["cancel"], 540, 800, [GRNC, REDC, C["white"]], 1.0),
+    (T["But"], 540, 640, [GOLD, C["white"]], 1.3),
+    (T["Now"], 540, 560, [GOLD, C["white"]], 1.2),
+    (T["August"], 540, 960, [REDC, C["white"]], 1.3),
+    (T["record"], 540, 600, [GOLD, C["white"]], 1.0),
+    (T["sells82"], 540, 470, [REDC, C["white"]], 1.3),
+    (T["Lehman"], 540, 800, [REDC, C["white"]], 1.2),
+    (T["back"], 540, 800, [GRNC, C["white"]], 1.2),
+    (T["third"], 540, 1095, [GRNC, GOLD, C["white"]], 1.4),
+    (T["rev1"], 540, 515, [LCOL, GOLD, C["white"]], 1.6),
+    (T["rev2"], 540, 720, [HCOL, C["white"]], 1.2),
+    (T["won"], 540, 470, [GOLD, C["white"]], 1.3),
+    (T["bigv"], 550, 700, [GOLD, C["white"], GRNC], 1.6),
+]
+PUNCH = [0.02, T["Thirteen"], T["A"], T["B"], T["summer"], T["drops"], T["three"], T["higher44"], T["higher47"], T["higher51"],
+         T["But"], T["Now"], T["August"], T["sells82"], T["Lehman"], T["back"], T["third"], T["rev1"], T["rev2"], T["won"], T["bigv"]]
+FLASH = [0.02, T["But"], T["August"], T["third"], T["rev1"], T["won"]]

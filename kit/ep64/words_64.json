@@ -1,0 +1,634 @@
+{
+"words": [
+{
+"text": "Oil",
+"start": 0.02,
+"end": 0.297
+},
+{
+"text": "just",
+"start": 0.373,
+"end": 0.525
+},
+{
+"text": "fell",
+"start": 0.601,
+"end": 0.83
+},
+{
+"text": "twenty",
+"start": 0.982,
+"end": 1.135
+},
+{
+"text": "percent.",
+"start": 1.211,
+"end": 2.049
+},
+{
+"text": "Thirteen",
+"start": 2.125,
+"end": 2.506
+},
+{
+"text": "times",
+"start": 2.659,
+"end": 2.887
+},
+{
+"text": "before.",
+"start": 2.963,
+"end": 3.801
+},
+{
+"text": "Sell",
+"start": 3.916,
+"end": 4.03
+},
+{
+"text": "stocks,",
+"start": 4.22,
+"end": 4.487
+},
+{
+"text": "A?",
+"start": 4.563,
+"end": 5.097
+},
+{
+"text": "Or",
+"start": 5.135,
+"end": 5.173
+},
+{
+"text": "hold,",
+"start": 5.325,
+"end": 5.859
+},
+{
+"text": "B?",
+"start": 5.973,
+"end": 6.22
+},
+{
+"text": "One",
+"start": 6.296,
+"end": 6.449
+},
+{
+"text": "summer",
+"start": 6.525,
+"end": 6.753
+},
+{
+"text": "morning",
+"start": 6.829,
+"end": 7.134
+},
+{
+"text": "decides",
+"start": 7.21,
+"end": 7.668
+},
+{
+"text": "this.",
+"start": 7.82,
+"end": 8.125
+},
+{
+"text": "The",
+"start": 8.163,
+"end": 8.201
+},
+{
+"text": "rule:",
+"start": 8.277,
+"end": 8.872
+},
+{
+"text": "oil",
+"start": 8.948,
+"end": 9.1
+},
+{
+"text": "drops",
+"start": 9.176,
+"end": 9.481
+},
+{
+"text": "twenty",
+"start": 9.557,
+"end": 9.71
+},
+{
+"text": "percent",
+"start": 9.786,
+"end": 10.091
+},
+{
+"text": "in",
+"start": 10.167,
+"end": 10.205
+},
+{
+"text": "a",
+"start": 10.243,
+"end": 10.319
+},
+{
+"text": "month?",
+"start": 10.396,
+"end": 10.79
+},
+{
+"text": "He",
+"start": 10.866,
+"end": 10.942
+},
+{
+"text": "sells,",
+"start": 11.019,
+"end": 11.628
+},
+{
+"text": "then",
+"start": 11.704,
+"end": 11.933
+},
+{
+"text": "sits",
+"start": 12.085,
+"end": 12.238
+},
+{
+"text": "out",
+"start": 12.314,
+"end": 12.466
+},
+{
+"text": "three",
+"start": 12.619,
+"end": 12.771
+},
+{
+"text": "months.",
+"start": 12.847,
+"end": 13.316
+},
+{
+"text": "Twenty",
+"start": 13.43,
+"end": 13.545
+},
+{
+"text": "twelve:",
+"start": 13.621,
+"end": 14.179
+},
+{
+"text": "oil",
+"start": 14.293,
+"end": 14.408
+},
+{
+"text": "sinks,",
+"start": 14.56,
+"end": 15.093
+},
+{
+"text": "he",
+"start": 15.17,
+"end": 15.246
+},
+{
+"text": "sells,",
+"start": 15.322,
+"end": 15.779
+},
+{
+"text": "and",
+"start": 15.817,
+"end": 15.855
+},
+{
+"text": "buys",
+"start": 16.008,
+"end": 16.236
+},
+{
+"text": "back",
+"start": 16.351,
+"end": 16.465
+},
+{
+"text": "higher.",
+"start": 16.541,
+"end": 17.008
+},
+{
+"text": "Twenty",
+"start": 17.084,
+"end": 17.16
+},
+{
+"text": "sixteen:",
+"start": 17.236,
+"end": 18.151
+},
+{
+"text": "higher",
+"start": 18.303,
+"end": 18.455
+},
+{
+"text": "again.",
+"start": 18.684,
+"end": 18.993
+},
+{
+"text": "Twenty",
+"start": 19.07,
+"end": 19.146
+},
+{
+"text": "eighteen:",
+"start": 19.298,
+"end": 20.136
+},
+{
+"text": "higher.",
+"start": 20.365,
+"end": 20.642
+},
+{
+"text": "His",
+"start": 20.768,
+"end": 20.794
+},
+{
+"text": "exits",
+"start": 20.87,
+"end": 21.251
+},
+{
+"text": "mostly",
+"start": 21.404,
+"end": 21.785
+},
+{
+"text": "cancel",
+"start": 21.861,
+"end": 22.166
+},
+{
+"text": "out.",
+"start": 22.242,
+"end": 22.641
+},
+{
+"text": "Win",
+"start": 22.755,
+"end": 22.869
+},
+{
+"text": "some,",
+"start": 22.945,
+"end": 23.326
+},
+{
+"text": "lose",
+"start": 23.403,
+"end": 23.555
+},
+{
+"text": "some.",
+"start": 23.631,
+"end": 23.94
+},
+{
+"text": "But",
+"start": 24.017,
+"end": 24.093
+},
+{
+"text": "one",
+"start": 24.245,
+"end": 24.398
+},
+{
+"text": "exit",
+"start": 24.474,
+"end": 24.855
+},
+{
+"text": "was",
+"start": 24.931,
+"end": 25.083
+},
+{
+"text": "different.",
+"start": 25.16,
+"end": 25.734
+},
+{
+"text": "Now,",
+"start": 25.81,
+"end": 26.156
+},
+{
+"text": "that",
+"start": 26.232,
+"end": 26.461
+},
+{
+"text": "summer",
+"start": 26.537,
+"end": 26.765
+},
+{
+"text": "morning.",
+"start": 26.842,
+"end": 27.228
+},
+{
+"text": "August",
+"start": 27.381,
+"end": 27.533
+},
+{
+"text": "twelfth,",
+"start": 27.609,
+"end": 28.066
+},
+{
+"text": "two",
+"start": 28.105,
+"end": 28.143
+},
+{
+"text": "thousand",
+"start": 28.219,
+"end": 28.524
+},
+{
+"text": "eight.",
+"start": 28.6,
+"end": 29.286
+},
+{
+"text": "Oil",
+"start": 29.362,
+"end": 29.59
+},
+{
+"text": "is",
+"start": 29.666,
+"end": 29.895
+},
+{
+"text": "plunging",
+"start": 29.971,
+"end": 30.428
+},
+{
+"text": "from",
+"start": 30.505,
+"end": 30.581
+},
+{
+"text": "its",
+"start": 30.657,
+"end": 30.733
+},
+{
+"text": "record.",
+"start": 30.809,
+"end": 31.198
+},
+{
+"text": "He",
+"start": 31.312,
+"end": 31.426
+},
+{
+"text": "sells.",
+"start": 31.464,
+"end": 32.01
+},
+{
+"text": "A",
+"start": 32.048,
+"end": 32.086
+},
+{
+"text": "month",
+"start": 32.201,
+"end": 32.315
+},
+{
+"text": "later,",
+"start": 32.391,
+"end": 32.772
+},
+{
+"text": "Lehman",
+"start": 32.848,
+"end": 33.229
+},
+{
+"text": "collapses.",
+"start": 33.344,
+"end": 34.22
+},
+{
+"text": "The",
+"start": 34.296,
+"end": 34.372
+},
+{
+"text": "market",
+"start": 34.563,
+"end": 34.753
+},
+{
+"text": "keeps",
+"start": 34.829,
+"end": 35.134
+},
+{
+"text": "falling",
+"start": 35.21,
+"end": 35.591
+},
+{
+"text": "all",
+"start": 35.667,
+"end": 35.896
+},
+{
+"text": "winter.",
+"start": 36.086,
+"end": 36.358
+},
+{
+"text": "He",
+"start": 36.428,
+"end": 36.504
+},
+{
+"text": "comes",
+"start": 36.581,
+"end": 36.809
+},
+{
+"text": "back",
+"start": 36.962,
+"end": 37.114
+},
+{
+"text": "eight",
+"start": 37.19,
+"end": 37.343
+},
+{
+"text": "months",
+"start": 37.457,
+"end": 37.571
+},
+{
+"text": "later,",
+"start": 37.647,
+"end": 38.257
+},
+{
+"text": "a",
+"start": 38.333,
+"end": 38.409
+},
+{
+"text": "third",
+"start": 38.6,
+"end": 38.79
+},
+{
+"text": "cheaper.",
+"start": 38.828,
+"end": 39.607
+},
+{
+"text": "Twenty",
+"start": 39.946,
+"end": 39.988
+},
+{
+"text": "years",
+"start": 40.217,
+"end": 40.521
+},
+{
+"text": "later.",
+"start": 40.598,
+"end": 41.014
+},
+{
+"text": "The",
+"start": 41.052,
+"end": 41.129
+},
+{
+"text": "oil",
+"start": 41.205,
+"end": 41.357
+},
+{
+"text": "watcher:",
+"start": 41.433,
+"end": 41.961
+},
+{
+"text": "ninety-eight",
+"start": 42.037,
+"end": 42.494
+},
+{
+"text": "thousand.",
+"start": 42.57,
+"end": 43.206
+},
+{
+"text": "Just",
+"start": 43.282,
+"end": 43.358
+},
+{
+"text": "holding:",
+"start": 43.701,
+"end": 44.12
+},
+{
+"text": "seventy",
+"start": 44.196,
+"end": 44.501
+},
+{
+"text": "thousand.",
+"start": 44.577,
+"end": 45.078
+},
+{
+"text": "He",
+"start": 45.242,
+"end": 45.275
+},
+{
+"text": "won.",
+"start": 45.618,
+"end": 45.832
+},
+{
+"text": "And",
+"start": 45.871,
+"end": 46.023
+},
+{
+"text": "one",
+"start": 46.099,
+"end": 46.328
+},
+{
+"text": "early",
+"start": 46.48,
+"end": 46.632
+},
+{
+"text": "exit",
+"start": 46.709,
+"end": 47.09
+},
+{
+"text": "did",
+"start": 47.204,
+"end": 47.318
+},
+{
+"text": "most",
+"start": 47.394,
+"end": 47.623
+},
+{
+"text": "of",
+"start": 47.661,
+"end": 47.699
+},
+{
+"text": "the",
+"start": 47.775,
+"end": 47.852
+},
+{
+"text": "work.",
+"start": 48.004,
+"end": 48.265
+}
+]
+}

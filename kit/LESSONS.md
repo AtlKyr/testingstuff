@@ -1065,3 +1065,30 @@ SYNTHESIS: put the surprising, TRUE tension (a number) at second 0, keep the ver
 - CHROME: one browser (2e2f69c6, "Browser 1"); tabs_context_mcp(createIfEmpty) -> "No group with id: N" at the start and before each of A/B/C
   (4 tries); tabs_create_mcp -> "no tab group of its own"; navigate -> "tabs_context_mcp returned an error". Push sent at the start; files + texts
   delivered for manual upload. Supermetrics YT2 TRIAL_EXPIRED; Subscribr searches still used up (11-30).
+
+---------------------------------------------------------------------------------------------------------------------
+## 43. Added after #64 + #65 + #66 (2026-12-01, Tuesday) — produced, UPLOAD FAILED (Chrome, 6th day)
+- Worked examples: `kit/ep64/` (A 17:30, V1 trend: WTI −~21% in November 2026, biggest monthly drop since March 2020 (CappNotes, Briefs,
+  Boston Report–CNBC). FRED DCOILWTICO -> ep64/wti.csv (negative 2020-04-20 price handled as a crash). Rule: WTI 21-day change <= −20% at
+  yesterday's close -> sell SPY at the open, sit out 63 trading days (timer resets), buy back at the open. $98,255 vs $70,214 (a WINNER,
+  parameter-sensitive: no 2008 sells $65,413, −15% $37,096, −25% $58,971); hidden thing = the Aug 12 2008 sale (back Apr 20 2009, −33% adj /
+  −34% raw). barrel() original oil-drum prop with a light rim, zoom_scene() = raw_zoom per exit with SOLD/BACK tags, 11-card exit grid with
+  the hidden card last, WTI 2008 line with RECORD / SELL marks), `kit/ep65/` (B 23:30, V0: moon legend, phases from PyEphem (`pip install
+  ephem`), buy after new moon / sell after full moon; $7,829 vs $70,214, the opposite twin $54,328; phase_moon() original moon drawing with
+  any phase, 247-dot cycle grid, win_zoom() with violet "in" windows + moon icons, three redacted counters, race_chart(twin=True)) and
+  `kit/ep66/` (C 04:30, V0: "gaps always fill": 1% raw gap-down -> buy the open, sell at yesterday's close if the high reaches it, else the
+  close; 101 of 256 filled the same day; $16,603 vs $70,214; gap_pair() schematic (yesterday's candle, dashed close line, today's candle that
+  fills or not), gap_line() with gold gap dots, cz_chart for Oct 15 2008, 256-dot fill grid). Scene files = ep63 scenes + #64 overrides
+  (+ #65, + #66 overrides). Same run recipe (PYTHONPATH=/home/claude/short, inside epNN/).
+- COUNT CHECKS FROM A SECOND SOURCE: the moon backtest's `fulls` field was 248 because a Dec-2004 full moon mapped to trading day 0; the
+  spoken "247 full moons" was verified with a separate ephem count over 2005-01-01..2025-01-01 and stored as `fulls_2005_2024`. Assert the
+  spoken count against an independent count, not against a helper list built for the trading loop.
+- "REMOVE THAT ONE DAY AND IT LOSES" must be tested exactly: skipping only the Aug-2008 signal made the rule sell in Oct 2008 instead and still
+  (barely) win ($71,205) — only removing ALL 2008 signals loses. The verdict was rewritten to "one early exit did most of the work".
+- Subscribr monthly Intel searches RESET on 2026-12-01 (search worked again).
+- The container's `date` is already Europe/Istanbul (+03) — don't add 3 hours.
+- AAC peak: alimiter 0.70 gave −0.7 dBTP on #66 -> 0.66 -> −14.5 LUFS / −2.0 dBTP.
+- Timing: clone 14:41 -> A delivered ~15:00, B ~15:20, C ~15:40 (container clock). TTS credits 800/811/742. 126/134/127 words -> 57.5/61.0/52.4 s
+  raw -> tight + TEMPO 1.05/1.06/1.00 -> 48.3/49.5/46.0 s voice. Loudness −14.4/−14.3/−14.5 LUFS.
+- CHROME: one browser (2e2f69c6, "Browser 1", inUse); tabs_context_mcp(createIfEmpty) -> "No group with id: 3425984"; select_browser OK;
+  tabs_create_mcp -> "no tab group of its own"; navigate -> "tabs_context_mcp returned an error". Push sent at the start; files + texts delivered.
