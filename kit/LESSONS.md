@@ -1116,7 +1116,7 @@ SYNTHESIS: put the surprising, TRUE tension (a number) at second 0, keep the ver
 - "TEN DAYS DECIDE IT" OVERCLAIM CHECK: dodging the 8 worst days and missing the 9 best roughly cancel (product ~1.9x vs ~2.1x); the loss came
   from 357 whipsaw trades. The hook therefore says "Watch the ten best days" (not "decide"). Compute the effect before wording a hidden
   thing as THE cause.
-- Container date is +03 already; the whole three-slot run took ~1 h 40 min (clone 14:42 -> C delivered ~15:30... see doc). TTS credits
+- Container date is +03 already; clone 14:42 -> A delivered ~15:00, B ~15:08, C ~15:16; run finished 15:18 (container clock). TTS credits
   823/812/788. 130/136/128 words -> 61.2/56.2/55.6 s raw -> tight + TEMPO 1.06/1.03/1.03 -> 51.1/48.6/48.3 s voice. Loudness -14.3/-14.4/-14.3
   LUFS, -2.7/-2.2/-2.3 dBTP (alimiter 0.70).
 - CHROME: one browser (2e2f69c6, "Browser 1", inUse); select_browser OK; tabs_context_mcp(createIfEmpty) -> "No group with id: N" at the start,
