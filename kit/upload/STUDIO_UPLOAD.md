@@ -84,3 +84,6 @@ JavaScript cannot run on claude.ai pages.
   own"). Fallback = files + texts; push at the start. The extension's tab-group state needs a Chrome restart / extension reconnect by the user.
 - 2026-12-01: sixth day of the same failure (one browser 2e2f69c6 "Browser 1", inUse; tabs_context_mcp -> "No group with id: 3425984";
   tabs_create_mcp -> "no tab group of its own"; navigate -> "tabs_context_mcp returned an error"). Fallback = files + texts; push at the start.
+- 2026-12-02: seventh day of the same failure (one browser 2e2f69c6 "Browser 1", inUse; select_browser OK; tabs_context_mcp -> "No group with id:
+  1422080554 / 1888800502 / 1946460268 / 1745511415 / 1612264111" at the start and before each slot; tabs_create_mcp -> "no tab group of its own").
+  Fallback = files + texts; push at the start.

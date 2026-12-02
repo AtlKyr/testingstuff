@@ -1,0 +1,25 @@
+EVENTS = [
+    (0.02, 540, 440, [TGTC, C["white"]], 1.6),
+    (T["target"], 540, 690, [GRNC, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["Friday"], 540, 560, [REDC, C["white"]], 1.0),
+    (T["buy"], 540, 330, [GRNC, C["white"]], 1.0),
+    (T["Take"], 540, 422, [TGTC, C["white"]], 1.0),
+    (T["Cut"], 540, 514, [REDC, C["white"]], 1.0),
+    (T["fires55"], 600, 700, [REDC, C["white"]], 1.0),
+    (T["miles"], 560, 1095, [GRNC, C["white"]], 1.3),
+    (T["neck"], 540, 1105, [C["cream"], C["white"]], 0.9),
+    (T["Back"], 540, 560, [GOLD, C["white"]], 1.2),
+    (T["thirteenth"], 540, 900, [REDC, C["white"], GOLD], 1.5),
+    (T["fires91"], 760, 1060, [C["red"], C["white"]], 1.0),
+    (T["bottoms"], 540, 800, [GOLD, C["white"]], 1.0),
+    (T["quarter"], 560, 1095, [REDC, C["white"]], 1.3),
+    (T["rev1"], 540, 515, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 720, [HCOL, GOLD, C["white"]], 1.6),
+    (T["Saved"], 540, 470, [GRNC, C["white"]], 1.3),
+    (T["bigv"], 550, 700, [C["red"], C["white"], GOLD], 1.6),
+]
+PUNCH = [0.02, T["target"], T["A"], T["B"], T["Friday"], T["buy"], T["Take"], T["Cut"], T["fires55"], T["miles"], T["neck"],
+         T["Back"], T["thirteenth"], T["fires91"], T["quarter"], T["rev1"], T["rev2"], T["Saved"], T["bigv"]]
+FLASH = [0.02, T["Back"], T["thirteenth"], T["rev2"], T["bigv"]]

@@ -1092,3 +1092,32 @@ SYNTHESIS: put the surprising, TRUE tension (a number) at second 0, keep the ver
   raw -> tight + TEMPO 1.05/1.06/1.00 -> 48.3/49.5/46.0 s voice. Loudness −14.4/−14.3/−14.5 LUFS.
 - CHROME: one browser (2e2f69c6, "Browser 1", inUse); tabs_context_mcp(createIfEmpty) -> "No group with id: 3425984"; select_browser OK;
   tabs_create_mcp -> "no tab group of its own"; navigate -> "tabs_context_mcp returned an error". Push sent at the start; files + texts delivered.
+
+---------------------------------------------------------------------------------------------------------------------
+## 44. Added after #67 + #68 + #69 (2026-12-02, Wednesday) — produced, UPLOAD FAILED (Chrome, 7th day)
+- Worked examples: `kit/ep67/` (A 17:30, V0 trend: "worst November since 2008" (Motley Fool + TheStreet, Dec 1) -> 12 MONTH TWINS, each owns
+  SPY only in its calendar month (first open of the month -> first open of the next month). December $11,303 = 6th of 12, July $16,618 =
+  1st (hidden thing), November $16,139 (up 18 of 20), buy & hold $70,214. race12() = 12 lines (10 grey + orange DEC + gold "??? TWIN" that is
+  only named at the payoff), cal_month() tiles "TWIN / JAN..DEC", snow(), 20 July tiles, three redacted counters + RANK chips),
+  `kit/ep68/` (B 23:30, V1: classic book rule on SPY: buy a new 252-day closing high, sell at +20% (target) or -8% (stop), next-open fills;
+  $41,816 vs $66,996 (2006-2024), 9 of 13 trades hit the target, 1.9x ahead at the 2009 low; hidden thing = Friday March 13 2020 stop sale,
+  back Aug 11 +28% raw; every target/stop combo loses. race2() = strategy vs hold with orange in-cash bands, target_icon()/prop_target())
+  and `kit/ep69/` (C 04:30, V1: On-Balance Volume > its 20-day average; $14,250 vs $71,933, 357 trades, 140 lasted one day; dodged 8 of the
+  10 worst days but missed 9 of the 10 best (all inside the 2008-09 and 2020 crashes) = hidden thing. obv_chart() = price panel + OBV panel
+  with the 20-day average and BUY/SELL dots, day_card() with DODGED/HELD/MISSED stamps, mini_zoom() with gold best-day dots, vol_bars() prop).
+  Scene files = ep66 scenes + #67 overrides (ep68 = s67_scenes + #68 overrides; ep69 = s68_scenes + #69 overrides; kit/ep69/s69_scenes.py
+  is the chain head for the next episode). Same run recipe (PYTHONPATH=/home/claude/short, inside epNN/).
+- TRANSCRIPTION IS FREE AND THE TTS STATUS ALREADY HAS WORDS: creative_get_flow_run_status of the TTS run returns a full `words` list
+  (alignment), and creative_transcribe_audio cost 0 credits today. Keep using scribe (words_download_url -> words_raw.json) — it is free.
+- WARM-UP vs "TWENTY YEARS": #68's 252-day warm-up made the test 2006-2024 (19 years) but the script said "Twenty years later". For long
+  warm-ups say "Nineteen years later" / "Two decades later", and keep the on-screen range exact.
+- ROUNDING AT .5: $14,250.08 rounds to 14,300 (not 14,200) — spoken "fourteen thousand two hundred fifty" (exact) avoided the trap. Always
+  assert the spoken figure with round() before TTS (the assert caught it).
+- "TEN DAYS DECIDE IT" OVERCLAIM CHECK: dodging the 8 worst days and missing the 9 best roughly cancel (product ~1.9x vs ~2.1x); the loss came
+  from 357 whipsaw trades. The hook therefore says "Watch the ten best days" (not "decide"). Compute the effect before wording a hidden
+  thing as THE cause.
+- Container date is +03 already; the whole three-slot run took ~1 h 40 min (clone 14:42 -> C delivered ~15:30... see doc). TTS credits
+  823/812/788. 130/136/128 words -> 61.2/56.2/55.6 s raw -> tight + TEMPO 1.06/1.03/1.03 -> 51.1/48.6/48.3 s voice. Loudness -14.3/-14.4/-14.3
+  LUFS, -2.7/-2.2/-2.3 dBTP (alimiter 0.70).
+- CHROME: one browser (2e2f69c6, "Browser 1", inUse); select_browser OK; tabs_context_mcp(createIfEmpty) -> "No group with id: N" at the start,
+  after A, after B and after C; tabs_create_mcp -> "no tab group of its own". Push sent at the start; files + texts delivered for manual upload.

@@ -1,0 +1,644 @@
+{
+"words": [
+{
+"text": "Worst",
+"start": 0.02,
+"end": 0.303
+},
+{
+"text": "November",
+"start": 0.379,
+"end": 0.756
+},
+{
+"text": "since",
+"start": 0.831,
+"end": 0.982
+},
+{
+"text": "two",
+"start": 1.133,
+"end": 1.209
+},
+{
+"text": "thousand",
+"start": 1.284,
+"end": 1.586
+},
+{
+"text": "eight.",
+"start": 1.737,
+"end": 2.098
+},
+{
+"text": "December",
+"start": 2.222,
+"end": 2.599
+},
+{
+"text": "rally",
+"start": 2.675,
+"end": 2.901
+},
+{
+"text": "next?",
+"start": 2.977,
+"end": 3.368
+},
+{
+"text": "Best",
+"start": 3.459,
+"end": 3.61
+},
+{
+"text": "month,",
+"start": 3.685,
+"end": 4.138
+},
+{
+"text": "A?",
+"start": 4.213,
+"end": 4.493
+},
+{
+"text": "Or",
+"start": 4.527,
+"end": 4.753
+},
+{
+"text": "ordinary,",
+"start": 4.979,
+"end": 5.578
+},
+{
+"text": "B?",
+"start": 5.653,
+"end": 5.915
+},
+{
+"text": "The",
+"start": 5.967,
+"end": 6.005
+},
+{
+"text": "surprise",
+"start": 6.042,
+"end": 6.571
+},
+{
+"text": "is",
+"start": 6.646,
+"end": 6.797
+},
+{
+"text": "hiding",
+"start": 6.872,
+"end": 7.174
+},
+{
+"text": "in",
+"start": 7.25,
+"end": 7.401
+},
+{
+"text": "summer.",
+"start": 7.552,
+"end": 8.005
+},
+{
+"text": "Twelve",
+"start": 8.095,
+"end": 8.321
+},
+{
+"text": "twins:",
+"start": 8.472,
+"end": 9.108
+},
+{
+"text": "each",
+"start": 9.221,
+"end": 9.334
+},
+{
+"text": "one",
+"start": 9.41,
+"end": 9.636
+},
+{
+"text": "owns",
+"start": 9.712,
+"end": 9.938
+},
+{
+"text": "the",
+"start": 9.976,
+"end": 10.014
+},
+{
+"text": "S",
+"start": 10.089,
+"end": 10.24
+},
+{
+"text": "and",
+"start": 10.316,
+"end": 10.391
+},
+{
+"text": "P",
+"start": 10.504,
+"end": 10.617
+},
+{
+"text": "for",
+"start": 10.693,
+"end": 10.768
+},
+{
+"text": "just",
+"start": 10.844,
+"end": 10.995
+},
+{
+"text": "one",
+"start": 11.221,
+"end": 11.372
+},
+{
+"text": "month",
+"start": 11.448,
+"end": 11.599
+},
+{
+"text": "a",
+"start": 11.674,
+"end": 11.75
+},
+{
+"text": "year,",
+"start": 11.825,
+"end": 12.278
+},
+{
+"text": "fees",
+"start": 12.353,
+"end": 12.58
+},
+{
+"text": "included.",
+"start": 12.655,
+"end": 13.183
+},
+{
+"text": "December's",
+"start": 13.222,
+"end": 13.675
+},
+{
+"text": "twin",
+"start": 13.751,
+"end": 13.977
+},
+{
+"text": "looks",
+"start": 14.053,
+"end": 14.204
+},
+{
+"text": "strong.",
+"start": 14.279,
+"end": 14.807
+},
+{
+"text": "Up",
+"start": 15.034,
+"end": 15.26
+},
+{
+"text": "fourteen",
+"start": 15.336,
+"end": 15.864
+},
+{
+"text": "of",
+"start": 15.939,
+"end": 16.015
+},
+{
+"text": "twenty",
+"start": 16.166,
+"end": 16.392
+},
+{
+"text": "Decembers.",
+"start": 16.468,
+"end": 17.205
+},
+{
+"text": "For",
+"start": 17.264,
+"end": 17.339
+},
+{
+"text": "years,",
+"start": 17.49,
+"end": 17.943
+},
+{
+"text": "it",
+"start": 17.981,
+"end": 18.019
+},
+{
+"text": "hangs",
+"start": 18.17,
+"end": 18.472
+},
+{
+"text": "near",
+"start": 18.547,
+"end": 18.622
+},
+{
+"text": "the",
+"start": 18.66,
+"end": 18.698
+},
+{
+"text": "top.",
+"start": 18.849,
+"end": 19.18
+},
+{
+"text": "Then",
+"start": 19.267,
+"end": 19.494
+},
+{
+"text": "December",
+"start": 19.72,
+"end": 20.097
+},
+{
+"text": "twenty",
+"start": 20.248,
+"end": 20.475
+},
+{
+"text": "eighteen:",
+"start": 20.55,
+"end": 21.456
+},
+{
+"text": "down",
+"start": 21.531,
+"end": 21.758
+},
+{
+"text": "about",
+"start": 21.833,
+"end": 21.984
+},
+{
+"text": "twelve",
+"start": 22.135,
+"end": 22.362
+},
+{
+"text": "percent",
+"start": 22.513,
+"end": 22.965
+},
+{
+"text": "in",
+"start": 23.041,
+"end": 23.116
+},
+{
+"text": "one",
+"start": 23.267,
+"end": 23.418
+},
+{
+"text": "month.",
+"start": 23.569,
+"end": 23.947
+},
+{
+"text": "Twenty",
+"start": 24.025,
+"end": 24.176
+},
+{
+"text": "twenty-two:",
+"start": 24.251,
+"end": 24.878
+},
+{
+"text": "December",
+"start": 25.142,
+"end": 25.406
+},
+{
+"text": "stumbles",
+"start": 25.557,
+"end": 25.934
+},
+{
+"text": "again.",
+"start": 26.16,
+"end": 26.437
+},
+{
+"text": "Now,",
+"start": 26.489,
+"end": 26.904
+},
+{
+"text": "about",
+"start": 27.017,
+"end": 27.244
+},
+{
+"text": "summer.",
+"start": 27.319,
+"end": 27.697
+},
+{
+"text": "One",
+"start": 27.823,
+"end": 27.974
+},
+{
+"text": "month",
+"start": 28.05,
+"end": 28.276
+},
+{
+"text": "nobody",
+"start": 28.503,
+"end": 28.804
+},
+{
+"text": "brags",
+"start": 28.88,
+"end": 29.106
+},
+{
+"text": "about:",
+"start": 29.182,
+"end": 29.563
+},
+{
+"text": "July.",
+"start": 29.63,
+"end": 30.158
+},
+{
+"text": "While",
+"start": 30.344,
+"end": 30.495
+},
+{
+"text": "everyone's",
+"start": 30.571,
+"end": 30.91
+},
+{
+"text": "at",
+"start": 30.948,
+"end": 31.024
+},
+{
+"text": "the",
+"start": 31.061,
+"end": 31.099
+},
+{
+"text": "beach,",
+"start": 31.174,
+"end": 31.627
+},
+{
+"text": "it",
+"start": 31.703,
+"end": 31.778
+},
+{
+"text": "climbs.",
+"start": 31.854,
+"end": 32.571
+},
+{
+"text": "Up",
+"start": 32.684,
+"end": 32.835
+},
+{
+"text": "sixteen",
+"start": 32.986,
+"end": 33.439
+},
+{
+"text": "of",
+"start": 33.514,
+"end": 33.665
+},
+{
+"text": "twenty,",
+"start": 33.854,
+"end": 34.269
+},
+{
+"text": "and",
+"start": 34.307,
+"end": 34.344
+},
+{
+"text": "its",
+"start": 34.42,
+"end": 34.495
+},
+{
+"text": "worst",
+"start": 34.571,
+"end": 34.797
+},
+{
+"text": "July",
+"start": 34.873,
+"end": 35.25
+},
+{
+"text": "lost",
+"start": 35.325,
+"end": 35.552
+},
+{
+"text": "under",
+"start": 35.703,
+"end": 35.929
+},
+{
+"text": "four",
+"start": 36.08,
+"end": 36.231
+},
+{
+"text": "percent.",
+"start": 36.382,
+"end": 36.91
+},
+{
+"text": "Twenty",
+"start": 37.432,
+"end": 37.583
+},
+{
+"text": "years",
+"start": 37.658,
+"end": 37.96
+},
+{
+"text": "later.",
+"start": 38.036,
+"end": 38.46
+},
+{
+"text": "December's",
+"start": 38.514,
+"end": 38.967
+},
+{
+"text": "twin:",
+"start": 39.004,
+"end": 39.407
+},
+{
+"text": "eleven",
+"start": 39.52,
+"end": 39.708
+},
+{
+"text": "thousand",
+"start": 39.859,
+"end": 40.161
+},
+{
+"text": "three",
+"start": 40.388,
+"end": 40.539
+},
+{
+"text": "hundred.",
+"start": 40.69,
+"end": 41.369
+},
+{
+"text": "Sixth",
+"start": 41.482,
+"end": 41.671
+},
+{
+"text": "of",
+"start": 41.746,
+"end": 41.822
+},
+{
+"text": "twelve.",
+"start": 41.897,
+"end": 42.394
+},
+{
+"text": "July's",
+"start": 42.545,
+"end": 42.771
+},
+{
+"text": "twin:",
+"start": 42.847,
+"end": 43.258
+},
+{
+"text": "sixteen",
+"start": 43.334,
+"end": 43.635
+},
+{
+"text": "thousand",
+"start": 43.786,
+"end": 44.088
+},
+{
+"text": "six",
+"start": 44.315,
+"end": 44.466
+},
+{
+"text": "hundred.",
+"start": 44.541,
+"end": 45.022
+},
+{
+"text": "Just",
+"start": 45.136,
+"end": 45.249
+},
+{
+"text": "holding",
+"start": 45.324,
+"end": 45.626
+},
+{
+"text": "all",
+"start": 45.777,
+"end": 45.928
+},
+{
+"text": "year:",
+"start": 46.079,
+"end": 46.683
+},
+{
+"text": "seventy",
+"start": 46.758,
+"end": 47.06
+},
+{
+"text": "thousand.",
+"start": 47.136,
+"end": 47.588
+},
+{
+"text": "December",
+"start": 47.669,
+"end": 48.122
+},
+{
+"text": "isn't",
+"start": 48.273,
+"end": 48.499
+},
+{
+"text": "magic.",
+"start": 48.65,
+"end": 49.254
+},
+{
+"text": "Staying",
+"start": 49.405,
+"end": 49.782
+},
+{
+"text": "in",
+"start": 50.009,
+"end": 50.235
+},
+{
+"text": "is.",
+"start": 50.462,
+"end": 51.065
+}
+]
+}

@@ -1,0 +1,26 @@
+EVENTS = [
+    (0.02, 540, 560, [REDC, C["white"]], 1.6),
+    (T["Dec6"], 540, 800, [GRNC, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [DECC, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["surprise"], 540, 560, [GOLD, C["white"]], 1.0),
+    (T["Twelve"], 540, 400, [GOLD, C["white"]], 1.0),
+    (T["one32"], 900, 485, [DECC, C["white"]], 1.0),
+    (T["fees"], 540, 560, [C["cream"], C["white"]], 0.8),
+    (T["f14"], 540, 470, [DECC, C["white"]], 1.2),
+    (T["hangs"], 540, 1105, [GRNC, C["white"]], 0.9),
+    (T["twelve60"], 560, 1095, [REDC, C["white"]], 1.3),
+    (T["stumbles"], 540, 480, [REDC, C["white"]], 1.0),
+    (T["Now"], 540, 560, [GOLD, C["white"]], 1.2),
+    (T["July"], 540, 900, [JULC, C["white"], GRNC], 1.6),
+    (T["s16"], 300, 1075, [GRNC, C["white"]], 1.2),
+    (T["worst92"], 770, 1075, [REDC, C["white"]], 1.0),
+    (T["rev1"], 540, 505, [DECC, C["white"]], 1.2),
+    (T["rev2"], 540, 700, [JULC, GOLD, C["white"]], 1.4),
+    (T["rev3"], 540, 895, [HCOL, GOLD, C["white"]], 1.6),
+    (T["money"], 540, 470, [C["red"], C["white"]], 1.3),
+    (T["bigv"], 550, 700, [GOLD, C["white"], GRNC], 1.6),
+]
+PUNCH = [0.02, T["Dec6"], T["A"], T["B"], T["surprise"], T["Twelve"], T["one32"], T["f14"], T["twelve60"], T["stumbles"],
+         T["Now"], T["July"], T["s16"], T["rev1"], T["rev2"], T["rev3"], T["money"], T["bigv"]]
+FLASH = [0.02, T["Now"], T["July"], T["rev3"], T["money"]]
