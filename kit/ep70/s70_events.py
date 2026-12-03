@@ -1,0 +1,25 @@
+EVENTS = [
+    (0.02, 540, 360, [BTCC, C["white"]], 1.6),
+    (T["Today"], 540, 800, [REDC, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["Fri18"], 540, 560, [GOLD, C["white"]], 1.0),
+    (T["drops"], 540, 330, [REDC, C["white"]], 1.0),
+    (T["sit"], 540, 422, [CASHC, C["white"]], 1.0),
+    (T["three"], 540, 700, [REDC, C["white"]], 1.2),
+    (T["higher"], 540, 1110, [REDC, C["white"]], 1.0),
+    (T["worst"], 540, 470, [BTCC, C["white"]], 1.2),
+    (T["bottom"], 540, 800, [GOLD, C["white"]], 1.0),
+    (T["seven"], 540, 1095, [REDC, C["white"]], 1.0),
+    (T["Now"], 540, 560, [GOLD, C["white"]], 1.2),
+    (T["four86"], 540, 760, [BTCC, C["white"], GOLD], 1.4),
+    (T["barely"], 540, 960, [GOLD, C["white"]], 1.1),
+    (T["sixteen"], 540, 1095, [GRNC, C["white"], GOLD], 1.5),
+    (T["rev1"], 540, 515, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 720, [HCOL, GOLD, C["white"]], 1.6),
+    (T["alarm"], 540, 470, [GRNC, C["white"]], 1.3),
+    (T["bigv"], 550, 700, [C["red"], C["white"], GOLD], 1.6),
+]
+PUNCH = [0.02, T["Today"], T["A"], T["B"], T["Fri18"], T["drops"], T["sit"], T["three"], T["higher"], T["worst"], T["seven"],
+         T["Now"], T["four86"], T["barely"], T["sixteen"], T["rev1"], T["rev2"], T["alarm"], T["bigv"]]
+FLASH = [0.02, T["Now"], T["four86"], T["rev1"], T["bigv"]]

@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------- SFX on the same anchors as the visuals (Autopsy #72)
+place(ding(1318), 0.05, 0.4); place(pop(), 0.75, 0.5); place(thud(70, 0.4, 0.8), T["Follow"], 0.6)
+place(whoosh(0.4), SC["guess"], 0.5); place(pop(), T["Trust"] - 0.1, 0.8); place(ding(1046), T["A"], 0.35); place(pop(), T["Or"] - 0.2, 0.8)
+place(pop(), T["B"] + 0.15, 0.9); place(ding(1568), T["B"] + 0.25, 0.5)
+for q in range(6):
+    place(blip(880 if q % 2 else 660, 0.06), T["B"] + 0.5 + q * 0.2, 0.3)
+place(pop(), T["One17"] - 0.1, 0.8); place(ding(1318), T["ratio18"], 0.4)
+place(whoosh(0.5), SC["line"], 0.5); place(pop(), T["green"] - 0.1, 0.8); place(coin(), T["buy35"], 0.4); place(pop(), T["red"] - 0.1, 0.8); place(womp(), T["sell40"], 0.35)
+place(whoosh(0.5), SC["y2008"], 0.5); place(thunder(1.6), SC["y2008"] + 0.2, 0.4); place(pop(), T["fourteen"] - 0.1, 0.8); place(pop(), T["t37"] - 0.1, 0.8)
+place(shimmer(), T["way"], 0.4)
+place(whoosh(0.5), SC["flip"], 0.5)
+for q in range(12):
+    place(blip(600 + (q % 4) * 70, 0.04), T["line73"] + q * 0.15, 0.22)
+place(pop(), SC["remember"] + 0.1, 0.6); place(thud(70, 0.5, 0.9), T["Now"], 0.8)
+for q in range(20):
+    place(blip(700 + (q % 5) * 60, 0.03), T["Every"] + q * 0.05, 0.18)
+for q in range(16):
+    place(stamp(), T["Three"] - 0.15 + q * 0.06, 0.12)
+place(buzzer(), T["higher"], 0.35)
+place(whoosh(0.5), SC["leak"], 0.5); place(womp(), T["slice"], 0.35); place(ding(1046), T["August"], 0.4); place(womp(), T["never"], 0.45)
+k = 0
+while SC["score"] + 0.2 + k * 0.08 < T["rev1"] - 0.15:   # drumroll
+    place(tick(), SC["score"] + 0.2 + k * 0.08, 0.5); k += 1
+place(scratch(), T["rev1"] - 0.1, 0.6); place(stamp(), T["rev1"], 0.9); place(coin(), T["rev1"] + 0.2, 0.4)
+place(scratch(), T["rev2"] - 0.1, 0.6); place(stamp(), T["rev2"], 0.9); place(crowd(1.4), T["rev2"] + 0.2, 0.35)
+place(pop(), T["rev2"] + 0.35, 0.7)
+place(stamp(), T["Green"] - 0.1, 1.0); place(stamp(), T["bigv"] - 0.1, 0.9); place(thud(70, 0.5, 1.0), T["bigv"], 0.8)
+place(whoosh(0.5), SC["loop"] - 0.25, 0.6); place(sting(), END + 0.05, 0.6)
+

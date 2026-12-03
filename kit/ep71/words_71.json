@@ -1,0 +1,684 @@
+{
+"words": [
+{
+"text": "Fear",
+"start": 0.02,
+"end": 0.364
+},
+{
+"text": "just",
+"start": 0.597,
+"end": 0.83
+},
+{
+"text": "fell",
+"start": 0.985,
+"end": 1.218
+},
+{
+"text": "to",
+"start": 1.296,
+"end": 1.374
+},
+{
+"text": "eighteen.",
+"start": 1.451,
+"end": 2.306
+},
+{
+"text": "Too",
+"start": 2.539,
+"end": 2.694
+},
+{
+"text": "late",
+"start": 2.772,
+"end": 2.849
+},
+{
+"text": "to",
+"start": 2.927,
+"end": 3.005
+},
+{
+"text": "buy?",
+"start": 3.16,
+"end": 3.393
+},
+{
+"text": "Buy",
+"start": 3.859,
+"end": 4.014
+},
+{
+"text": "the",
+"start": 4.053,
+"end": 4.092
+},
+{
+"text": "panic,",
+"start": 4.17,
+"end": 4.558
+},
+{
+"text": "A?",
+"start": 4.675,
+"end": 5.179
+},
+{
+"text": "Or",
+"start": 5.296,
+"end": 5.412
+},
+{
+"text": "wait",
+"start": 5.645,
+"end": 5.801
+},
+{
+"text": "for",
+"start": 5.878,
+"end": 5.956
+},
+{
+"text": "calm,",
+"start": 6.034,
+"end": 6.733
+},
+{
+"text": "B?",
+"start": 6.811,
+"end": 7.166
+},
+{
+"text": "Watch",
+"start": 7.263,
+"end": 7.574
+},
+{
+"text": "one",
+"start": 7.807,
+"end": 8.04
+},
+{
+"text": "endless",
+"start": 8.273,
+"end": 8.739
+},
+{
+"text": "wait.",
+"start": 8.894,
+"end": 9.283
+},
+{
+"text": "Twin",
+"start": 9.405,
+"end": 9.638
+},
+{
+"text": "A",
+"start": 9.716,
+"end": 9.949
+},
+{
+"text": "puts",
+"start": 10.026,
+"end": 10.259
+},
+{
+"text": "in",
+"start": 10.376,
+"end": 10.492
+},
+{
+"text": "ten",
+"start": 10.57,
+"end": 10.725
+},
+{
+"text": "thousand",
+"start": 10.881,
+"end": 11.191
+},
+{
+"text": "dollars",
+"start": 11.269,
+"end": 11.657
+},
+{
+"text": "the",
+"start": 11.735,
+"end": 11.813
+},
+{
+"text": "morning",
+"start": 11.89,
+"end": 12.279
+},
+{
+"text": "after",
+"start": 12.356,
+"end": 12.589
+},
+{
+"text": "the",
+"start": 12.667,
+"end": 12.745
+},
+{
+"text": "fear",
+"start": 12.822,
+"end": 12.978
+},
+{
+"text": "gauge",
+"start": 13.055,
+"end": 13.288
+},
+{
+"text": "closes",
+"start": 13.366,
+"end": 13.755
+},
+{
+"text": "above",
+"start": 13.832,
+"end": 14.065
+},
+{
+"text": "thirty-five,",
+"start": 14.143,
+"end": 14.997
+},
+{
+"text": "like",
+"start": 15.075,
+"end": 15.153
+},
+{
+"text": "it",
+"start": 15.191,
+"end": 15.23
+},
+{
+"text": "did",
+"start": 15.308,
+"end": 15.386
+},
+{
+"text": "last",
+"start": 15.463,
+"end": 15.696
+},
+{
+"text": "month.",
+"start": 15.774,
+"end": 16.052
+},
+{
+"text": "Twin",
+"start": 16.326,
+"end": 16.559
+},
+{
+"text": "B",
+"start": 16.636,
+"end": 16.947
+},
+{
+"text": "waits",
+"start": 17.102,
+"end": 17.335
+},
+{
+"text": "until",
+"start": 17.452,
+"end": 17.568
+},
+{
+"text": "it",
+"start": 17.607,
+"end": 17.646
+},
+{
+"text": "closes",
+"start": 17.724,
+"end": 18.112
+},
+{
+"text": "back",
+"start": 18.267,
+"end": 18.5
+},
+{
+"text": "under",
+"start": 18.578,
+"end": 18.811
+},
+{
+"text": "twenty.",
+"start": 18.889,
+"end": 19.525
+},
+{
+"text": "Nine",
+"start": 19.68,
+"end": 19.991
+},
+{
+"text": "rounds",
+"start": 20.068,
+"end": 20.534
+},
+{
+"text": "since",
+"start": 20.612,
+"end": 20.767
+},
+{
+"text": "two",
+"start": 20.923,
+"end": 21.0
+},
+{
+"text": "thousand",
+"start": 21.078,
+"end": 21.311
+},
+{
+"text": "five.",
+"start": 21.466,
+"end": 22.243
+},
+{
+"text": "Round",
+"start": 22.321,
+"end": 22.709
+},
+{
+"text": "after",
+"start": 22.787,
+"end": 23.02
+},
+{
+"text": "round,",
+"start": 23.175,
+"end": 23.672
+},
+{
+"text": "panic",
+"start": 23.728,
+"end": 24.117
+},
+{
+"text": "gets",
+"start": 24.272,
+"end": 24.427
+},
+{
+"text": "the",
+"start": 24.505,
+"end": 24.583
+},
+{
+"text": "better",
+"start": 24.66,
+"end": 24.816
+},
+{
+"text": "price.",
+"start": 24.971,
+"end": 25.437
+},
+{
+"text": "In",
+"start": 25.604,
+"end": 25.635
+},
+{
+"text": "twenty",
+"start": 25.713,
+"end": 25.868
+},
+{
+"text": "twenty,",
+"start": 26.023,
+"end": 26.567
+},
+{
+"text": "B",
+"start": 26.645,
+"end": 26.878
+},
+{
+"text": "sat",
+"start": 26.994,
+"end": 27.111
+},
+{
+"text": "out",
+"start": 27.188,
+"end": 27.266
+},
+{
+"text": "almost",
+"start": 27.344,
+"end": 27.654
+},
+{
+"text": "a",
+"start": 27.732,
+"end": 27.81
+},
+{
+"text": "year",
+"start": 27.965,
+"end": 28.276
+},
+{
+"text": "and",
+"start": 28.431,
+"end": 28.586
+},
+{
+"text": "paid",
+"start": 28.703,
+"end": 28.819
+},
+{
+"text": "over",
+"start": 28.936,
+"end": 29.052
+},
+{
+"text": "a",
+"start": 29.13,
+"end": 29.208
+},
+{
+"text": "third",
+"start": 29.285,
+"end": 29.596
+},
+{
+"text": "more.",
+"start": 29.674,
+"end": 30.14
+},
+{
+"text": "Now,",
+"start": 30.482,
+"end": 30.87
+},
+{
+"text": "that",
+"start": 31.103,
+"end": 31.258
+},
+{
+"text": "endless",
+"start": 31.414,
+"end": 31.802
+},
+{
+"text": "wait.",
+"start": 31.957,
+"end": 32.332
+},
+{
+"text": "Two",
+"start": 32.403,
+"end": 32.481
+},
+{
+"text": "thousand",
+"start": 32.559,
+"end": 32.869
+},
+{
+"text": "eight.",
+"start": 33.025,
+"end": 33.358
+},
+{
+"text": "A",
+"start": 33.431,
+"end": 33.587
+},
+{
+"text": "bought",
+"start": 33.742,
+"end": 33.898
+},
+{
+"text": "in",
+"start": 33.936,
+"end": 33.975
+},
+{
+"text": "September",
+"start": 34.053,
+"end": 34.674
+},
+{
+"text": "and",
+"start": 34.752,
+"end": 34.907
+},
+{
+"text": "watched",
+"start": 35.024,
+"end": 35.218
+},
+{
+"text": "over",
+"start": 35.296,
+"end": 35.451
+},
+{
+"text": "forty",
+"start": 35.684,
+"end": 35.917
+},
+{
+"text": "percent",
+"start": 35.995,
+"end": 36.461
+},
+{
+"text": "vanish.",
+"start": 36.616,
+"end": 37.16
+},
+{
+"text": "B",
+"start": 37.626,
+"end": 37.936
+},
+{
+"text": "sat",
+"start": 38.014,
+"end": 38.169
+},
+{
+"text": "in",
+"start": 38.247,
+"end": 38.325
+},
+{
+"text": "cash",
+"start": 38.402,
+"end": 38.713
+},
+{
+"text": "for",
+"start": 38.83,
+"end": 38.946
+},
+{
+"text": "fifteen",
+"start": 39.024,
+"end": 39.412
+},
+{
+"text": "months,",
+"start": 39.567,
+"end": 39.956
+},
+{
+"text": "and",
+"start": 40.033,
+"end": 40.111
+},
+{
+"text": "finally",
+"start": 40.266,
+"end": 40.655
+},
+{
+"text": "bought",
+"start": 40.732,
+"end": 40.888
+},
+{
+"text": "cheaper.",
+"start": 41.043,
+"end": 41.431
+},
+{
+"text": "His",
+"start": 41.509,
+"end": 41.742
+},
+{
+"text": "only",
+"start": 41.82,
+"end": 42.053
+},
+{
+"text": "win.",
+"start": 42.208,
+"end": 42.596
+},
+{
+"text": "All",
+"start": 42.951,
+"end": 43.184
+},
+{
+"text": "nine",
+"start": 43.417,
+"end": 43.65
+},
+{
+"text": "rounds.",
+"start": 43.805,
+"end": 44.427
+},
+{
+"text": "The",
+"start": 44.49,
+"end": 44.568
+},
+{
+"text": "panic",
+"start": 44.646,
+"end": 44.879
+},
+{
+"text": "buyer:",
+"start": 44.956,
+"end": 45.41
+},
+{
+"text": "three",
+"start": 45.488,
+"end": 45.566
+},
+{
+"text": "hundred",
+"start": 45.643,
+"end": 45.876
+},
+{
+"text": "thirty-six",
+"start": 46.032,
+"end": 46.498
+},
+{
+"text": "thousand.",
+"start": 46.653,
+"end": 47.174
+},
+{
+"text": "The",
+"start": 47.224,
+"end": 47.302
+},
+{
+"text": "calm",
+"start": 47.379,
+"end": 47.612
+},
+{
+"text": "buyer:",
+"start": 47.69,
+"end": 48.206
+},
+{
+"text": "three",
+"start": 48.284,
+"end": 48.361
+},
+{
+"text": "hundred",
+"start": 48.439,
+"end": 48.594
+},
+{
+"text": "fifteen",
+"start": 48.75,
+"end": 49.138
+},
+{
+"text": "thousand.",
+"start": 49.371,
+"end": 49.853
+},
+{
+"text": "Calm",
+"start": 49.93,
+"end": 50.241
+},
+{
+"text": "feels",
+"start": 50.396,
+"end": 50.629
+},
+{
+"text": "safe.",
+"start": 50.785,
+"end": 51.279
+},
+{
+"text": "It",
+"start": 51.346,
+"end": 51.423
+},
+{
+"text": "charged",
+"start": 51.501,
+"end": 51.812
+},
+{
+"text": "a",
+"start": 51.851,
+"end": 51.889
+},
+{
+"text": "fee.",
+"start": 51.967,
+"end": 52.433
+}
+]
+}

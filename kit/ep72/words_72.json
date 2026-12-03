@@ -1,0 +1,644 @@
+{
+"words": [
+{
+"text": "Eighty",
+"start": 0.02,
+"end": 0.318
+},
+{
+"text": "buy",
+"start": 0.396,
+"end": 0.629
+},
+{
+"text": "signals",
+"start": 0.707,
+"end": 1.017
+},
+{
+"text": "in",
+"start": 1.173,
+"end": 1.328
+},
+{
+"text": "twenty",
+"start": 1.406,
+"end": 1.716
+},
+{
+"text": "years.",
+"start": 1.872,
+"end": 2.409
+},
+{
+"text": "Follow",
+"start": 2.499,
+"end": 2.732
+},
+{
+"text": "every",
+"start": 2.809,
+"end": 2.965
+},
+{
+"text": "one?",
+"start": 3.042,
+"end": 3.357
+},
+{
+"text": "Trust",
+"start": 3.549,
+"end": 3.782
+},
+{
+"text": "the",
+"start": 3.86,
+"end": 3.938
+},
+{
+"text": "Supertrend,",
+"start": 4.015,
+"end": 4.715
+},
+{
+"text": "A?",
+"start": 4.792,
+"end": 5.056
+},
+{
+"text": "Or",
+"start": 5.207,
+"end": 5.363
+},
+{
+"text": "just",
+"start": 5.44,
+"end": 5.596
+},
+{
+"text": "hold,",
+"start": 5.673,
+"end": 6.295
+},
+{
+"text": "B?",
+"start": 6.372,
+"end": 6.725
+},
+{
+"text": "One",
+"start": 7.036,
+"end": 7.191
+},
+{
+"text": "ratio",
+"start": 7.269,
+"end": 7.735
+},
+{
+"text": "gives",
+"start": 7.89,
+"end": 7.968
+},
+{
+"text": "it",
+"start": 8.046,
+"end": 8.123
+},
+{
+"text": "away.",
+"start": 8.317,
+"end": 8.589
+},
+{
+"text": "Supertrend",
+"start": 8.86,
+"end": 9.404
+},
+{
+"text": "is",
+"start": 9.481,
+"end": 9.559
+},
+{
+"text": "a",
+"start": 9.637,
+"end": 9.714
+},
+{
+"text": "popular",
+"start": 10.103,
+"end": 10.18
+},
+{
+"text": "line",
+"start": 10.413,
+"end": 10.491
+},
+{
+"text": "on",
+"start": 10.646,
+"end": 10.685
+},
+{
+"text": "trading",
+"start": 10.724,
+"end": 11.035
+},
+{
+"text": "charts:",
+"start": 11.423,
+"end": 11.772
+},
+{
+"text": "green",
+"start": 11.928,
+"end": 12.005
+},
+{
+"text": "under",
+"start": 12.161,
+"end": 12.199
+},
+{
+"text": "the",
+"start": 12.238,
+"end": 12.316
+},
+{
+"text": "price",
+"start": 12.704,
+"end": 12.782
+},
+{
+"text": "means",
+"start": 13.015,
+"end": 13.093
+},
+{
+"text": "buy,",
+"start": 13.481,
+"end": 13.594
+},
+{
+"text": "red",
+"start": 13.827,
+"end": 13.905
+},
+{
+"text": "above",
+"start": 14.215,
+"end": 14.293
+},
+{
+"text": "it",
+"start": 14.371,
+"end": 14.526
+},
+{
+"text": "means",
+"start": 14.759,
+"end": 14.914
+},
+{
+"text": "sell.",
+"start": 15.225,
+"end": 15.349
+},
+{
+"text": "Two",
+"start": 15.426,
+"end": 15.504
+},
+{
+"text": "thousand",
+"start": 15.582,
+"end": 15.892
+},
+{
+"text": "eight:",
+"start": 16.125,
+"end": 16.387
+},
+{
+"text": "it",
+"start": 16.542,
+"end": 16.581
+},
+{
+"text": "slipped",
+"start": 16.62,
+"end": 16.853
+},
+{
+"text": "out",
+"start": 17.008,
+"end": 17.086
+},
+{
+"text": "early",
+"start": 17.397,
+"end": 17.474
+},
+{
+"text": "and",
+"start": 17.552,
+"end": 17.707
+},
+{
+"text": "lost",
+"start": 17.863,
+"end": 18.018
+},
+{
+"text": "fourteen",
+"start": 18.251,
+"end": 18.562
+},
+{
+"text": "percent,",
+"start": 19.028,
+"end": 19.261
+},
+{
+"text": "while",
+"start": 19.339,
+"end": 19.377
+},
+{
+"text": "the",
+"start": 19.416,
+"end": 19.494
+},
+{
+"text": "market",
+"start": 19.805,
+"end": 19.882
+},
+{
+"text": "lost",
+"start": 20.115,
+"end": 20.193
+},
+{
+"text": "thirty-seven.",
+"start": 20.271,
+"end": 21.18
+},
+{
+"text": "By",
+"start": 21.219,
+"end": 21.296
+},
+{
+"text": "March",
+"start": 21.529,
+"end": 21.607
+},
+{
+"text": "two",
+"start": 21.685,
+"end": 21.762
+},
+{
+"text": "thousand",
+"start": 21.879,
+"end": 22.073
+},
+{
+"text": "nine,",
+"start": 22.384,
+"end": 22.617
+},
+{
+"text": "it",
+"start": 22.694,
+"end": 22.772
+},
+{
+"text": "was",
+"start": 22.85,
+"end": 23.083
+},
+{
+"text": "way",
+"start": 23.238,
+"end": 23.432
+},
+{
+"text": "ahead.",
+"start": 23.626,
+"end": 23.699
+},
+{
+"text": "Then",
+"start": 23.907,
+"end": 23.946
+},
+{
+"text": "the",
+"start": 23.985,
+"end": 24.063
+},
+{
+"text": "market",
+"start": 24.373,
+"end": 24.529
+},
+{
+"text": "kept",
+"start": 24.762,
+"end": 24.839
+},
+{
+"text": "climbing,",
+"start": 24.995,
+"end": 25.655
+},
+{
+"text": "and",
+"start": 25.694,
+"end": 25.771
+},
+{
+"text": "the",
+"start": 25.849,
+"end": 25.927
+},
+{
+"text": "line",
+"start": 26.237,
+"end": 26.315
+},
+{
+"text": "kept",
+"start": 26.47,
+"end": 26.626
+},
+{
+"text": "flipping.",
+"start": 26.703,
+"end": 27.194
+},
+{
+"text": "Now,",
+"start": 27.427,
+"end": 27.738
+},
+{
+"text": "that",
+"start": 27.893,
+"end": 27.971
+},
+{
+"text": "ratio.",
+"start": 28.514,
+"end": 28.897
+},
+{
+"text": "Every",
+"start": 29.208,
+"end": 29.363
+},
+{
+"text": "sell",
+"start": 29.674,
+"end": 29.752
+},
+{
+"text": "needs",
+"start": 29.985,
+"end": 30.036
+},
+{
+"text": "a",
+"start": 30.088,
+"end": 30.14
+},
+{
+"text": "buy",
+"start": 30.373,
+"end": 30.451
+},
+{
+"text": "back.",
+"start": 30.761,
+"end": 30.999
+},
+{
+"text": "Three",
+"start": 31.154,
+"end": 31.232
+},
+{
+"text": "out",
+"start": 31.31,
+"end": 31.387
+},
+{
+"text": "of",
+"start": 31.465,
+"end": 31.543
+},
+{
+"text": "four",
+"start": 31.698,
+"end": 31.776
+},
+{
+"text": "times,",
+"start": 32.164,
+"end": 32.242
+},
+{
+"text": "it",
+"start": 32.397,
+"end": 32.449
+},
+{
+"text": "bought",
+"start": 32.501,
+"end": 32.63
+},
+{
+"text": "back",
+"start": 32.863,
+"end": 32.941
+},
+{
+"text": "higher.",
+"start": 33.329,
+"end": 33.633
+},
+{
+"text": "Each",
+"start": 33.866,
+"end": 34.021
+},
+{
+"text": "flip",
+"start": 34.332,
+"end": 34.487
+},
+{
+"text": "shaved",
+"start": 34.565,
+"end": 34.798
+},
+{
+"text": "off",
+"start": 34.876,
+"end": 34.953
+},
+{
+"text": "a",
+"start": 35.031,
+"end": 35.109
+},
+{
+"text": "slice.",
+"start": 35.575,
+"end": 35.855
+},
+{
+"text": "After",
+"start": 36.088,
+"end": 36.166
+},
+{
+"text": "August",
+"start": 36.399,
+"end": 36.477
+},
+{
+"text": "twenty",
+"start": 36.632,
+"end": 36.71
+},
+{
+"text": "thirteen,",
+"start": 36.787,
+"end": 37.372
+},
+{
+"text": "it",
+"start": 37.45,
+"end": 37.605
+},
+{
+"text": "never",
+"start": 37.838,
+"end": 37.916
+},
+{
+"text": "led",
+"start": 37.993,
+"end": 38.071
+},
+{
+"text": "again.",
+"start": 38.459,
+"end": 38.576
+},
+{
+"text": "The",
+"start": 38.974,
+"end": 39.051
+},
+{
+"text": "Supertrend",
+"start": 39.207,
+"end": 39.673
+},
+{
+"text": "trader:",
+"start": 39.75,
+"end": 40.276
+},
+{
+"text": "thirty-one",
+"start": 40.315,
+"end": 40.781
+},
+{
+"text": "thousand",
+"start": 40.859,
+"end": 41.325
+},
+{
+"text": "eight",
+"start": 41.403,
+"end": 41.48
+},
+{
+"text": "hundred.",
+"start": 41.558,
+"end": 42.04
+},
+{
+"text": "Just",
+"start": 42.195,
+"end": 42.39
+},
+{
+"text": "holding:",
+"start": 42.584,
+"end": 42.84
+},
+{
+"text": "seventy-one",
+"start": 42.879,
+"end": 43.422
+},
+{
+"text": "thousand",
+"start": 43.5,
+"end": 43.888
+},
+{
+"text": "seven",
+"start": 44.121,
+"end": 44.199
+},
+{
+"text": "hundred.",
+"start": 44.354,
+"end": 44.625
+},
+{
+"text": "Green",
+"start": 44.92,
+"end": 44.998
+},
+{
+"text": "line,",
+"start": 45.231,
+"end": 45.619
+},
+{
+"text": "red",
+"start": 45.775,
+"end": 45.852
+},
+{
+"text": "line.",
+"start": 46.163,
+"end": 46.502
+},
+{
+"text": "Same",
+"start": 46.657,
+"end": 46.812
+},
+{
+"text": "slow",
+"start": 47.123,
+"end": 47.201
+},
+{
+"text": "leak.",
+"start": 47.278,
+"end": 47.667
+}
+]
+}

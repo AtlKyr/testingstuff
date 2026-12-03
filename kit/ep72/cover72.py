@@ -1,0 +1,27 @@
+import sys; sys.path.insert(0, ".."); sys.path.insert(0, ".")
+from coverlib import *
+from PIL import ImageDraw
+cv = Cover()
+cv.paste(vgrad(S(W), S(H), (8, 48, 28), (1, 7, 4)).convert("RGBA"))
+cv.paste(radial(S(W), S(H), S(780), S(950), S(620), (34, 229, 139), 0.22))
+G = Image.new("RGBA", cv.im.size, (0, 0, 0, 0)); g = ImageDraw.Draw(G)
+GRN = (34, 229, 139, 255); RED = (240, 62, 90, 255); WHITE = (255, 255, 255, 255); INK = (20, 24, 28, 255)
+price = [(540, 1060), (600, 1000), (660, 1020), (720, 940), (780, 880), (840, 930), (900, 990), (960, 900), (1020, 820)]
+g.line([(S(x), S(y)) for x, y in price], fill=WHITE, width=S(12), joint="curve")
+g.line([(S(540), S(1110)), (S(660), S(1080)), (S(780), S(960))], fill=GRN, width=S(14))
+g.line([(S(830), S(860)), (S(900), S(870))], fill=RED, width=S(14))
+g.line([(S(930), S(960)), (S(1020), S(900))], fill=GRN, width=S(14))
+for (x, y, c) in ((600, 1000, GRN), (840, 930, RED), (960, 900, GRN)):
+    g.ellipse([S(x - 18), S(y - 18), S(x + 18), S(y + 18)], fill=c, outline=INK, width=S(5))
+cv.glow(G, (34, 229, 139), 22, 0.45)
+cv.paste(G)
+cv.bottom_fade(1250, alpha=0.95)
+cv.stamp("CASE #72", 300, 150, 70, sub="STRATEGY AUTOPSY", rot=-4)
+cv.title("IT KEPT", 540, 330, 200, (255, 255, 255), (220, 255, 235), rot=-4, stroke=12, glow_col=(34, 229, 139), glow=22)
+cv.title("PAYING MORE.", 520, 540, 170, (255, 236, 160), (255, 150, 60), rot=-4, stroke=13, glow_col=(255, 150, 60), glow=26)
+cv.redacted("WINNER:", 470, 1240, 760, 116, rot=-3)
+roc = rocco_sprite(19, "shock", "lab", None)
+cv.sprite(roc, 270, 1290, spot=(255, 220, 200))
+cv.title("TRUST THE LINE?", 540, 1790, 118, (255, 255, 255), (255, 214, 64), stroke=12, extrude=12, glow_col=(0, 0, 0), glow=22)
+cv.save("StrategyAutopsy_72_kapak.png")
+print("ok")

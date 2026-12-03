@@ -1121,3 +1121,34 @@ SYNTHESIS: put the surprising, TRUE tension (a number) at second 0, keep the ver
   LUFS, -2.7/-2.2/-2.3 dBTP (alimiter 0.70).
 - CHROME: one browser (2e2f69c6, "Browser 1", inUse); select_browser OK; tabs_context_mcp(createIfEmpty) -> "No group with id: N" at the start,
   after A, after B and after C; tabs_create_mcp -> "no tab group of its own". Push sent at the start; files + texts delivered for manual upload.
+
+---------------------------------------------------------------------------------------------------------------------
+## 45. Added after #70 + #71 + #72 (2026-12-03, Thursday) — produced, UPLOAD FAILED (Chrome, 8th day)
+- Worked examples: `kit/ep70/` (A 17:30, V1 trend: Bitcoin −~10% to under $54K on Dec 3 (Yahoo header, Newsquawk, Morningbeat). FRED
+  CBBTCUSD (Coinbase) is reachable -> ep70/btc.csv. Rule: any calendar day with BTC <= −10% since the last SPY session -> sell SPY at the
+  next open, sit out 21 trading days (timer resets). $39,503 vs $34,853 (a WINNER, parameter-sensitive: −7% $20,715, −15% $28,828);
+  hidden thing = Fri Aug 19 2022 BTC −10.04% -> sold Mon Aug 22, back Oct 13 16% cheaper. btc_coin() generic coin (no logo), sale_tile()
+  23-card grid, btc_meter() drop-vs-line bar), `kit/ep71/` (B 23:30, V0: VIX close >= 35 -> twin A buys $10K next open; twin B waits for
+  a close < 20; one round per panic, re-armed under 20; 9 rounds, A $335,611 vs B $314,625, A wins 8; hidden thing = the 2008 round (B
+  waited 15 months and bought 1.6% cheaper = his only win). race71() = cumulative value lines with round ticks and custom labels; round_tile()
+  3x3 board with the hidden round as "???". bt71.py reads vix.csv -> copy ../ep24/vix.csv into the folder) and `kit/ep72/` (C 04:30, V0:
+  Supertrend ATR 10 x 3 (Wilder RMA on adjusted OHLC), $31,832 vs $71,666, 80 trades, 61 of 79 buybacks dearer (raw 59), last lead
+  2013-08-30; st_chart() = price + green/red Supertrend segments + BUY/SELL dots, 79-card buyback grid). Scene files = ep69 scenes + #70
+  overrides (ep71 = s70_scenes + #71 overrides; ep72 = s71_scenes + #72 overrides; kit/ep72/s72_scenes.py is the chain head).
+- FASTER DATA MODULE: build sNN_data.py from the previous one by splitting it in three: head (up to the previous episode's section, with
+  results/sim/final_mix names changed), "#NN-1 defaults" (dummy values for every module-level global the previous episode defined), the new
+  section, and the previous tail of `T.setdefault` loops + one loop over the previous episode's T keys. Took ~2 min per episode.
+- DATA GLITCH CHECK FOR OUTSIDE SERIES: FRED CBBTCUSD has gaps and a bogus 120 print on 2015-01-14 (−54%). Print the worst days and the NaN
+  dates before trusting a threshold count; start the test after the glitch and use pct_change(fill_method=None).
+- "WATCH ONE X" INSTEAD OF "X DECIDES IT": in #70 and #71 the hidden event was not decisive for the total (#70 still wins without it, #71's
+  2008 round is B's only win but A wins overall). The hook says "Watch one Friday in August" / "Watch one endless wait" (LESSONS 44).
+- Python keyword as a T key again: `finally=wi(106)` -> SyntaxError; rename (fin106).
+- audio_NN.py copied from the previous episode keeps its `seg(SC["guess"], SC["rule"])` gains -> KeyError when the new episode has no
+  "rule" scene. grep `SC\[` after copying.
+- Supermetrics YT2 TRIAL_EXPIRED again (12-03). Subscribr Intel searches work (2 used). Reading the session jsonl for the backlog patch
+  worked again (12-03).
+- Timing: clone 14:42 -> A delivered ~15:00, B ~15:06, C ~15:10 (container clock). TTS credits 809/806/799. 132/137/128 words ->
+  54.5/59.6/55.8 s raw -> tight + TEMPO 1.03 -> 47.7/52.4/47.7 s voice (48.6/53.2/48.5 s video). Loudness −14.4/−14.3/−14.4 LUFS,
+  −2.1/−1.3/−2.5 dBTP (alimiter 0.70).
+- CHROME: one browser (2e2f69c6, "Browser 1", inUse); select_browser OK; tabs_context_mcp(createIfEmpty) -> "No group with id: N" at the
+  start, after A, after B, after C; tabs_create_mcp -> "no tab group of its own". Push sent at the start; files + texts delivered for manual upload.

@@ -1,0 +1,659 @@
+{
+"words": [
+{
+"text": "Forty",
+"start": 0.02,
+"end": 0.433
+},
+{
+"text": "Bitcoin",
+"start": 0.511,
+"end": 0.977
+},
+{
+"text": "crashes",
+"start": 1.055,
+"end": 1.598
+},
+{
+"text": "in",
+"start": 1.676,
+"end": 1.754
+},
+{
+"text": "ten",
+"start": 1.831,
+"end": 2.064
+},
+{
+"text": "years.",
+"start": 2.142,
+"end": 2.841
+},
+{
+"text": "Today,",
+"start": 3.035,
+"end": 3.462
+},
+{
+"text": "another.",
+"start": 3.695,
+"end": 4.394
+},
+{
+"text": "Sell",
+"start": 4.511,
+"end": 4.627
+},
+{
+"text": "your",
+"start": 4.705,
+"end": 4.783
+},
+{
+"text": "stocks,",
+"start": 4.977,
+"end": 5.249
+},
+{
+"text": "A?",
+"start": 5.365,
+"end": 5.626
+},
+{
+"text": "Or",
+"start": 5.665,
+"end": 5.704
+},
+{
+"text": "ignore",
+"start": 5.782,
+"end": 6.17
+},
+{
+"text": "it,",
+"start": 6.248,
+"end": 6.558
+},
+{
+"text": "B?",
+"start": 6.714,
+"end": 7.151
+},
+{
+"text": "Watch",
+"start": 7.229,
+"end": 7.462
+},
+{
+"text": "one",
+"start": 7.617,
+"end": 7.772
+},
+{
+"text": "Friday",
+"start": 7.85,
+"end": 8.238
+},
+{
+"text": "in",
+"start": 8.316,
+"end": 8.394
+},
+{
+"text": "August.",
+"start": 8.471,
+"end": 9.004
+},
+{
+"text": "The",
+"start": 9.043,
+"end": 9.082
+},
+{
+"text": "rule:",
+"start": 9.159,
+"end": 9.735
+},
+{
+"text": "when",
+"start": 9.812,
+"end": 9.89
+},
+{
+"text": "Bitcoin",
+"start": 9.968,
+"end": 10.356
+},
+{
+"text": "drops",
+"start": 10.434,
+"end": 10.744
+},
+{
+"text": "ten",
+"start": 10.822,
+"end": 10.9
+},
+{
+"text": "percent",
+"start": 10.977,
+"end": 11.366
+},
+{
+"text": "in",
+"start": 11.405,
+"end": 11.444
+},
+{
+"text": "a",
+"start": 11.521,
+"end": 11.599
+},
+{
+"text": "day,",
+"start": 11.677,
+"end": 12.22
+},
+{
+"text": "sell",
+"start": 12.298,
+"end": 12.453
+},
+{
+"text": "the",
+"start": 12.531,
+"end": 12.609
+},
+{
+"text": "S",
+"start": 12.686,
+"end": 12.764
+},
+{
+"text": "and",
+"start": 12.842,
+"end": 12.919
+},
+{
+"text": "P",
+"start": 12.997,
+"end": 13.152
+},
+{
+"text": "next",
+"start": 13.23,
+"end": 13.463
+},
+{
+"text": "morning",
+"start": 13.541,
+"end": 13.929
+},
+{
+"text": "and",
+"start": 14.045,
+"end": 14.162
+},
+{
+"text": "sit",
+"start": 14.24,
+"end": 14.317
+},
+{
+"text": "out",
+"start": 14.395,
+"end": 14.473
+},
+{
+"text": "a",
+"start": 14.55,
+"end": 14.628
+},
+{
+"text": "month.",
+"start": 14.822,
+"end": 15.32
+},
+{
+"text": "Two",
+"start": 15.397,
+"end": 15.475
+},
+{
+"text": "out",
+"start": 15.553,
+"end": 15.63
+},
+{
+"text": "of",
+"start": 15.708,
+"end": 15.786
+},
+{
+"text": "three",
+"start": 15.902,
+"end": 16.019
+},
+{
+"text": "times,",
+"start": 16.252,
+"end": 16.562
+},
+{
+"text": "he",
+"start": 16.64,
+"end": 16.718
+},
+{
+"text": "bought",
+"start": 16.795,
+"end": 16.951
+},
+{
+"text": "back",
+"start": 17.028,
+"end": 17.261
+},
+{
+"text": "higher.",
+"start": 17.456,
+"end": 17.797
+},
+{
+"text": "That",
+"start": 17.913,
+"end": 18.03
+},
+{
+"text": "stings.",
+"start": 18.107,
+"end": 18.876
+},
+{
+"text": "Then",
+"start": 18.954,
+"end": 19.187
+},
+{
+"text": "March",
+"start": 19.264,
+"end": 19.497
+},
+{
+"text": "twenty",
+"start": 19.653,
+"end": 19.886
+},
+{
+"text": "twenty",
+"start": 19.963,
+"end": 20.274
+},
+{
+"text": "brought",
+"start": 20.429,
+"end": 20.662
+},
+{
+"text": "Bitcoin's",
+"start": 20.895,
+"end": 21.284
+},
+{
+"text": "worst",
+"start": 21.361,
+"end": 21.672
+},
+{
+"text": "day.",
+"start": 21.827,
+"end": 22.052
+},
+{
+"text": "He",
+"start": 22.13,
+"end": 22.208
+},
+{
+"text": "ran",
+"start": 22.285,
+"end": 22.518
+},
+{
+"text": "before",
+"start": 22.674,
+"end": 22.829
+},
+{
+"text": "the",
+"start": 22.907,
+"end": 22.984
+},
+{
+"text": "bottom,",
+"start": 23.14,
+"end": 23.45
+},
+{
+"text": "and",
+"start": 23.528,
+"end": 23.606
+},
+{
+"text": "came",
+"start": 23.722,
+"end": 23.839
+},
+{
+"text": "back",
+"start": 23.916,
+"end": 24.072
+},
+{
+"text": "about",
+"start": 24.149,
+"end": 24.46
+},
+{
+"text": "seven",
+"start": 24.577,
+"end": 24.693
+},
+{
+"text": "percent",
+"start": 24.771,
+"end": 25.159
+},
+{
+"text": "higher.",
+"start": 25.353,
+"end": 25.655
+},
+{
+"text": "Now,",
+"start": 25.811,
+"end": 26.199
+},
+{
+"text": "that",
+"start": 26.315,
+"end": 26.432
+},
+{
+"text": "Friday",
+"start": 26.626,
+"end": 26.82
+},
+{
+"text": "in",
+"start": 26.898,
+"end": 26.976
+},
+{
+"text": "August.",
+"start": 27.053,
+"end": 27.602
+},
+{
+"text": "Twenty",
+"start": 27.718,
+"end": 27.835
+},
+{
+"text": "twenty-two.",
+"start": 27.913,
+"end": 28.822
+},
+{
+"text": "Bitcoin",
+"start": 29.055,
+"end": 29.288
+},
+{
+"text": "slid",
+"start": 29.366,
+"end": 29.676
+},
+{
+"text": "ten",
+"start": 29.754,
+"end": 29.909
+},
+{
+"text": "point",
+"start": 30.065,
+"end": 30.298
+},
+{
+"text": "zero",
+"start": 30.375,
+"end": 30.531
+},
+{
+"text": "four",
+"start": 30.686,
+"end": 30.764
+},
+{
+"text": "percent,",
+"start": 30.919,
+"end": 31.618
+},
+{
+"text": "barely",
+"start": 31.735,
+"end": 32.007
+},
+{
+"text": "over",
+"start": 32.084,
+"end": 32.162
+},
+{
+"text": "the",
+"start": 32.24,
+"end": 32.317
+},
+{
+"text": "line.",
+"start": 32.511,
+"end": 32.896
+},
+{
+"text": "He",
+"start": 33.012,
+"end": 33.129
+},
+{
+"text": "sold",
+"start": 33.245,
+"end": 33.362
+},
+{
+"text": "on",
+"start": 33.439,
+"end": 33.517
+},
+{
+"text": "Monday",
+"start": 33.595,
+"end": 33.983
+},
+{
+"text": "and",
+"start": 34.061,
+"end": 34.138
+},
+{
+"text": "came",
+"start": 34.216,
+"end": 34.449
+},
+{
+"text": "back",
+"start": 34.527,
+"end": 34.604
+},
+{
+"text": "in",
+"start": 34.682,
+"end": 34.721
+},
+{
+"text": "October,",
+"start": 34.76,
+"end": 35.536
+},
+{
+"text": "sixteen",
+"start": 35.614,
+"end": 36.002
+},
+{
+"text": "percent",
+"start": 36.08,
+"end": 36.546
+},
+{
+"text": "cheaper.",
+"start": 36.624,
+"end": 37.332
+},
+{
+"text": "Almost",
+"start": 37.816,
+"end": 37.876
+},
+{
+"text": "ten",
+"start": 38.031,
+"end": 38.187
+},
+{
+"text": "years",
+"start": 38.342,
+"end": 38.575
+},
+{
+"text": "later.",
+"start": 38.73,
+"end": 39.206
+},
+{
+"text": "The",
+"start": 39.245,
+"end": 39.284
+},
+{
+"text": "Bitcoin",
+"start": 39.517,
+"end": 39.75
+},
+{
+"text": "seller:",
+"start": 39.827,
+"end": 40.303
+},
+{
+"text": "thirty-nine",
+"start": 40.342,
+"end": 40.692
+},
+{
+"text": "thousand",
+"start": 40.847,
+"end": 41.235
+},
+{
+"text": "five",
+"start": 41.313,
+"end": 41.468
+},
+{
+"text": "hundred.",
+"start": 41.546,
+"end": 42.021
+},
+{
+"text": "Just",
+"start": 42.099,
+"end": 42.177
+},
+{
+"text": "holding:",
+"start": 42.254,
+"end": 42.723
+},
+{
+"text": "thirty-four",
+"start": 42.8,
+"end": 43.189
+},
+{
+"text": "thousand",
+"start": 43.344,
+"end": 43.732
+},
+{
+"text": "nine",
+"start": 43.81,
+"end": 43.965
+},
+{
+"text": "hundred.",
+"start": 44.004,
+"end": 44.436
+},
+{
+"text": "The",
+"start": 44.501,
+"end": 44.513
+},
+{
+"text": "alarm",
+"start": 44.708,
+"end": 44.902
+},
+{
+"text": "worked.",
+"start": 45.057,
+"end": 45.605
+},
+{
+"text": "Nudge",
+"start": 45.644,
+"end": 45.838
+},
+{
+"text": "that",
+"start": 45.915,
+"end": 46.071
+},
+{
+"text": "ten",
+"start": 46.148,
+"end": 46.226
+},
+{
+"text": "percent,",
+"start": 46.304,
+"end": 46.847
+},
+{
+"text": "and",
+"start": 46.886,
+"end": 46.925
+},
+{
+"text": "it",
+"start": 47.003,
+"end": 47.08
+},
+{
+"text": "loses.",
+"start": 47.158,
+"end": 47.753
+}
+]
+}

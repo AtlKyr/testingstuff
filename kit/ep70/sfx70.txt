@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------- SFX on the same anchors as the visuals (Autopsy #70)
+place(ding(1318), 0.05, 0.4); place(pop(), 0.75, 0.5); place(thud(70, 0.4, 0.8), T["Today"], 0.6); place(buzzer(), T["Today"] + 0.15, 0.3)
+place(whoosh(0.4), SC["guess"], 0.5); place(pop(), T["Sell"] - 0.1, 0.8); place(ding(1046), T["A"], 0.35); place(pop(), T["Or"] - 0.2, 0.8)
+place(pop(), T["B"] + 0.15, 0.9); place(ding(1568), T["B"] + 0.25, 0.5)
+for q in range(6):
+    place(blip(880 if q % 2 else 660, 0.06), T["B"] + 0.5 + q * 0.2, 0.3)
+place(pop(), T["Watch"] - 0.1, 0.8); place(ding(1318), T["Fri18"], 0.4)
+place(whoosh(0.5), SC["rule"], 0.5); place(coin(), SC["rule"] + 0.1, 0.4); place(pop(), T["drops"] - 0.1, 0.8); place(womp(), T["sell"], 0.35)
+place(pop(), T["sit"] - 0.1, 0.8)
+place(whoosh(0.5), SC["sells"], 0.5)
+for q in range(23):
+    place(blip(600 + (q % 4) * 70, 0.04), SC["sells"] + 0.1 + q * 0.05, 0.2)
+for q in range(23):
+    place(stamp(), T["three"] - 0.2 + q * 0.05, 0.12)
+place(womp(), T["higher"], 0.35)
+place(whoosh(0.5), SC["covid"], 0.5); place(thunder(1.6), SC["covid"] + 0.2, 0.4); place(pop(), T["btcs"] - 0.1, 0.7)
+place(siren(1.0) if 'siren' in globals() else womp(), T["ran"], 0.25); place(ding(1046), T["bottom"], 0.4); place(womp(), T["seven"], 0.4)
+place(pop(), SC["remember"] + 0.1, 0.6); place(thud(70, 0.5, 0.9), T["Now"], 0.8); place(pop(), T["Tw79"] - 0.1, 0.7)
+place(riser(1.2) if 'riser' in globals() else shimmer(), T["btc81"], 0.3); place(ding(1568), T["barely"], 0.5)
+place(whoosh(0.5), SC["payoff"], 0.5); place(stamp(), T["Monday"], 0.4); place(coin(), T["October"], 0.4); place(shimmer(), T["sixteen"], 0.45)
+k = 0
+while SC["score"] + 0.2 + k * 0.08 < T["rev1"] - 0.15:   # drumroll
+    place(tick(), SC["score"] + 0.2 + k * 0.08, 0.5); k += 1
+place(scratch(), T["rev1"] - 0.1, 0.6); place(stamp(), T["rev1"], 0.9); place(coin(), T["rev1"] + 0.2, 0.4)
+place(scratch(), T["rev2"] - 0.1, 0.6); place(stamp(), T["rev2"], 0.9); place(crowd(1.4), T["rev2"] + 0.2, 0.35)
+place(pop(), T["rev2"] + 0.35, 0.7)
+place(stamp(), T["alarm"] - 0.1, 1.0); place(stamp(), T["bigv"] - 0.1, 0.9); place(thud(70, 0.5, 1.0), T["bigv"], 0.8)
+place(whoosh(0.5), SC["loop"] - 0.25, 0.6); place(sting(), END + 0.05, 0.6)
+
