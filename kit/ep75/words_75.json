@@ -1,0 +1,654 @@
+{
+"words": [
+{
+"text": "Two",
+"start": 0.02,
+"end": 0.109
+},
+{
+"text": "thousand",
+"start": 0.264,
+"end": 0.652
+},
+{
+"text": "two",
+"start": 0.808,
+"end": 0.885
+},
+{
+"text": "hundred",
+"start": 1.041,
+"end": 1.274
+},
+{
+"text": "six",
+"start": 1.507,
+"end": 1.74
+},
+{
+"text": "day",
+"start": 1.817,
+"end": 1.973
+},
+{
+"text": "trades.",
+"start": 2.05,
+"end": 2.628
+},
+{
+"text": "Profit,",
+"start": 2.669,
+"end": 3.213
+},
+{
+"text": "A?",
+"start": 3.368,
+"end": 3.704
+},
+{
+"text": "Or",
+"start": 3.765,
+"end": 3.842
+},
+{
+"text": "loss,",
+"start": 3.998,
+"end": 4.541
+},
+{
+"text": "B?",
+"start": 4.697,
+"end": 4.963
+},
+{
+"text": "A",
+"start": 5.034,
+"end": 5.112
+},
+{
+"text": "nickel",
+"start": 5.189,
+"end": 5.5
+},
+{
+"text": "settles",
+"start": 5.578,
+"end": 5.888
+},
+{
+"text": "this.",
+"start": 5.966,
+"end": 6.368
+},
+{
+"text": "Day",
+"start": 6.52,
+"end": 6.598
+},
+{
+"text": "traders",
+"start": 6.675,
+"end": 7.141
+},
+{
+"text": "swear",
+"start": 7.219,
+"end": 7.607
+},
+{
+"text": "by",
+"start": 7.685,
+"end": 7.84
+},
+{
+"text": "pivot",
+"start": 7.918,
+"end": 8.151
+},
+{
+"text": "points,",
+"start": 8.229,
+"end": 8.928
+},
+{
+"text": "lines",
+"start": 9.005,
+"end": 9.316
+},
+{
+"text": "built",
+"start": 9.394,
+"end": 9.549
+},
+{
+"text": "from",
+"start": 9.627,
+"end": 9.704
+},
+{
+"text": "yesterday's",
+"start": 9.782,
+"end": 10.326
+},
+{
+"text": "high,",
+"start": 10.481,
+"end": 10.792
+},
+{
+"text": "low",
+"start": 10.87,
+"end": 11.18
+},
+{
+"text": "and",
+"start": 11.258,
+"end": 11.336
+},
+{
+"text": "close.",
+"start": 11.413,
+"end": 11.97
+},
+{
+"text": "The",
+"start": 12.008,
+"end": 12.047
+},
+{
+"text": "rule:",
+"start": 12.125,
+"end": 12.824
+},
+{
+"text": "when",
+"start": 12.902,
+"end": 12.979
+},
+{
+"text": "price",
+"start": 13.057,
+"end": 13.368
+},
+{
+"text": "dips",
+"start": 13.445,
+"end": 13.601
+},
+{
+"text": "to",
+"start": 13.64,
+"end": 13.678
+},
+{
+"text": "the",
+"start": 13.756,
+"end": 13.834
+},
+{
+"text": "first",
+"start": 13.95,
+"end": 14.067
+},
+{
+"text": "support",
+"start": 14.144,
+"end": 14.455
+},
+{
+"text": "line,",
+"start": 14.533,
+"end": 14.859
+},
+{
+"text": "buy.",
+"start": 14.923,
+"end": 15.345
+},
+{
+"text": "At",
+"start": 15.384,
+"end": 15.422
+},
+{
+"text": "the",
+"start": 15.5,
+"end": 15.578
+},
+{
+"text": "closing",
+"start": 15.733,
+"end": 15.888
+},
+{
+"text": "bell,",
+"start": 15.966,
+"end": 16.337
+},
+{
+"text": "sell.",
+"start": 16.492,
+"end": 16.87
+},
+{
+"text": "Ten",
+"start": 16.948,
+"end": 17.026
+},
+{
+"text": "thousand",
+"start": 17.259,
+"end": 17.647
+},
+{
+"text": "dollars,",
+"start": 17.725,
+"end": 18.501
+},
+{
+"text": "twenty",
+"start": 18.579,
+"end": 18.89
+},
+{
+"text": "years",
+"start": 19.045,
+"end": 19.356
+},
+{
+"text": "of",
+"start": 19.434,
+"end": 19.511
+},
+{
+"text": "SPY.",
+"start": 19.589,
+"end": 20.574
+},
+{
+"text": "It",
+"start": 20.652,
+"end": 20.73
+},
+{
+"text": "fires",
+"start": 20.807,
+"end": 21.118
+},
+{
+"text": "on",
+"start": 21.235,
+"end": 21.351
+},
+{
+"text": "four",
+"start": 21.429,
+"end": 21.662
+},
+{
+"text": "of",
+"start": 21.778,
+"end": 21.895
+},
+{
+"text": "every",
+"start": 22.05,
+"end": 22.205
+},
+{
+"text": "ten",
+"start": 22.283,
+"end": 22.516
+},
+{
+"text": "days.",
+"start": 22.749,
+"end": 23.046
+},
+{
+"text": "Wins?",
+"start": 23.124,
+"end": 23.6
+},
+{
+"text": "Fewer",
+"start": 23.678,
+"end": 23.833
+},
+{
+"text": "than",
+"start": 23.911,
+"end": 24.066
+},
+{
+"text": "half.",
+"start": 24.144,
+"end": 24.921
+},
+{
+"text": "Eighteen",
+"start": 24.998,
+"end": 25.464
+},
+{
+"text": "of",
+"start": 25.542,
+"end": 25.62
+},
+{
+"text": "twenty",
+"start": 25.697,
+"end": 25.93
+},
+{
+"text": "years",
+"start": 26.086,
+"end": 26.474
+},
+{
+"text": "end",
+"start": 26.552,
+"end": 26.707
+},
+{
+"text": "in",
+"start": 26.785,
+"end": 26.862
+},
+{
+"text": "the",
+"start": 26.94,
+"end": 27.018
+},
+{
+"text": "red.",
+"start": 27.173,
+"end": 27.39
+},
+{
+"text": "Now,",
+"start": 27.467,
+"end": 28.011
+},
+{
+"text": "that",
+"start": 28.127,
+"end": 28.244
+},
+{
+"text": "nickel.",
+"start": 28.322,
+"end": 28.935
+},
+{
+"text": "Every",
+"start": 29.051,
+"end": 29.168
+},
+{
+"text": "trade",
+"start": 29.245,
+"end": 29.556
+},
+{
+"text": "pays",
+"start": 29.634,
+"end": 29.867
+},
+{
+"text": "five",
+"start": 29.944,
+"end": 30.178
+},
+{
+"text": "cents",
+"start": 30.255,
+"end": 30.488
+},
+{
+"text": "per",
+"start": 30.566,
+"end": 30.644
+},
+{
+"text": "hundred",
+"start": 30.721,
+"end": 30.954
+},
+{
+"text": "dollars,",
+"start": 31.032,
+"end": 31.576
+},
+{
+"text": "in",
+"start": 31.653,
+"end": 31.886
+},
+{
+"text": "and",
+"start": 31.964,
+"end": 32.042
+},
+{
+"text": "out.",
+"start": 32.119,
+"end": 32.46
+},
+{
+"text": "Tiny.",
+"start": 32.693,
+"end": 32.939
+},
+{
+"text": "Until",
+"start": 33.055,
+"end": 33.172
+},
+{
+"text": "you",
+"start": 33.25,
+"end": 33.327
+},
+{
+"text": "pay",
+"start": 33.405,
+"end": 33.483
+},
+{
+"text": "it",
+"start": 33.56,
+"end": 33.638
+},
+{
+"text": "over",
+"start": 33.716,
+"end": 33.949
+},
+{
+"text": "four",
+"start": 34.026,
+"end": 34.182
+},
+{
+"text": "thousand",
+"start": 34.337,
+"end": 34.725
+},
+{
+"text": "times.",
+"start": 34.803,
+"end": 35.657
+},
+{
+"text": "Without",
+"start": 35.735,
+"end": 36.046
+},
+{
+"text": "the",
+"start": 36.084,
+"end": 36.123
+},
+{
+"text": "nickel,",
+"start": 36.201,
+"end": 36.667
+},
+{
+"text": "twenty",
+"start": 36.745,
+"end": 36.978
+},
+{
+"text": "years",
+"start": 37.133,
+"end": 37.366
+},
+{
+"text": "end",
+"start": 37.444,
+"end": 37.599
+},
+{
+"text": "at",
+"start": 37.677,
+"end": 37.832
+},
+{
+"text": "ten",
+"start": 37.91,
+"end": 37.987
+},
+{
+"text": "thousand",
+"start": 38.143,
+"end": 38.531
+},
+{
+"text": "one",
+"start": 38.609,
+"end": 38.686
+},
+{
+"text": "hundred.",
+"start": 38.764,
+"end": 39.353
+},
+{
+"text": "Zero",
+"start": 39.43,
+"end": 39.741
+},
+{
+"text": "edge.",
+"start": 39.896,
+"end": 40.65
+},
+{
+"text": "With",
+"start": 40.779,
+"end": 40.806
+},
+{
+"text": "it:",
+"start": 40.922,
+"end": 41.195
+},
+{
+"text": "one",
+"start": 41.273,
+"end": 41.35
+},
+{
+"text": "thousand",
+"start": 41.506,
+"end": 41.894
+},
+{
+"text": "one",
+"start": 42.049,
+"end": 42.127
+},
+{
+"text": "hundred",
+"start": 42.205,
+"end": 42.438
+},
+{
+"text": "dollars.",
+"start": 42.515,
+"end": 43.292
+},
+{
+"text": "Just",
+"start": 43.409,
+"end": 43.525
+},
+{
+"text": "holding",
+"start": 43.603,
+"end": 43.991
+},
+{
+"text": "SPY:",
+"start": 44.069,
+"end": 44.989
+},
+{
+"text": "seventy",
+"start": 45.027,
+"end": 45.377
+},
+{
+"text": "thousand",
+"start": 45.455,
+"end": 45.843
+},
+{
+"text": "nine",
+"start": 45.959,
+"end": 46.076
+},
+{
+"text": "hundred.",
+"start": 46.154,
+"end": 46.592
+},
+{
+"text": "The",
+"start": 46.631,
+"end": 46.67
+},
+{
+"text": "line",
+"start": 46.748,
+"end": 47.136
+},
+{
+"text": "is",
+"start": 47.214,
+"end": 47.369
+},
+{
+"text": "real.",
+"start": 47.447,
+"end": 47.789
+},
+{
+"text": "The",
+"start": 47.828,
+"end": 47.983
+},
+{
+"text": "edge",
+"start": 48.061,
+"end": 48.604
+},
+{
+"text": "isn't.",
+"start": 48.682,
+"end": 49.148
+}
+]
+}

@@ -1,0 +1,6 @@
+e=open("../_engine.py").read().replace("words_r2.json","words_74.json").replace("TOTAL = END + 1.4","TOTAL = END + 0.8")
+e=e.replace("#@@DATA@@",open("s74_data.py").read())
+e=e.replace("#@@MOTION@@",open("s74_timing.py").read())
+e=e.replace("#@@SCENES@@",open("../_dip_helpers.py").read()+"\n"+open("s74_helpers.py").read()+"\n"+open("s74_scenes.py").read())
+e=e.replace("#@@EVENTS@@",open("s74_events.py").read())
+open("render_74.py","w").write(e)

@@ -1,0 +1,26 @@
+EVENTS = [
+    (0.02, 540, 380, [GOLD, C["white"]], 1.6),
+    (T["six"], 540, 380, [GOLD, NFCOL, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [LCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["nickel13"], 540, 560, [NICK, C["white"]], 1.0),
+    (T["pivot"], 540, 450, [GOLD, C["white"]], 1.0),
+    (T["close29"], 700, 870, [GRNC, C["white"]], 1.0),
+    (T["buy40"], 450, 820, [GRNC, C["white"]], 1.1),
+    (T["sell45"], 950, 735, [REDC, C["white"]], 1.1),
+    (T["four56"], 540, 760, [GOLD, C["white"]], 1.2),
+    (T["half"], 540, 515, [LCOL, C["white"]], 1.0),
+    (T["Eighteen"], 540, 900, [REDC, C["white"]], 1.3),
+    (T["Now"], 540, 600, [GOLD, C["white"]], 1.2),
+    (T["five"], 540, 720, [NICK, GOLD, C["white"]], 1.3),
+    (T["four93"], 540, 800, [GOLD, REDC, C["white"]], 1.5),
+    (T["ten103"], 540, 1105, [NFCOL, C["white"]], 1.2),
+    (T["Zero"], 540, 1000, [C["red"], C["white"]], 1.3),
+    (T["rev1"], 540, 515, [LCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 730, [HCOL, GOLD, C["white"]], 1.6),
+    (T["line124"], 540, 470, [GRNC, C["white"]], 1.3),
+    (T["bigv"], 550, 700, [C["red"], C["white"], GOLD], 1.6),
+]
+PUNCH = [0.02, T["six"], T["A"], T["B"], T["nickel13"], T["pivot"], T["buy40"], T["sell45"], T["four56"], T["Eighteen"], T["Now"],
+         T["five"], T["four93"], T["ten103"], T["Zero"], T["rev1"], T["rev2"], T["line124"], T["bigv"]]
+FLASH = [0.02, T["Now"], T["four93"], T["rev1"], T["bigv"]]

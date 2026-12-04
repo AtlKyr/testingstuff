@@ -1152,3 +1152,34 @@ SYNTHESIS: put the surprising, TRUE tension (a number) at second 0, keep the ver
   −2.1/−1.3/−2.5 dBTP (alimiter 0.70).
 - CHROME: one browser (2e2f69c6, "Browser 1", inUse); select_browser OK; tabs_context_mcp(createIfEmpty) -> "No group with id: N" at the
   start, after A, after B, after C; tabs_create_mcp -> "no tab group of its own". Push sent at the start; files + texts delivered for manual upload.
+
+---------------------------------------------------------------------------------------------------------------------
+## 46. Added after #73 + #74 + #75 (2026-12-04, Friday = jobs report day) — produced, UPLOAD FAILED (Chrome, 9th day)
+- Worked examples: `kit/ep73/` (A 17:30, V0 trend: November jobs report day. FRED SAHMREALTIME (kit/ep73/sahm.csv) Sahm rule:
+  value >= 0.50 (month M usable from the 10th of M+1, act at that open) -> sell, < 0.50 -> buy back. $51,721 vs $70,214; 3 alarms
+  (May 2008 -> 2.0x ahead at the 2009 low; May 2020 seven weeks after the bottom, rebought +48% adj / +46% raw; Aug 2024 false alarm);
+  every threshold 0.3-1.0 loses. sahm_chart() = real-time Sahm line with a dashed red 0.50 alarm line, red where ringing, capped at 2.5
+  with a "(CAPPED AT ...)" note; bell() / prop_bell() reuse; new globals prefixed Z_ to dodge old module-level names), `kit/ep74/`
+  (B 23:30, V1: "stocks double every 7 years" = 10%/yr promise line vs $10K SPY; real $70,214 vs promise $67,222, 13.4 years behind
+  (Nov 2007 -> Apr 15 2021), first double 9.7 years. race74() = dashed gold promise line + orange real line + optional red gap fill + gold
+  ring on the catch-up day; x2_card()/prop_x2; cal_page74()) and `kit/ep75/` (C 04:30, V1: floor-trader pivot S1 day trade; 2,206 trades,
+  fee-free $10,069 (zero edge), 0.05%/side $1,108, hold $70,855; nickel_coin()/prop_nickel(), race75() with a dashed $10K start line,
+  win-rate meter + 20 year tiles, "PAID n TIMES" counter). Scene files: ep73 = s72_scenes + s73_over; ep74 = + s74_over; ep75 = s72_scenes
+  + s73_over + s74_over + s75_over (kit/ep75/s75_scenes.py is the chain head). Data modules: head of the previous sNN_data.py + "#NN-1
+  defaults" + new section + ALL previous `T.setdefault` loops (don't drop the previous episode's own key loop when splitting — #74 first
+  missed #72's loop).
+- TOPIC TIMING: the jobs report itself can't be tested yet — ALFRED `alfredgraph.csv?id=PAYEMS_YYYYMMDD` always returns the latest vintage
+  (no release dates). Use a rule BUILT from the report (Sahm) or find BLS release dates elsewhere.
+- WHEN THE STRATEGY IS BUY & HOLD ITSELF (#74): race the real money against a "promise line"; hud reveals money(CL_V) (the real line),
+  and the cover's mini chart must only TOUCH the promise line — the first cover draft drew the real line far above it (spoiler).
+- FEE-FREE TWIN AS A PRE-REVEAL (#75): revealing the zero-fee result ($10,069) at 76% and the real final at 83% keeps the 75% rule and
+  makes the fee the payoff. Check fee-free vs with-fee before deciding whether the story is "no edge" or "fees ate the edge".
+- After editing sNN_over.py, ALWAYS rebuild sNN_scenes.py (cat ... > sNN_scenes.py) before build/snap/render — the first #73 render
+  used the stale scenes file (a cut-off tag survived).
+- Music switches closer than ~8 s (the audio script prints them) -> drop the middle switch (#73: 22.7/30.2 -> kept 22.7/40.8).
+- Subscribr Intel works (2 searches on 12-04); Supermetrics YT2 still TRIAL_EXPIRED.
+- Timing: clone 14:41 -> A delivered ~14:56, B ~15:13, C ~15:45 (container clock). TTS credits 801/787/759. 135/125/130 words ->
+  57.4/55.0/56.6 s raw -> tight + TEMPO 1.03 -> 50.0/47.0/49.1 s voice. Loudness −14.4/−14.3/−14.3 LUFS, −2.3/−2.2/−2.4 dBTP (alimiter 0.70).
+- CHROME: one browser (2e2f69c6, "Browser 1", inUse); tabs_context_mcp(createIfEmpty) -> "No group with id: N" at the start, after A,
+  after B and before C; tabs_create_mcp -> "no tab group of its own"; navigate -> "tabs_context_mcp returned an error". Push sent at
+  the start; files + texts delivered for manual upload.
