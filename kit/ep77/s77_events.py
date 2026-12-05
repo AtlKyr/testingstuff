@@ -1,0 +1,26 @@
+EVENTS = [
+    (0.02, 540, 370, [GOLD, C["white"]], 1.6),
+    (T["Follow4"], 540, 740, [C["red"], C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [FCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["One14"], 540, 520, [GRNC, C["white"]], 1.0),
+    (T["Fed27"], 540, 670, [GOLD, C["white"]], 1.1),
+    (T["cuts29"], 210, 900, [GRNC, C["white"]], 1.0),
+    (T["Hikes36"], 210, 1080, [C["red"], C["white"]], 1.0),
+    (T["quarter"], 540, 1080, [HCOL, C["white"]], 1.1),
+    (T["buys60"], 400, 700, [GRNC, C["white"]], 1.0),
+    (T["half66"], 540, 1080, [C["red"], C["white"]], 1.3),
+    (T["forty78"], 540, 1080, [HCOL, C["white"]], 1.2),
+    (T["About80"], 540, 600, [GOLD, C["white"]], 1.2),
+    (T["bought85"], 540, 720, [GRNC, GOLD, C["white"]], 1.4),
+    (T["peaked"], 700, 620, [GOLD, C["white"]], 1.3),
+    (T["falling"], 540, 1090, [C["red"], C["white"]], 1.2),
+    (T["rev1"], 540, 515, [FCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 700, [HCOL, GOLD, C["white"]], 1.5),
+    (T["rev3"], 540, 885, [OPC, GOLD, C["white"]], 1.4),
+    (T["Fed131"], 540, 470, [GRNC, C["white"]], 1.3),
+    (T["bigv"], 550, 690, [C["red"], C["white"], GOLD], 1.6),
+]
+PUNCH = [0.02, T["Follow4"], T["A"], T["B"], T["One14"], T["Fed27"], T["cuts29"], T["Hikes36"], T["quarter"], T["half66"], T["forty78"],
+         T["About80"], T["bought85"], T["peaked"], T["rev1"], T["rev2"], T["rev3"], T["Fed131"], T["bigv"]]
+FLASH = [0.02, T["bought85"], T["peaked"], T["rev2"], T["bigv"]]

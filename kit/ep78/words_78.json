@@ -1,0 +1,694 @@
+{
+"words": [
+{
+"text": "Two",
+"start": 0.02,
+"end": 0.206
+},
+{
+"text": "buy",
+"start": 0.282,
+"end": 0.434
+},
+{
+"text": "signals",
+"start": 0.51,
+"end": 0.891
+},
+{
+"text": "in",
+"start": 1.006,
+"end": 1.12
+},
+{
+"text": "eighteen",
+"start": 1.196,
+"end": 1.653
+},
+{
+"text": "years.",
+"start": 1.729,
+"end": 2.265
+},
+{
+"text": "Trust",
+"start": 2.329,
+"end": 2.482
+},
+{
+"text": "them?",
+"start": 2.558,
+"end": 2.804
+},
+{
+"text": "Trust",
+"start": 2.913,
+"end": 3.027
+},
+{
+"text": "the",
+"start": 3.103,
+"end": 3.18
+},
+{
+"text": "curve,",
+"start": 3.256,
+"end": 3.637
+},
+{
+"text": "A?",
+"start": 3.713,
+"end": 3.994
+},
+{
+"text": "Or",
+"start": 4.108,
+"end": 4.222
+},
+{
+"text": "just",
+"start": 4.374,
+"end": 4.527
+},
+{
+"text": "hold,",
+"start": 4.603,
+"end": 5.06
+},
+{
+"text": "B?",
+"start": 5.136,
+"end": 5.446
+},
+{
+"text": "One",
+"start": 5.522,
+"end": 5.674
+},
+{
+"text": "sell",
+"start": 5.827,
+"end": 5.979
+},
+{
+"text": "signal",
+"start": 6.055,
+"end": 6.436
+},
+{
+"text": "is",
+"start": 6.512,
+"end": 6.665
+},
+{
+"text": "the",
+"start": 6.741,
+"end": 6.817
+},
+{
+"text": "twist.",
+"start": 6.893,
+"end": 7.426
+},
+{
+"text": "The",
+"start": 7.502,
+"end": 7.578
+},
+{
+"text": "Coppock",
+"start": 7.616,
+"end": 7.959
+},
+{
+"text": "Curve.",
+"start": 8.035,
+"end": 8.573
+},
+{
+"text": "Its",
+"start": 8.649,
+"end": 8.725
+},
+{
+"text": "inventor",
+"start": 8.801,
+"end": 9.182
+},
+{
+"text": "reportedly",
+"start": 9.258,
+"end": 9.868
+},
+{
+"text": "built",
+"start": 9.944,
+"end": 10.02
+},
+{
+"text": "it",
+"start": 10.096,
+"end": 10.173
+},
+{
+"text": "on",
+"start": 10.249,
+"end": 10.401
+},
+{
+"text": "how",
+"start": 10.477,
+"end": 10.63
+},
+{
+"text": "long",
+"start": 10.706,
+"end": 10.935
+},
+{
+"text": "grief",
+"start": 11.011,
+"end": 11.315
+},
+{
+"text": "lasts.",
+"start": 11.392,
+"end": 12.022
+},
+{
+"text": "The",
+"start": 12.06,
+"end": 12.098
+},
+{
+"text": "rule:",
+"start": 12.174,
+"end": 12.936
+},
+{
+"text": "when",
+"start": 12.974,
+"end": 13.013
+},
+{
+"text": "it's",
+"start": 13.051,
+"end": 13.165
+},
+{
+"text": "below",
+"start": 13.241,
+"end": 13.546
+},
+{
+"text": "zero",
+"start": 13.622,
+"end": 14.003
+},
+{
+"text": "and",
+"start": 14.117,
+"end": 14.232
+},
+{
+"text": "turns",
+"start": 14.308,
+"end": 14.536
+},
+{
+"text": "up,",
+"start": 14.613,
+"end": 14.928
+},
+{
+"text": "buy.",
+"start": 15.119,
+"end": 15.361
+},
+{
+"text": "When",
+"start": 15.399,
+"end": 15.437
+},
+{
+"text": "it",
+"start": 15.513,
+"end": 15.589
+},
+{
+"text": "turns",
+"start": 15.703,
+"end": 15.97
+},
+{
+"text": "down",
+"start": 16.123,
+"end": 16.275
+},
+{
+"text": "above",
+"start": 16.465,
+"end": 16.656
+},
+{
+"text": "zero,",
+"start": 16.732,
+"end": 17.342
+},
+{
+"text": "sell.",
+"start": 17.494,
+"end": 17.911
+},
+{
+"text": "Ten",
+"start": 17.987,
+"end": 18.064
+},
+{
+"text": "thousand",
+"start": 18.292,
+"end": 18.673
+},
+{
+"text": "dollars,",
+"start": 18.749,
+"end": 19.359
+},
+{
+"text": "from",
+"start": 19.473,
+"end": 19.587
+},
+{
+"text": "two",
+"start": 19.625,
+"end": 19.664
+},
+{
+"text": "thousand",
+"start": 19.74,
+"end": 19.968
+},
+{
+"text": "seven.",
+"start": 20.121,
+"end": 20.496
+},
+{
+"text": "Then",
+"start": 20.648,
+"end": 20.801
+},
+{
+"text": "the",
+"start": 21.029,
+"end": 21.105
+},
+{
+"text": "crash.",
+"start": 21.182,
+"end": 21.812
+},
+{
+"text": "The",
+"start": 21.85,
+"end": 21.888
+},
+{
+"text": "curve",
+"start": 21.964,
+"end": 22.269
+},
+{
+"text": "keeps",
+"start": 22.345,
+"end": 22.498
+},
+{
+"text": "him",
+"start": 22.574,
+"end": 22.65
+},
+{
+"text": "out.",
+"start": 22.726,
+"end": 23.191
+},
+{
+"text": "At",
+"start": 23.23,
+"end": 23.268
+},
+{
+"text": "the",
+"start": 23.344,
+"end": 23.42
+},
+{
+"text": "bottom,",
+"start": 23.496,
+"end": 23.877
+},
+{
+"text": "he",
+"start": 23.953,
+"end": 24.03
+},
+{
+"text": "has",
+"start": 24.106,
+"end": 24.334
+},
+{
+"text": "twice",
+"start": 24.411,
+"end": 24.715
+},
+{
+"text": "the",
+"start": 24.791,
+"end": 24.83
+},
+{
+"text": "holder's",
+"start": 24.868,
+"end": 25.172
+},
+{
+"text": "money.",
+"start": 25.249,
+"end": 25.605
+},
+{
+"text": "Spring",
+"start": 25.681,
+"end": 25.986
+},
+{
+"text": "two",
+"start": 26.062,
+"end": 26.139
+},
+{
+"text": "thousand",
+"start": 26.215,
+"end": 26.52
+},
+{
+"text": "nine:",
+"start": 26.596,
+"end": 27.103
+},
+{
+"text": "first",
+"start": 27.217,
+"end": 27.331
+},
+{
+"text": "buy,",
+"start": 27.408,
+"end": 27.941
+},
+{
+"text": "just",
+"start": 28.055,
+"end": 28.169
+},
+{
+"text": "after",
+"start": 28.246,
+"end": 28.474
+},
+{
+"text": "the",
+"start": 28.512,
+"end": 28.55
+},
+{
+"text": "bottom.",
+"start": 28.627,
+"end": 29.05
+},
+{
+"text": "And",
+"start": 29.305,
+"end": 29.355
+},
+{
+"text": "that",
+"start": 29.431,
+"end": 29.584
+},
+{
+"text": "sell",
+"start": 29.66,
+"end": 29.888
+},
+{
+"text": "signal?",
+"start": 29.965,
+"end": 30.339
+},
+{
+"text": "July",
+"start": 30.529,
+"end": 30.72
+},
+{
+"text": "twenty",
+"start": 30.872,
+"end": 31.025
+},
+{
+"text": "ten.",
+"start": 31.177,
+"end": 31.522
+},
+{
+"text": "He",
+"start": 31.598,
+"end": 31.675
+},
+{
+"text": "sells.",
+"start": 31.751,
+"end": 32.282
+},
+{
+"text": "The",
+"start": 32.319,
+"end": 32.357
+},
+{
+"text": "next",
+"start": 32.396,
+"end": 32.624
+},
+{
+"text": "buy",
+"start": 32.7,
+"end": 32.853
+},
+{
+"text": "signal?",
+"start": 33.005,
+"end": 33.289
+},
+{
+"text": "Almost",
+"start": 33.48,
+"end": 33.67
+},
+{
+"text": "thirteen",
+"start": 33.823,
+"end": 34.356
+},
+{
+"text": "years",
+"start": 34.509,
+"end": 34.737
+},
+{
+"text": "later.",
+"start": 34.889,
+"end": 35.379
+},
+{
+"text": "Meanwhile,",
+"start": 35.607,
+"end": 35.988
+},
+{
+"text": "SPY's",
+"start": 36.065,
+"end": 36.75
+},
+{
+"text": "price",
+"start": 36.826,
+"end": 37.131
+},
+{
+"text": "nearly",
+"start": 37.284,
+"end": 37.512
+},
+{
+"text": "quadruples.",
+"start": 37.588,
+"end": 38.503
+},
+{
+"text": "Final",
+"start": 39.06,
+"end": 39.105
+},
+{
+"text": "numbers.",
+"start": 39.181,
+"end": 39.713
+},
+{
+"text": "Coppock:",
+"start": 39.767,
+"end": 40.453
+},
+{
+"text": "sixteen",
+"start": 40.529,
+"end": 40.834
+},
+{
+"text": "thousand",
+"start": 40.986,
+"end": 41.291
+},
+{
+"text": "one",
+"start": 41.443,
+"end": 41.596
+},
+{
+"text": "hundred.",
+"start": 41.672,
+"end": 42.101
+},
+{
+"text": "Just",
+"start": 42.177,
+"end": 42.253
+},
+{
+"text": "holding:",
+"start": 42.329,
+"end": 43.015
+},
+{
+"text": "fifty-seven",
+"start": 43.091,
+"end": 43.549
+},
+{
+"text": "thousand",
+"start": 43.701,
+"end": 44.006
+},
+{
+"text": "nine",
+"start": 44.158,
+"end": 44.31
+},
+{
+"text": "hundred.",
+"start": 44.387,
+"end": 44.867
+},
+{
+"text": "Buy",
+"start": 44.943,
+"end": 45.096
+},
+{
+"text": "that",
+"start": 45.172,
+"end": 45.248
+},
+{
+"text": "first",
+"start": 45.324,
+"end": 45.553
+},
+{
+"text": "signal",
+"start": 45.629,
+"end": 45.858
+},
+{
+"text": "and",
+"start": 45.934,
+"end": 46.01
+},
+{
+"text": "never",
+"start": 46.162,
+"end": 46.315
+},
+{
+"text": "sell?",
+"start": 46.467,
+"end": 46.854
+},
+{
+"text": "Eighty-three",
+"start": 46.93,
+"end": 47.311
+},
+{
+"text": "thousand",
+"start": 47.464,
+"end": 47.845
+},
+{
+"text": "seven",
+"start": 47.997,
+"end": 48.149
+},
+{
+"text": "hundred.",
+"start": 48.226,
+"end": 48.78
+},
+{
+"text": "Great",
+"start": 48.933,
+"end": 49.085
+},
+{
+"text": "buy",
+"start": 49.161,
+"end": 49.314
+},
+{
+"text": "signal.",
+"start": 49.39,
+"end": 49.821
+},
+{
+"text": "Terrible",
+"start": 49.897,
+"end": 50.354
+},
+{
+"text": "sell",
+"start": 50.506,
+"end": 50.659
+},
+{
+"text": "signal.",
+"start": 50.735,
+"end": 51.2
+}
+]
+}

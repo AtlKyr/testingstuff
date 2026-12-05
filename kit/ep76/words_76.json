@@ -1,0 +1,684 @@
+{
+"words": [
+{
+"text": "Payrolls",
+"start": 0.02,
+"end": 0.44
+},
+{
+"text": "fell",
+"start": 0.517,
+"end": 0.75
+},
+{
+"text": "six",
+"start": 0.906,
+"end": 1.061
+},
+{
+"text": "thousand",
+"start": 1.294,
+"end": 1.682
+},
+{
+"text": "on",
+"start": 1.76,
+"end": 1.838
+},
+{
+"text": "Friday.",
+"start": 1.993,
+"end": 2.497
+},
+{
+"text": "Bad-news",
+"start": 2.59,
+"end": 2.979
+},
+{
+"text": "months,",
+"start": 3.056,
+"end": 3.367
+},
+{
+"text": "A?",
+"start": 3.445,
+"end": 3.753
+},
+{
+"text": "Or",
+"start": 3.801,
+"end": 3.956
+},
+{
+"text": "boom",
+"start": 4.189,
+"end": 4.422
+},
+{
+"text": "months,",
+"start": 4.5,
+"end": 5.043
+},
+{
+"text": "B?",
+"start": 5.199,
+"end": 5.404
+},
+{
+"text": "The",
+"start": 5.436,
+"end": 5.513
+},
+{
+"text": "worst",
+"start": 5.669,
+"end": 5.979
+},
+{
+"text": "jobs",
+"start": 6.057,
+"end": 6.29
+},
+{
+"text": "report",
+"start": 6.484,
+"end": 6.679
+},
+{
+"text": "ever",
+"start": 6.834,
+"end": 7.145
+},
+{
+"text": "is",
+"start": 7.222,
+"end": 7.3
+},
+{
+"text": "in",
+"start": 7.378,
+"end": 7.455
+},
+{
+"text": "here.",
+"start": 7.533,
+"end": 7.882
+},
+{
+"text": "Twin",
+"start": 7.948,
+"end": 8.181
+},
+{
+"text": "A",
+"start": 8.337,
+"end": 8.57
+},
+{
+"text": "holds",
+"start": 8.647,
+"end": 8.88
+},
+{
+"text": "the",
+"start": 8.958,
+"end": 9.036
+},
+{
+"text": "S",
+"start": 9.113,
+"end": 9.191
+},
+{
+"text": "and",
+"start": 9.269,
+"end": 9.346
+},
+{
+"text": "P",
+"start": 9.424,
+"end": 9.657
+},
+{
+"text": "only",
+"start": 9.735,
+"end": 10.045
+},
+{
+"text": "in",
+"start": 10.084,
+"end": 10.123
+},
+{
+"text": "the",
+"start": 10.201,
+"end": 10.279
+},
+{
+"text": "months",
+"start": 10.473,
+"end": 10.667
+},
+{
+"text": "after",
+"start": 10.745,
+"end": 11.133
+},
+{
+"text": "a",
+"start": 11.172,
+"end": 11.211
+},
+{
+"text": "job-loss",
+"start": 11.288,
+"end": 11.754
+},
+{
+"text": "report.",
+"start": 11.987,
+"end": 12.268
+},
+{
+"text": "Twin",
+"start": 12.301,
+"end": 12.495
+},
+{
+"text": "B,",
+"start": 12.651,
+"end": 13.194
+},
+{
+"text": "only",
+"start": 13.35,
+"end": 13.505
+},
+{
+"text": "after",
+"start": 13.583,
+"end": 13.816
+},
+{
+"text": "blowout",
+"start": 13.971,
+"end": 14.437
+},
+{
+"text": "reports:",
+"start": 14.709,
+"end": 15.214
+},
+{
+"text": "three",
+"start": 15.33,
+"end": 15.447
+},
+{
+"text": "hundred",
+"start": 15.602,
+"end": 15.835
+},
+{
+"text": "thousand",
+"start": 16.068,
+"end": 16.379
+},
+{
+"text": "jobs",
+"start": 16.534,
+"end": 16.845
+},
+{
+"text": "or",
+"start": 16.923,
+"end": 17.0
+},
+{
+"text": "more.",
+"start": 17.078,
+"end": 17.495
+},
+{
+"text": "Two",
+"start": 17.534,
+"end": 17.573
+},
+{
+"text": "thousand",
+"start": 17.651,
+"end": 17.884
+},
+{
+"text": "eight:",
+"start": 18.039,
+"end": 18.424
+},
+{
+"text": "losses,",
+"start": 18.502,
+"end": 19.123
+},
+{
+"text": "report",
+"start": 19.201,
+"end": 19.667
+},
+{
+"text": "after",
+"start": 19.822,
+"end": 19.978
+},
+{
+"text": "report.",
+"start": 20.055,
+"end": 20.692
+},
+{
+"text": "Twin",
+"start": 20.769,
+"end": 20.925
+},
+{
+"text": "A",
+"start": 21.08,
+"end": 21.313
+},
+{
+"text": "rides",
+"start": 21.391,
+"end": 21.701
+},
+{
+"text": "the",
+"start": 21.779,
+"end": 21.857
+},
+{
+"text": "crash",
+"start": 21.895,
+"end": 22.167
+},
+{
+"text": "and",
+"start": 22.245,
+"end": 22.323
+},
+{
+"text": "gets",
+"start": 22.4,
+"end": 22.633
+},
+{
+"text": "cut",
+"start": 22.711,
+"end": 22.789
+},
+{
+"text": "in",
+"start": 22.905,
+"end": 23.022
+},
+{
+"text": "half.",
+"start": 23.255,
+"end": 23.578
+},
+{
+"text": "Twin",
+"start": 23.617,
+"end": 23.811
+},
+{
+"text": "B",
+"start": 23.889,
+"end": 24.199
+},
+{
+"text": "hasn't",
+"start": 24.277,
+"end": 24.588
+},
+{
+"text": "started.",
+"start": 24.821,
+"end": 25.104
+},
+{
+"text": "Eight",
+"start": 25.221,
+"end": 25.337
+},
+{
+"text": "years",
+"start": 25.454,
+"end": 25.57
+},
+{
+"text": "in,",
+"start": 25.648,
+"end": 26.036
+},
+{
+"text": "Twin",
+"start": 26.075,
+"end": 26.269
+},
+{
+"text": "B",
+"start": 26.347,
+"end": 26.58
+},
+{
+"text": "is",
+"start": 26.697,
+"end": 26.813
+},
+{
+"text": "still",
+"start": 27.007,
+"end": 27.201
+},
+{
+"text": "under",
+"start": 27.279,
+"end": 27.512
+},
+{
+"text": "ten",
+"start": 27.59,
+"end": 27.667
+},
+{
+"text": "thousand",
+"start": 27.823,
+"end": 28.133
+},
+{
+"text": "dollars.",
+"start": 28.25,
+"end": 28.765
+},
+{
+"text": "Back",
+"start": 28.894,
+"end": 28.92
+},
+{
+"text": "to",
+"start": 28.998,
+"end": 29.075
+},
+{
+"text": "that",
+"start": 29.153,
+"end": 29.386
+},
+{
+"text": "worst",
+"start": 29.464,
+"end": 29.697
+},
+{
+"text": "report",
+"start": 29.774,
+"end": 30.163
+},
+{
+"text": "ever.",
+"start": 30.24,
+"end": 30.766
+},
+{
+"text": "May,",
+"start": 30.921,
+"end": 31.154
+},
+{
+"text": "twenty",
+"start": 31.232,
+"end": 31.387
+},
+{
+"text": "twenty:",
+"start": 31.465,
+"end": 31.974
+},
+{
+"text": "minus",
+"start": 32.052,
+"end": 32.362
+},
+{
+"text": "twenty",
+"start": 32.44,
+"end": 32.751
+},
+{
+"text": "and",
+"start": 32.828,
+"end": 32.906
+},
+{
+"text": "a",
+"start": 32.984,
+"end": 33.061
+},
+{
+"text": "half",
+"start": 33.139,
+"end": 33.372
+},
+{
+"text": "million",
+"start": 33.605,
+"end": 33.993
+},
+{
+"text": "jobs.",
+"start": 34.071,
+"end": 34.671
+},
+{
+"text": "Twin",
+"start": 34.709,
+"end": 34.904
+},
+{
+"text": "A",
+"start": 35.059,
+"end": 35.292
+},
+{
+"text": "owns",
+"start": 35.447,
+"end": 35.603
+},
+{
+"text": "stocks",
+"start": 35.797,
+"end": 35.991
+},
+{
+"text": "that",
+"start": 36.069,
+"end": 36.146
+},
+{
+"text": "morning.",
+"start": 36.224,
+"end": 36.632
+},
+{
+"text": "Four",
+"start": 36.71,
+"end": 36.788
+},
+{
+"text": "weeks",
+"start": 36.904,
+"end": 37.021
+},
+{
+"text": "later?",
+"start": 37.176,
+"end": 37.39
+},
+{
+"text": "Up",
+"start": 37.468,
+"end": 37.623
+},
+{
+"text": "nine",
+"start": 37.779,
+"end": 37.934
+},
+{
+"text": "percent.",
+"start": 38.012,
+"end": 38.762
+},
+{
+"text": "Final",
+"start": 38.839,
+"end": 39.072
+},
+{
+"text": "tally.",
+"start": 39.15,
+"end": 39.58
+},
+{
+"text": "Twin",
+"start": 39.655,
+"end": 39.81
+},
+{
+"text": "B:",
+"start": 39.888,
+"end": 40.431
+},
+{
+"text": "twelve",
+"start": 40.509,
+"end": 40.664
+},
+{
+"text": "thousand",
+"start": 40.82,
+"end": 41.053
+},
+{
+"text": "five",
+"start": 41.208,
+"end": 41.363
+},
+{
+"text": "hundred.",
+"start": 41.441,
+"end": 41.904
+},
+{
+"text": "Twin",
+"start": 41.943,
+"end": 42.137
+},
+{
+"text": "A:",
+"start": 42.292,
+"end": 42.836
+},
+{
+"text": "fifteen",
+"start": 42.875,
+"end": 43.224
+},
+{
+"text": "thousand",
+"start": 43.38,
+"end": 43.768
+},
+{
+"text": "two",
+"start": 43.846,
+"end": 43.923
+},
+{
+"text": "hundred.",
+"start": 44.001,
+"end": 44.465
+},
+{
+"text": "Just",
+"start": 44.543,
+"end": 44.62
+},
+{
+"text": "holding?",
+"start": 44.698,
+"end": 45.193
+},
+{
+"text": "Seventy",
+"start": 45.271,
+"end": 45.62
+},
+{
+"text": "thousand.",
+"start": 45.659,
+"end": 46.217
+},
+{
+"text": "Month",
+"start": 46.334,
+"end": 46.45
+},
+{
+"text": "for",
+"start": 46.528,
+"end": 46.605
+},
+{
+"text": "month,",
+"start": 46.683,
+"end": 47.227
+},
+{
+"text": "bad",
+"start": 47.343,
+"end": 47.46
+},
+{
+"text": "news",
+"start": 47.537,
+"end": 47.77
+},
+{
+"text": "paid",
+"start": 47.926,
+"end": 48.159
+},
+{
+"text": "better.",
+"start": 48.314,
+"end": 48.674
+},
+{
+"text": "Holding",
+"start": 48.752,
+"end": 49.14
+},
+{
+"text": "paid",
+"start": 49.296,
+"end": 49.529
+},
+{
+"text": "best.",
+"start": 49.606,
+"end": 50.15
+}
+]
+}

@@ -1,0 +1,26 @@
+EVENTS = [
+    (0.02, 540, 390, [C["red"], C["white"]], 1.6),
+    (T["six2"], 540, 390, [C["red"], GOLD, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [ACOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [BCOL, C["white"]], 1.0),
+    (T["worst14"], 540, 520, [GOLD, C["white"]], 1.0),
+    (T["A22"], 540, 620, [ACOL, C["white"]], 1.0),
+    (T["jobloss"], 820, 930, [C["red"], C["white"]], 1.0),
+    (T["B37"], 540, 790, [BCOL, C["white"]], 1.0),
+    (T["three42"], 250, 1040, [GRNC, C["white"]], 1.1),
+    (T["eight50"], 540, 470, [C["red"], C["white"]], 1.0),
+    (T["half64"], 400, 800, [C["red"], C["white"]], 1.3),
+    (T["ten77"], 540, 1080, [BCOL, C["white"]], 1.2),
+    (T["Back80"], 540, 600, [GOLD, C["white"]], 1.2),
+    (T["minus89"], 540, 680, [C["red"], GOLD, C["white"]], 1.5),
+    (T["owns"], 540, 700, [ACOL, C["white"]], 1.0),
+    (T["nine106"], 540, 1095, [GRNC, GOLD, C["white"]], 1.4),
+    (T["rev1"], 540, 500, [BCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 665, [ACOL, GOLD, C["white"]], 1.4),
+    (T["rev3"], 540, 830, [HCOL, GOLD, C["white"]], 1.6),
+    (T["better132"], 540, 470, [GRNC, C["white"]], 1.3),
+    (T["bigv"], 550, 690, [C["red"], C["white"], GOLD], 1.6),
+]
+PUNCH = [0.02, T["six2"], T["A"], T["B"], T["worst14"], T["A22"], T["B37"], T["three42"], T["half64"], T["ten77"], T["Back80"],
+         T["minus89"], T["nine106"], T["rev1"], T["rev2"], T["rev3"], T["better132"], T["bigv"]]
+FLASH = [0.02, T["minus89"], T["rev2"], T["rev3"], T["bigv"]]

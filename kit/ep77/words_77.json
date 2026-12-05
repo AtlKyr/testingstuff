@@ -1,0 +1,684 @@
+{
+"words": [
+{
+"text": "Fifty",
+"start": 0.02,
+"end": 0.491
+},
+{
+"text": "Fed",
+"start": 0.646,
+"end": 0.802
+},
+{
+"text": "rate",
+"start": 0.879,
+"end": 1.112
+},
+{
+"text": "moves.",
+"start": 1.19,
+"end": 1.668
+},
+{
+"text": "Follow",
+"start": 1.738,
+"end": 1.971
+},
+{
+"text": "them?",
+"start": 2.087,
+"end": 2.266
+},
+{
+"text": "Obey",
+"start": 2.343,
+"end": 2.576
+},
+{
+"text": "the",
+"start": 2.654,
+"end": 2.731
+},
+{
+"text": "Fed,",
+"start": 2.809,
+"end": 3.159
+},
+{
+"text": "A?",
+"start": 3.275,
+"end": 3.556
+},
+{
+"text": "Or",
+"start": 3.606,
+"end": 3.839
+},
+{
+"text": "ignore",
+"start": 3.994,
+"end": 4.305
+},
+{
+"text": "it,",
+"start": 4.382,
+"end": 4.654
+},
+{
+"text": "B?",
+"start": 4.771,
+"end": 5.081
+},
+{
+"text": "One",
+"start": 5.411,
+"end": 5.566
+},
+{
+"text": "September",
+"start": 5.644,
+"end": 6.11
+},
+{
+"text": "rate",
+"start": 6.187,
+"end": 6.343
+},
+{
+"text": "cut",
+"start": 6.42,
+"end": 6.653
+},
+{
+"text": "is",
+"start": 6.731,
+"end": 6.809
+},
+{
+"text": "the",
+"start": 6.886,
+"end": 6.964
+},
+{
+"text": "clue.",
+"start": 7.042,
+"end": 7.399
+},
+{
+"text": "The",
+"start": 7.444,
+"end": 7.522
+},
+{
+"text": "famous",
+"start": 7.599,
+"end": 7.91
+},
+{
+"text": "rule:",
+"start": 7.988,
+"end": 8.376
+},
+{
+"text": "don't",
+"start": 8.687,
+"end": 8.92
+},
+{
+"text": "fight",
+"start": 9.075,
+"end": 9.308
+},
+{
+"text": "the",
+"start": 9.347,
+"end": 9.386
+},
+{
+"text": "Fed.",
+"start": 9.463,
+"end": 9.852
+},
+{
+"text": "Fed",
+"start": 10.169,
+"end": 10.324
+},
+{
+"text": "cuts,",
+"start": 10.402,
+"end": 10.868
+},
+{
+"text": "you",
+"start": 11.023,
+"end": 11.179
+},
+{
+"text": "own",
+"start": 11.256,
+"end": 11.489
+},
+{
+"text": "the",
+"start": 11.567,
+"end": 11.645
+},
+{
+"text": "S",
+"start": 11.722,
+"end": 11.878
+},
+{
+"text": "and",
+"start": 11.917,
+"end": 11.955
+},
+{
+"text": "P.",
+"start": 12.033,
+"end": 12.344
+},
+{
+"text": "Hikes,",
+"start": 12.486,
+"end": 12.991
+},
+{
+"text": "you",
+"start": 13.108,
+"end": 13.185
+},
+{
+"text": "sit",
+"start": 13.341,
+"end": 13.418
+},
+{
+"text": "in",
+"start": 13.496,
+"end": 13.574
+},
+{
+"text": "cash.",
+"start": 13.651,
+"end": 14.117
+},
+{
+"text": "Two",
+"start": 14.203,
+"end": 14.28
+},
+{
+"text": "thousand",
+"start": 14.358,
+"end": 14.669
+},
+{
+"text": "five:",
+"start": 14.824,
+"end": 15.353
+},
+{
+"text": "the",
+"start": 15.392,
+"end": 15.43
+},
+{
+"text": "Fed",
+"start": 15.586,
+"end": 15.819
+},
+{
+"text": "is",
+"start": 15.974,
+"end": 16.052
+},
+{
+"text": "hiking.",
+"start": 16.207,
+"end": 16.673
+},
+{
+"text": "Stocks",
+"start": 16.915,
+"end": 17.264
+},
+{
+"text": "climb",
+"start": 17.303,
+"end": 17.614
+},
+{
+"text": "over",
+"start": 17.73,
+"end": 17.847
+},
+{
+"text": "a",
+"start": 17.924,
+"end": 18.002
+},
+{
+"text": "quarter",
+"start": 18.08,
+"end": 18.39
+},
+{
+"text": "without",
+"start": 18.468,
+"end": 18.779
+},
+{
+"text": "him.",
+"start": 18.895,
+"end": 19.032
+},
+{
+"text": "Then",
+"start": 19.09,
+"end": 19.4
+},
+{
+"text": "the",
+"start": 19.556,
+"end": 19.633
+},
+{
+"text": "cuts",
+"start": 19.711,
+"end": 19.944
+},
+{
+"text": "begin.",
+"start": 20.022,
+"end": 20.45
+},
+{
+"text": "He",
+"start": 20.545,
+"end": 20.701
+},
+{
+"text": "buys.",
+"start": 20.778,
+"end": 21.4
+},
+{
+"text": "And",
+"start": 21.555,
+"end": 21.633
+},
+{
+"text": "the",
+"start": 21.671,
+"end": 21.71
+},
+{
+"text": "crash",
+"start": 21.866,
+"end": 22.176
+},
+{
+"text": "takes",
+"start": 22.254,
+"end": 22.487
+},
+{
+"text": "over",
+"start": 22.603,
+"end": 22.72
+},
+{
+"text": "half",
+"start": 22.875,
+"end": 23.108
+},
+{
+"text": "his",
+"start": 23.186,
+"end": 23.264
+},
+{
+"text": "money.",
+"start": 23.419,
+"end": 23.724
+},
+{
+"text": "From",
+"start": 23.967,
+"end": 24.122
+},
+{
+"text": "late",
+"start": 24.2,
+"end": 24.278
+},
+{
+"text": "twenty",
+"start": 24.355,
+"end": 24.511
+},
+{
+"text": "fifteen,",
+"start": 24.589,
+"end": 25.2
+},
+{
+"text": "cash",
+"start": 25.278,
+"end": 25.511
+},
+{
+"text": "again:",
+"start": 25.588,
+"end": 25.996
+},
+{
+"text": "he",
+"start": 26.074,
+"end": 26.151
+},
+{
+"text": "misses",
+"start": 26.268,
+"end": 26.54
+},
+{
+"text": "over",
+"start": 26.617,
+"end": 26.773
+},
+{
+"text": "forty",
+"start": 27.006,
+"end": 27.239
+},
+{
+"text": "percent.",
+"start": 27.316,
+"end": 27.843
+},
+{
+"text": "About",
+"start": 28.167,
+"end": 28.244
+},
+{
+"text": "that",
+"start": 28.322,
+"end": 28.4
+},
+{
+"text": "September",
+"start": 28.477,
+"end": 29.021
+},
+{
+"text": "cut.",
+"start": 29.176,
+"end": 29.565
+},
+{
+"text": "He",
+"start": 29.675,
+"end": 29.753
+},
+{
+"text": "bought",
+"start": 29.831,
+"end": 29.986
+},
+{
+"text": "the",
+"start": 30.025,
+"end": 30.064
+},
+{
+"text": "morning",
+"start": 30.142,
+"end": 30.452
+},
+{
+"text": "after",
+"start": 30.53,
+"end": 30.763
+},
+{
+"text": "it,",
+"start": 30.841,
+"end": 31.074
+},
+{
+"text": "in",
+"start": 31.151,
+"end": 31.229
+},
+{
+"text": "two",
+"start": 31.268,
+"end": 31.307
+},
+{
+"text": "thousand",
+"start": 31.384,
+"end": 31.617
+},
+{
+"text": "seven.",
+"start": 31.773,
+"end": 32.385
+},
+{
+"text": "Three",
+"start": 32.463,
+"end": 32.541
+},
+{
+"text": "weeks",
+"start": 32.618,
+"end": 32.774
+},
+{
+"text": "later,",
+"start": 32.851,
+"end": 33.317
+},
+{
+"text": "the",
+"start": 33.356,
+"end": 33.395
+},
+{
+"text": "market",
+"start": 33.473,
+"end": 33.783
+},
+{
+"text": "peaked.",
+"start": 33.861,
+"end": 34.3
+},
+{
+"text": "The",
+"start": 34.347,
+"end": 34.425
+},
+{
+"text": "Fed",
+"start": 34.503,
+"end": 34.736
+},
+{
+"text": "kept",
+"start": 34.969,
+"end": 35.202
+},
+{
+"text": "cutting.",
+"start": 35.279,
+"end": 35.676
+},
+{
+"text": "Stocks",
+"start": 35.779,
+"end": 36.322
+},
+{
+"text": "kept",
+"start": 36.4,
+"end": 36.633
+},
+{
+"text": "falling.",
+"start": 36.711,
+"end": 37.273
+},
+{
+"text": "The",
+"start": 37.494,
+"end": 37.509
+},
+{
+"text": "scoreboard.",
+"start": 37.587,
+"end": 38.314
+},
+{
+"text": "Obeying",
+"start": 38.364,
+"end": 38.752
+},
+{
+"text": "the",
+"start": 38.83,
+"end": 38.908
+},
+{
+"text": "Fed:",
+"start": 38.985,
+"end": 39.34
+},
+{
+"text": "twenty-six",
+"start": 39.418,
+"end": 39.961
+},
+{
+"text": "thousand.",
+"start": 40.117,
+"end": 40.673
+},
+{
+"text": "Just",
+"start": 40.751,
+"end": 40.828
+},
+{
+"text": "holding:",
+"start": 40.906,
+"end": 41.5
+},
+{
+"text": "seventy",
+"start": 41.539,
+"end": 41.81
+},
+{
+"text": "thousand",
+"start": 41.888,
+"end": 42.199
+},
+{
+"text": "two",
+"start": 42.354,
+"end": 42.509
+},
+{
+"text": "hundred.",
+"start": 42.587,
+"end": 43.138
+},
+{
+"text": "Doing",
+"start": 43.254,
+"end": 43.371
+},
+{
+"text": "the",
+"start": 43.409,
+"end": 43.448
+},
+{
+"text": "exact",
+"start": 43.526,
+"end": 43.837
+},
+{
+"text": "opposite?",
+"start": 43.914,
+"end": 44.394
+},
+{
+"text": "Twenty-six",
+"start": 44.51,
+"end": 44.937
+},
+{
+"text": "thousand",
+"start": 45.015,
+"end": 45.481
+},
+{
+"text": "nine",
+"start": 45.598,
+"end": 45.714
+},
+{
+"text": "hundred.",
+"start": 45.792,
+"end": 46.317
+},
+{
+"text": "Don't",
+"start": 46.394,
+"end": 46.55
+},
+{
+"text": "fight",
+"start": 46.705,
+"end": 46.86
+},
+{
+"text": "the",
+"start": 46.938,
+"end": 47.016
+},
+{
+"text": "Fed.",
+"start": 47.093,
+"end": 47.492
+},
+{
+"text": "Don't",
+"start": 47.531,
+"end": 47.648
+},
+{
+"text": "follow",
+"start": 47.803,
+"end": 48.036
+},
+{
+"text": "it,",
+"start": 48.114,
+"end": 48.295
+},
+{
+"text": "either.",
+"start": 48.398,
+"end": 48.735
+}
+]
+}

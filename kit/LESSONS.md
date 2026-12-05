@@ -1183,3 +1183,31 @@ SYNTHESIS: put the surprising, TRUE tension (a number) at second 0, keep the ver
 - CHROME: one browser (2e2f69c6, "Browser 1", inUse); tabs_context_mcp(createIfEmpty) -> "No group with id: N" at the start, after A,
   after B and before C; tabs_create_mcp -> "no tab group of its own"; navigate -> "tabs_context_mcp returned an error". Push sent at
   the start; files + texts delivered for manual upload.
+
+---------------------------------------------------------------------------------------------------------------------
+## 47. Added after #76 + #77 + #78 (2026-12-05, Saturday after the jobs report) — produced, UPLOAD FAILED (Chrome, 10th day)
+- Worked examples: `kit/ep76/` (A 17:30, V1 trend: Nov payrolls −6,000 on 12-04 (bytewire/LA Times + eurasiabusinessnews). TWIN RACE on REAL-TIME
+  first prints: twin A owns SPY from the release-day open after every NEGATIVE first print to the next release's open (36), twin B after
+  prints >= +300K (31); $15,204 vs $12,502 (B&H $70,214); hidden thing = May 8 2020 report (−20.5M, +9% in 4 weeks). report_sheet()/prop_report,
+  race76() with red/blue release ticks, month_strip(), twin_card()), `kit/ep77/` (B 23:30, V0: "Don't fight the Fed" = own SPY only while the
+  last Fed move was a cut (FRED DFEDTAR + DFEDTARU, next-day open); $25,987 vs $70,214, the exact opposite $26,884; hidden thing = Sept 18 2007
+  cut → bought 14 trading days before the top. fed_building() generic columned building, rate_sign(), race77() with cash bands + hike/cut
+  ticks) and `kit/ep78/` (C 04:30, V0: Coppock Curve monthly WMA10(ROC14+ROC11); 2 buy signals since 2007; $16,069 vs $57,891, buy-once-never-sell
+  $83,694; hidden thing = July 2010 sell → next buy 12.8 years later. wave_schematic(), mini_curve()/prop_curve, s_gap with a live
+  "NO BUY SIGNAL: x.x YEARS" counter). Scene files: ep76 = s75_scenes + s76_over; ep77 = s76_scenes + s77_over; ep78 = s77_scenes + s78_over
+  (kit/ep78/s78_scenes.py is the chain head). Same run recipe (PYTHONPATH=/home/claude/short, inside epNN/).
+- ALFRED REAL-TIME DATA WORKS (fixes LESSONS 46): `https://alfred.stlouisfed.org/series/downloaddata?seid=PAYEMS` (HTML) lists every vintage
+  date = every release date; `alfredgraph.csv?id=PAYEMS&vintage_date=YYYY-MM-DD` returns that vintage (the `id=PAYEMS_YYYYMMDD` form does not).
+  242 vintages 2005-01..2025-01 downloaded in ~12 s with xargs -P 10. Drop correction vintages (2020-05-11). Six releases fell on Good Friday
+  (market closed) → act at the next trading day. Works for any ALFRED series (CPI, GDP, retail sales…) → release-day studies are now possible.
+- FIRST-PRINT vs REVISED: always use first prints for "the report said X" rules; revised data is look-ahead.
+- SAME-DAY ARC CHECK: three topics today all had "long cash periods"; told them through different hidden objects (a report, a cut, a sell
+  signal) and different verdict shapes (per-month edge / opposite equal / good buy bad sell). A sell-on-negative-jobs rule was rejected because it
+  had the exact #73 Sahm arc ($45,540, 2008 won, 2020 lost).
+- HONEST TWIN THRESHOLD: ranking "the 36 best reports" over 20 years is hindsight → use a fixed threshold (>= 300K) and footnote the threshold
+  that beats the other twin (>= 200K with 100 months) → verdict "month for month".
+- RAW vs ADJUSTED again (#77): "stocks climbed over thirty percent" was true only with dividends (raw +26.7%) → spoken "over a quarter".
+- Container clock: clone 14:41 → A delivered 14:58, B 15:05, C 15:12 (container clock). TTS credits 800/810/861. 136/136/138 words → 57.7/57.6/61.3 s
+  raw → tight + TEMPO 1.03/1.03/1.05 → 50.1/48.7/51.2 s voice. Loudness −14.3/−14.5/−14.3 LUFS (alimiter 0.70).
+- CHROME: one browser (2e2f69c6, "Browser 1", inUse); tabs_context_mcp(createIfEmpty) → "No group with id: N" at the start and before A, B, C;
+  select_browser OK; tabs_create_mcp → "no tab group of its own". Push sent at the start; files + texts delivered for manual upload.

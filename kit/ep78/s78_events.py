@@ -1,0 +1,25 @@
+EVENTS = [
+    (0.02, 540, 390, [GOLD, C["white"]], 1.6),
+    (T["Trust6"], 540, 740, [C["red"], C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [KCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["One11"], 540, 520, [C["red"], C["white"]], 1.0),
+    (T["Coppock"], 540, 450, [GOLD, C["white"]], 1.0),
+    (T["grief"], 540, 1060, [C["cream"], C["white"]], 1.0),
+    (T["buy_r"], 540, 1010, [GRNC, C["white"]], 1.1),
+    (T["sell_r"], 540, 1110, [C["red"], C["white"]], 1.1),
+    (T["twice"], 540, 1080, [KCOL, GOLD, C["white"]], 1.3),
+    (T["first"], 540, 700, [GRNC, C["white"]], 1.2),
+    (T["And86"], 540, 600, [GOLD, C["white"]], 1.2),
+    (T["sells"], 760, 560, [C["red"], GOLD, C["white"]], 1.4),
+    (T["thirteen"], 540, 470, [GOLD, C["white"]], 1.2),
+    (T["quadruples"], 540, 1080, [HCOL, C["white"]], 1.3),
+    (T["rev1"], 540, 515, [KCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 700, [HCOL, GOLD, C["white"]], 1.5),
+    (T["rev3"], 540, 885, [NVC, GOLD, C["white"]], 1.4),
+    (T["Great"], 540, 470, [GRNC, C["white"]], 1.3),
+    (T["bigv"], 550, 690, [C["red"], C["white"], GOLD], 1.6),
+]
+PUNCH = [0.02, T["Trust6"], T["A"], T["B"], T["One11"], T["Coppock"], T["buy_r"], T["sell_r"], T["twice"], T["first"], T["And86"],
+         T["sells"], T["thirteen"], T["quadruples"], T["rev1"], T["rev2"], T["rev3"], T["Great"], T["bigv"]]
+FLASH = [0.02, T["sells"], T["quadruples"], T["rev2"], T["bigv"]]
