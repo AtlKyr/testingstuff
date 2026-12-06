@@ -1,0 +1,26 @@
+EVENTS = [
+    (0.02, 540, 430, [GOLD, C["white"]], 1.6),
+    (T["Fridays4"], 540, 650, [C["red"], C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [WCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["One14"], 540, 520, [GOLD, C["white"]], 1.0),
+    (T["Fri31"], 604, 680, [C["red"], C["white"]], 1.0),
+    (T["sell32"], 540, 900, [C["red"], C["white"]], 1.1),
+    (T["Buy36"], 540, 1000, [GRNC, C["white"]], 1.1),
+    (T["six57"], 540, 1000, [GRNC, GOLD, C["white"]], 1.2),
+    (T["coin67"], 200, 1080, [GOLD, C["white"]], 1.2),
+    (T["down78"], 700, 950, [C["red"], C["white"]], 1.3),
+    (T["jumps"], 540, 1080, [GRNC, GOLD, C["white"]], 1.3),
+    (T["Now89"], 540, 600, [GOLD, C["white"]], 1.2),
+    (T["sells98"], 340, 580, [C["red"], GOLD, C["white"]], 1.3),
+    (T["Tokyo"], 790, 700, [C["red"], C["white"]], 1.3),
+    (T["four106"], 540, 650, [C["red"], C["white"]], 1.2),
+    (T["never109"], 540, 1080, [GRNC, GOLD, C["white"]], 1.4),
+    (T["rev1"], 540, 560, [HCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 790, [WCOL, GOLD, C["white"]], 1.5),
+    (T["Verd"], 540, 470, [STAMP_OR, C["white"]], 1.3),
+    (T["bigv"], 550, 690, [C["red"], C["white"], GOLD], 1.6),
+]
+PUNCH = [0.02, T["Fridays4"], T["A"], T["B"], T["One14"], T["sell32"], T["Buy36"], T["six57"], T["coin67"], T["down78"], T["jumps"],
+         T["Now89"], T["sells98"], T["Tokyo"], T["four106"], T["never109"], T["rev1"], T["rev2"], T["Verd"], T["bigv"]]
+FLASH = [0.02, T["down78"], T["four106"], T["rev2"], T["bigv"]]

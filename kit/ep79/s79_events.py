@@ -1,0 +1,25 @@
+EVENTS = [
+    (0.02, 540, 560, [C["red"], C["white"]], 1.6),
+    (T["bubble7"], 540, 740, [GOLD, C["white"]], 1.0),
+    (T["A"] - 0.3, 310, 420, [BCOL, C["white"]], 1.0),
+    (T["B"], 770, 420, [HCOL, C["white"]], 1.0),
+    (T["Circle"], 540, 520, [GOLD, C["white"]], 1.0),
+    (T["ten28"], 330, 590, [C["red"], C["white"]], 1.0),
+    (T["sell34"], 540, 1020, [C["red"], C["white"]], 1.1),
+    (T["Back35"], 540, 1110, [GRNC, C["white"]], 1.1),
+    (T["No54"], 540, 1080, [BCOL, C["white"]], 1.2),
+    (T["five68"], 540, 760, [GRNC, C["white"]], 1.2),
+    (T["cheaper"], 540, 1110, [GRNC, GOLD, C["white"]], 1.2),
+    (T["Twice"], 540, 760, [C["red"], C["white"]], 1.3),
+    (T["Now86"], 540, 600, [GOLD, C["white"]], 1.2),
+    (T["AI93"], 790, 640, [GRNC, C["white"]], 1.2),
+    (T["sells98"], 380, 560, [C["red"], GOLD, C["white"]], 1.4),
+    (T["Not109"], 540, 1100, [HCOL, C["white"]], 1.3),
+    (T["rev1"], 540, 560, [BCOL, C["white"]], 1.2),
+    (T["rev2"], 540, 790, [HCOL, GOLD, C["white"]], 1.5),
+    (T["Selling"], 540, 470, [STAMP_OR, C["white"]], 1.3),
+    (T["bigv"], 550, 690, [C["red"], C["white"], GOLD], 1.6),
+]
+PUNCH = [0.02, T["bubble7"], T["A"], T["B"], T["Circle"], T["sell34"], T["Back35"], T["No54"], T["five68"], T["Twice"], T["Now86"],
+         T["sells98"], T["Not109"], T["rev1"], T["rev2"], T["Selling"], T["bigv"]]
+FLASH = [0.02, T["sells98"], T["rev2"], T["bigv"]]

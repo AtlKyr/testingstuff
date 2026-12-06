@@ -90,3 +90,5 @@ JavaScript cannot run on claude.ai pages.
 - 2026-12-05: tenth day of the same failure (one browser 2e2f69c6 "Browser 1", inUse; select_browser OK; tabs_context_mcp -> "No group with id:
   1036348046 / 273428897 / 591095228 / 52190903" at the start and before each slot; tabs_create_mcp -> "no tab group of its own"). Fallback = files +
   texts; push at the start.
+- 2026-12-06: eleventh day of the same failure (one browser 2e2f69c6 "Browser 1", inUse; tabs_context_mcp -> "No group with id: 1884292125 /
+  168070857 / 1310076009"; tabs_create_mcp -> "no tab group of its own"). Fallback = files + texts; push at the start.

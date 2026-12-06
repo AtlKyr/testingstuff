@@ -1,0 +1,659 @@
+{
+"words": [
+{
+"text": "Twenty-three",
+"start": 0.02,
+"end": 0.618
+},
+{
+"text": "black",
+"start": 0.77,
+"end": 0.999
+},
+{
+"text": "crows",
+"start": 1.075,
+"end": 1.456
+},
+{
+"text": "in",
+"start": 1.532,
+"end": 1.685
+},
+{
+"text": "twenty",
+"start": 1.761,
+"end": 2.066
+},
+{
+"text": "years.",
+"start": 2.218,
+"end": 2.767
+},
+{
+"text": "Follow",
+"start": 2.767,
+"end": 2.975
+},
+{
+"text": "the",
+"start": 3.052,
+"end": 3.09
+},
+{
+"text": "crows,",
+"start": 3.128,
+"end": 3.585
+},
+{
+"text": "A?",
+"start": 3.661,
+"end": 3.926
+},
+{
+"text": "Or",
+"start": 3.929,
+"end": 4.006
+},
+{
+"text": "just",
+"start": 4.082,
+"end": 4.234
+},
+{
+"text": "hold,",
+"start": 4.31,
+"end": 4.844
+},
+{
+"text": "B?",
+"start": 4.92,
+"end": 5.17
+},
+{
+"text": "Watch",
+"start": 5.407,
+"end": 5.712
+},
+{
+"text": "one",
+"start": 5.865,
+"end": 6.017
+},
+{
+"text": "flock",
+"start": 6.169,
+"end": 6.474
+},
+{
+"text": "in",
+"start": 6.55,
+"end": 6.703
+},
+{
+"text": "June.",
+"start": 6.779,
+"end": 7.274
+},
+{
+"text": "Three",
+"start": 7.426,
+"end": 7.578
+},
+{
+"text": "strong",
+"start": 7.731,
+"end": 8.112
+},
+{
+"text": "green",
+"start": 8.188,
+"end": 8.416
+},
+{
+"text": "days",
+"start": 8.493,
+"end": 8.797
+},
+{
+"text": "in",
+"start": 8.836,
+"end": 8.874
+},
+{
+"text": "a",
+"start": 8.95,
+"end": 9.026
+},
+{
+"text": "row,",
+"start": 9.102,
+"end": 9.43
+},
+{
+"text": "the",
+"start": 9.468,
+"end": 9.506
+},
+{
+"text": "\"three",
+"start": 9.582,
+"end": 9.811
+},
+{
+"text": "white",
+"start": 9.887,
+"end": 10.115
+},
+{
+"text": "soldiers\":",
+"start": 10.192,
+"end": 10.826
+},
+{
+"text": "buy.",
+"start": 11.015,
+"end": 11.415
+},
+{
+"text": "Three",
+"start": 11.492,
+"end": 11.644
+},
+{
+"text": "strong",
+"start": 11.72,
+"end": 12.025
+},
+{
+"text": "red",
+"start": 12.101,
+"end": 12.33
+},
+{
+"text": "days,",
+"start": 12.558,
+"end": 13.015
+},
+{
+"text": "the",
+"start": 13.054,
+"end": 13.092
+},
+{
+"text": "\"three",
+"start": 13.168,
+"end": 13.32
+},
+{
+"text": "black",
+"start": 13.473,
+"end": 13.701
+},
+{
+"text": "crows\":",
+"start": 13.777,
+"end": 14.615
+},
+{
+"text": "sell.",
+"start": 14.692,
+"end": 15.049
+},
+{
+"text": "Ten",
+"start": 15.163,
+"end": 15.277
+},
+{
+"text": "thousand",
+"start": 15.506,
+"end": 15.811
+},
+{
+"text": "dollars,",
+"start": 15.963,
+"end": 16.572
+},
+{
+"text": "from",
+"start": 16.649,
+"end": 16.725
+},
+{
+"text": "two",
+"start": 16.801,
+"end": 16.877
+},
+{
+"text": "thousand",
+"start": 16.953,
+"end": 17.258
+},
+{
+"text": "five.",
+"start": 17.487,
+"end": 17.735
+},
+{
+"text": "New",
+"start": 17.811,
+"end": 17.887
+},
+{
+"text": "Year's",
+"start": 17.964,
+"end": 18.192
+},
+{
+"text": "Eve,",
+"start": 18.268,
+"end": 18.649
+},
+{
+"text": "two",
+"start": 18.687,
+"end": 18.726
+},
+{
+"text": "thousand",
+"start": 18.802,
+"end": 19.03
+},
+{
+"text": "seven:",
+"start": 19.183,
+"end": 19.584
+},
+{
+"text": "crows.",
+"start": 19.659,
+"end": 20.265
+},
+{
+"text": "He",
+"start": 20.341,
+"end": 20.417
+},
+{
+"text": "sells,",
+"start": 20.493,
+"end": 21.027
+},
+{
+"text": "and",
+"start": 21.141,
+"end": 21.255
+},
+{
+"text": "sits",
+"start": 21.332,
+"end": 21.484
+},
+{
+"text": "out",
+"start": 21.56,
+"end": 21.712
+},
+{
+"text": "the",
+"start": 21.751,
+"end": 21.789
+},
+{
+"text": "entire",
+"start": 21.865,
+"end": 22.398
+},
+{
+"text": "crash",
+"start": 22.474,
+"end": 22.855
+},
+{
+"text": "year.",
+"start": 22.932,
+"end": 23.206
+},
+{
+"text": "By",
+"start": 23.244,
+"end": 23.282
+},
+{
+"text": "November,",
+"start": 23.358,
+"end": 23.968
+},
+{
+"text": "he's",
+"start": 24.006,
+"end": 24.273
+},
+{
+"text": "fifty",
+"start": 24.349,
+"end": 24.501
+},
+{
+"text": "percent",
+"start": 24.578,
+"end": 24.882
+},
+{
+"text": "ahead.",
+"start": 24.958,
+"end": 25.652
+},
+{
+"text": "Then",
+"start": 25.728,
+"end": 25.956
+},
+{
+"text": "he",
+"start": 26.032,
+"end": 26.185
+},
+{
+"text": "stays",
+"start": 26.261,
+"end": 26.566
+},
+{
+"text": "ahead",
+"start": 26.718,
+"end": 26.871
+},
+{
+"text": "for",
+"start": 26.947,
+"end": 27.099
+},
+{
+"text": "almost",
+"start": 27.29,
+"end": 27.48
+},
+{
+"text": "fourteen",
+"start": 27.632,
+"end": 28.242
+},
+{
+"text": "years.",
+"start": 28.318,
+"end": 28.89
+},
+{
+"text": "Now,",
+"start": 28.966,
+"end": 29.5
+},
+{
+"text": "that",
+"start": 29.576,
+"end": 29.728
+},
+{
+"text": "June",
+"start": 29.957,
+"end": 30.185
+},
+{
+"text": "flock.",
+"start": 30.338,
+"end": 30.946
+},
+{
+"text": "June",
+"start": 31.022,
+"end": 31.25
+},
+{
+"text": "twenty",
+"start": 31.403,
+"end": 31.555
+},
+{
+"text": "twenty-two.",
+"start": 31.631,
+"end": 32.406
+},
+{
+"text": "Three",
+"start": 32.482,
+"end": 32.711
+},
+{
+"text": "red",
+"start": 32.863,
+"end": 33.092
+},
+{
+"text": "days.",
+"start": 33.168,
+"end": 33.679
+},
+{
+"text": "He",
+"start": 33.755,
+"end": 33.831
+},
+{
+"text": "sells,",
+"start": 33.908,
+"end": 34.593
+},
+{
+"text": "days",
+"start": 34.669,
+"end": 34.974
+},
+{
+"text": "before",
+"start": 35.05,
+"end": 35.279
+},
+{
+"text": "a",
+"start": 35.355,
+"end": 35.431
+},
+{
+"text": "seventeen",
+"start": 35.508,
+"end": 35.888
+},
+{
+"text": "percent",
+"start": 36.041,
+"end": 36.346
+},
+{
+"text": "bounce.",
+"start": 36.422,
+"end": 37.184
+},
+{
+"text": "He",
+"start": 37.26,
+"end": 37.336
+},
+{
+"text": "buys",
+"start": 37.374,
+"end": 37.565
+},
+{
+"text": "back",
+"start": 37.641,
+"end": 37.793
+},
+{
+"text": "in",
+"start": 37.831,
+"end": 37.869
+},
+{
+"text": "September,",
+"start": 37.946,
+"end": 38.708
+},
+{
+"text": "higher.",
+"start": 38.784,
+"end": 39.398
+},
+{
+"text": "Then",
+"start": 39.474,
+"end": 39.779
+},
+{
+"text": "two",
+"start": 39.855,
+"end": 40.007
+},
+{
+"text": "more",
+"start": 40.16,
+"end": 40.312
+},
+{
+"text": "false",
+"start": 40.464,
+"end": 40.617
+},
+{
+"text": "alarms",
+"start": 40.693,
+"end": 40.998
+},
+{
+"text": "in",
+"start": 41.074,
+"end": 41.15
+},
+{
+"text": "twenty",
+"start": 41.226,
+"end": 41.379
+},
+{
+"text": "twenty-three.",
+"start": 41.455,
+"end": 42.149
+},
+{
+"text": "Final",
+"start": 42.225,
+"end": 42.454
+},
+{
+"text": "count.",
+"start": 42.53,
+"end": 42.99
+},
+{
+"text": "Crows:",
+"start": 43.028,
+"end": 43.676
+},
+{
+"text": "sixty",
+"start": 43.752,
+"end": 43.981
+},
+{
+"text": "thousand",
+"start": 44.133,
+"end": 44.438
+},
+{
+"text": "three",
+"start": 44.59,
+"end": 44.742
+},
+{
+"text": "hundred.",
+"start": 44.819,
+"end": 45.31
+},
+{
+"text": "Just",
+"start": 45.386,
+"end": 45.462
+},
+{
+"text": "holding:",
+"start": 45.538,
+"end": 46.224
+},
+{
+"text": "seventy-two",
+"start": 46.3,
+"end": 46.681
+},
+{
+"text": "thousand",
+"start": 46.833,
+"end": 47.138
+},
+{
+"text": "one",
+"start": 47.29,
+"end": 47.443
+},
+{
+"text": "hundred.",
+"start": 47.519,
+"end": 47.873
+},
+{
+"text": "The",
+"start": 47.911,
+"end": 47.949
+},
+{
+"text": "crows",
+"start": 48.026,
+"end": 48.33
+},
+{
+"text": "called",
+"start": 48.407,
+"end": 48.711
+},
+{
+"text": "one",
+"start": 48.864,
+"end": 49.016
+},
+{
+"text": "crash.",
+"start": 49.092,
+"end": 49.702
+},
+{
+"text": "Then",
+"start": 49.778,
+"end": 50.007
+},
+{
+"text": "they",
+"start": 50.235,
+"end": 50.311
+},
+{
+"text": "cried",
+"start": 50.388,
+"end": 50.616
+},
+{
+"text": "wolf.",
+"start": 50.692,
+"end": 51.302
+}
+]
+}

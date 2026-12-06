@@ -1211,3 +1211,32 @@ SYNTHESIS: put the surprising, TRUE tension (a number) at second 0, keep the ver
   raw → tight + TEMPO 1.03/1.03/1.05 → 50.1/48.7/51.2 s voice. Loudness −14.3/−14.5/−14.3 LUFS (alimiter 0.70).
 - CHROME: one browser (2e2f69c6, "Browser 1", inUse); tabs_context_mcp(createIfEmpty) → "No group with id: N" at the start and before A, B, C;
   select_browser OK; tabs_create_mcp → "no tab group of its own". Push sent at the start; files + texts delivered for manual upload.
+
+---------------------------------------------------------------------------------------------------------------------
+## 48. Added after #79 + #80 + #81 (2026-12-06, Sunday) — produced, UPLOAD FAILED (Chrome, 11th day)
+- Worked examples: `kit/ep79/` (A 17:30, V0 trend: Nvidia −7.7/7.8% on Fri Dec 4 (Longbridge/KuCoin + AP/AJC) → "sell the AI bubble":
+  SPY nominal close ≥ +10% over its 200-day SMA → sell next open, back at the next open after a close ≤ the SMA. $42,012 vs $71,759,
+  never ahead, 5 of 8 buybacks cheaper, hidden thing = Dec 20 2023 sale (line never touched again in 2024). bubble() soap-bubble prop,
+  dline() dashed line helper, rule scene on REAL 2012 data (price + SMA + dashed +10% line + SELL/BUY dots), 9-tile buyback grid,
+  "WAITING FOR THE LINE: n DAYS" zoom chart), `kit/ep80/` (B 23:30, V1: sell at a Friday close ≤ −1%, buy back at Monday's open;
+  $72,626 vs $70,949 — a hair, parameter-sensitive; hidden thing = Mon Aug 5 2024 gap. lead_chart() = the strategy's LEAD vs hold in %
+  with green/red fills around zero (use it whenever two equity lines overlap), gap_card() Friday candle → Monday-open gap, week_tile()
+  strip MON..MON, flip_coin()) and `kit/ep81/` (C 04:30, V1: three white soldiers / three black crows on RAW candles, body > 50% of the
+  range; $60,259 vs $72,063; ahead 13.8 years then lost it; hidden thing = June 2022 flock. crow() original bird with a light rim, candle3(),
+  zoom chart of a bounce with an OUT band). Scene files: ep79 = s78_scenes + s79_over; ep80 = s79_scenes + s80_over; ep81 = s80_scenes +
+  s81_over (kit/ep81/s81_scenes.py is the chain head).
+- FASTER DATA MODULE: `kit/gen_data.py` gen(prev, n, defaults, new_section) builds sNN_data.py = previous head (names switched) + "#prev
+  defaults" + new section + ALL previous T.setdefault loops + an automatic loop for the previous episode's own T keys (parsed from its
+  T = dict(...) and T["x"] = lines). Each epNN/mk_data.py calls it — about 1 minute per episode, no missed loops.
+- REJECTED CANDIDATES (kit/ep81/cand/*.py keeps the numbers): Stochastic %K/%D crossover ($7,013, 1,019 trades — same "fees/whipsaw ate it"
+  arc as #59/#75), "buy low, sell high" at 52-week lows/highs ($17,763 — #33 arc), "sell half when it doubles" ($37,536 — same arc as A that
+  day), sell-before-the-weekend at a −1% close with a Monday-CLOSE buyback (noise), 2x/3x only during bear markets ($144,865 for 3x — but
+  plain 3x was $173,742 in #56, confusing). Same-day arc check again: A = sell high + cash drag, B = small winner, C = long lead then loss.
+- TIMING NOTE: the container clock really is +03 and the first two hours were enough for all three Shorts (clone 14:41 → A delivered
+  ~14:55, B ~15:12, C ~15:14; container clock). TTS credits 818/851/819. 138/138/131 words → 56.4/64.7/60.8 s raw → B needed KEEP 0.07 +
+  TEMPO 1.09 + TOTAL = END + 0.7 (53.4 s). "A hundred thirty-two" / "Friday, he sells" style short clauses read slowly — budget ~130 words.
+- TTS STATUS ALREADY HAS WORDS (LESSONS 44) — scribe still used (free, 0 credits).
+- Props near the screen edge: a hand prop at x+260 left the frame when the hook Rocco swayed right (#80 first render) → keep hand props
+  ≤ x+215 for px-24 Rocco and check a frame at ~2.5 s, not only frame 0.
+- CHROME: one browser (2e2f69c6, "Browser 1", inUse); tabs_context_mcp(createIfEmpty) → "No group with id: N" at the start, before A delivery
+  and before B/C; tabs_create_mcp → "no tab group of its own". Push sent at the start; files + texts delivered for manual upload.
